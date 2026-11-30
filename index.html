@@ -1,0 +1,1485 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="ظ…ط­ظ…ط¯ ط؛ط§ط²ظٹ ط§ظ„ط­ط±ط¨ظٹ">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-family:system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>مرجع الأنظمة السعودية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap">
+<style>
+/* Layout: phone-first reference app. Top bar, one scrolling view, bottom tab bar. Palette: cool paper + deep green accent; four category hues. */
+:root{
+  --bg:#F3F6F4; --surface:#FFFFFF; --ink:#12201B; --muted:#58675F; --line:#D9E1DD;
+  --accent:#0B6B55; --accent-soft:#E0F0EA; --on-accent:#FFFFFF; --mark:#FFE08A;
+  --warn-bg:#FFF3D3; --warn-ink:#5E4300; --ok-bg:#E2F3E8; --ok-ink:#0F5A2E; --bad-bg:#FBE4E4; --bad-ink:#8A1F1F;
+  --c1:#B7791F; --c2:#2F6FB0; --c3:#0B6B55; --c4:#B4475E;
+  --ui:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",system-ui,sans-serif;
+  --read:"Noto Naskh Arabic","IBM Plex Sans Arabic",Tahoma,serif;
+  --fs:19px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1714; --surface:#15211D; --ink:#E6EEEA; --muted:#9FB1AA; --line:#27372F;
+    --accent:#4FD1AE; --accent-soft:#16342B; --on-accent:#06201A; --mark:#6E5600;
+    --warn-bg:#2B2410; --warn-ink:#F1D48A; --ok-bg:#12301F; --ok-ink:#9BE3B5; --bad-bg:#3A1717; --bad-ink:#F3A3A3;
+    --c1:#E0B15A; --c2:#7FB2E8; --c3:#4FD1AE; --c4:#E78A9D; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1714; --surface:#15211D; --ink:#E6EEEA; --muted:#9FB1AA; --line:#27372F;
+  --accent:#4FD1AE; --accent-soft:#16342B; --on-accent:#06201A; --mark:#6E5600;
+  --warn-bg:#2B2410; --warn-ink:#F1D48A; --ok-bg:#12301F; --ok-ink:#9BE3B5; --bad-bg:#3A1717; --bad-ink:#F3A3A3;
+  --c1:#E0B15A; --c2:#7FB2E8; --c3:#4FD1AE; --c4:#E78A9D; color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:16px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--surface)}
+a{color:var(--accent);text-decoration:none}
+button{font-family:inherit;font-size:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#root{max-width:720px;margin:0 auto;min-height:100vh}
+header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);
+  margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px))) 0 calc(-1*max(16px,env(safe-area-inset-right,0px)));
+  padding:10px max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));
+  border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+header.bar h1{font-size:17px;margin:0;font-weight:700;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iconbtn{background:none;border:1px solid var(--line);border-radius:10px;min-width:40px;height:40px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;padding:0 10px;background:var(--surface)}
+main{padding-block:16px 8px}
+nav.tabs{position:fixed;bottom:0;left:0;right:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(5,1fr);
+  padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:12px;color:var(--muted);font-size:12px;font-weight:500}
+nav.tabs a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs a.on{color:var(--accent);background:var(--accent-soft);font-weight:700}
+h2{font-size:18px;margin:26px 0 10px;font-weight:700}
+h3{font-size:16px;margin:18px 0 8px}
+p{margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.hero{padding:6px 0 4px}
+.hero h2{font-size:24px;line-height:1.4;margin:8px 0 6px}
+.search{display:flex;gap:8px;margin:12px 0}
+.search input,.field input,.field select{width:100%;font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);min-height:48px}
+.search input:focus,.field input:focus,.field select:focus{border-color:var(--accent);outline:none}
+.btn{background:var(--accent);color:var(--on-accent);border:0;border-radius:12px;min-height:46px;padding:0 18px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.ghost{background:var(--surface);color:var(--accent);border:1.5px solid var(--accent)}
+.btn.sm{min-height:38px;padding:0 12px;font-size:14px;border-radius:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.grid{display:grid;gap:10px}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tile{display:block;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;min-width:0}
+.tile b{display:block;font-size:15px;margin-bottom:2px}
+.tile span{font-size:13px;color:var(--muted);display:block}
+.sys{display:flex;gap:12px;align-items:flex-start;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:8px;min-width:0}
+.sys i{flex:none;width:6px;align-self:stretch;border-radius:6px;background:var(--cc,var(--accent))}
+.sys div{min-width:0;flex:1}
+.sys b{display:block;font-size:15.5px}
+.sys span{display:block;font-size:13px;color:var(--muted)}
+.chip{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:4px 12px;font-size:13px;margin:0 0 6px 6px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.chip.ref{color:var(--accent);border-color:var(--accent);font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--accent-soft);color:var(--accent);vertical-align:middle}
+.note{background:var(--warn-bg);color:var(--warn-ink);border-radius:12px;padding:10px 14px;font-size:13.5px;margin:12px 0}
+.okbox{background:var(--ok-bg);color:var(--ok-ink);border-radius:12px;padding:10px 14px}
+.badbox{background:var(--bad-bg);color:var(--bad-ink);border-radius:12px;padding:10px 14px}
+ul.pts{list-style:none;margin:0;padding:0}
+ul.pts li{padding:10px 0;border-bottom:1px solid var(--line)}
+ul.pts li:last-child{border-bottom:0}
+.read{font-family:var(--read);font-size:var(--fs);line-height:2.05}
+.read p{margin:0 0 12px}
+.read h3.reg{font-family:var(--ui);font-size:14px;color:var(--accent);margin:18px 0 6px;border-top:1px dashed var(--line);padding-top:12px}
+.read h4.sub{font-family:var(--ui);font-size:14px;margin:10px 0 4px;color:var(--muted)}
+.read details.foot{font-family:var(--ui);font-size:13px;color:var(--muted);margin-top:10px}
+mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
+.rnav{position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:22;display:flex;gap:8px;
+  padding:8px max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));background:var(--surface);border-top:1px solid var(--line);align-items:center}
+.rnav .mid{flex:1;text-align:center;font-size:13px;color:var(--muted)}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:5px}
+.row{display:flex;gap:10px}
+.row>*{flex:1;min-width:0}
+.row.w{flex-wrap:wrap}.row.w>*{flex:1 1 30%}
+.portal{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#27384A;color:#fff;border-radius:12px;padding:10px 14px;font-size:14px}
+.portal span{font-size:12px;opacity:.8}
+a.xr{color:var(--accent);border-bottom:1.5px dotted var(--accent)}
+.tl{position:relative;padding-right:36px;margin-top:10px}
+.tl::before{content:"";position:absolute;right:13px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl .st{position:relative;margin-bottom:12px}
+.tl .st::before{content:attr(data-n);position:absolute;right:-36px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg)}
+.tl .st.done::before{content:"✓";background:var(--accent);color:var(--on-accent)}
+.tl .st.done .card{opacity:.7}
+.cmp{display:grid;gap:12px}
+@media (min-width:700px){.cmp{grid-template-columns:1fr 1fr;align-items:start}}
+.result{margin-top:14px}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv:last-child{border:0}
+.kv b{font-variant-numeric:tabular-nums}
+.big{font-size:26px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.hit{display:block;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.hit b{font-size:14.5px}
+.hit .sn{font-family:var(--read);font-size:15.5px;line-height:1.9;color:var(--ink);margin-top:4px}
+.hit .src{font-size:12px;color:var(--muted)}
+details.node{border-right:3px solid var(--cc,var(--accent));margin:6px 0;padding-right:10px}
+details.node>summary{cursor:pointer;padding:8px 6px;font-weight:600;list-style:none;border-radius:8px}
+details.node>summary::-webkit-details-marker{display:none}
+details.node>summary::before{content:"◂";display:inline-block;margin-left:8px;color:var(--cc,var(--accent));transition:transform .15s}
+details.node[open]>summary::before{transform:rotate(-90deg)}
+.leaf{display:block;padding:7px 10px;border-radius:10px;color:inherit;font-size:14px}
+.leaf:active,.leaf:hover{background:var(--accent-soft)}
+.opt{display:block;width:100%;text-align:right;background:var(--surface);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;cursor:pointer;min-height:48px}
+.opt.good{border-color:var(--ok-ink);background:var(--ok-bg)}
+.opt.bad{border-color:var(--bad-ink);background:var(--bad-bg)}
+.prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin:6px 0 14px}
+.prog i{display:block;height:100%;background:var(--accent)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:999px;font-size:14px;z-index:40}
+.cloze{font-family:var(--read);font-size:22px;line-height:2.1;text-align:center;padding:10px 4px}
+.cloze u{display:inline-block;min-width:84px;border-bottom:3px solid var(--accent);color:transparent;user-select:none}
+.loading{padding:40px 0;text-align:center;color:var(--muted)}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:6px}
+.sep{height:1px;background:var(--line);margin:16px 0}
+.hero2{position:relative;overflow:hidden;border-radius:22px;margin:4px 0 16px;padding:24px 16px 14px;color:#EAF6F1;background:linear-gradient(160deg,#08342A,#0B5A47 62%,#0E6F57);isolation:isolate;min-height:300px}
+.bg3d{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;opacity:.9}
+.scene{position:absolute;left:50%;top:50%;width:0;height:0;perspective:720px;perspective-origin:50% 35%}
+.ring{position:absolute;left:-72px;top:-44px;width:144px;height:92px;transform-style:preserve-3d;transform:rotateX(-12deg);animation:ringspin 48s linear infinite}
+@keyframes ringspin{to{transform:rotateX(-12deg) rotateY(-360deg)}}
+.c3{position:absolute;inset:0;transform:rotateY(calc(var(--i)*45deg)) translateZ(200px);background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);border-radius:12px;padding:8px 10px;font-size:11.5px;line-height:1.6;color:#E9F8F2;backface-visibility:hidden;transition:opacity .45s;box-shadow:0 10px 26px rgba(0,0,0,.28);overflow:hidden}
+.c3 small{display:block;color:#8FE0C6;font-weight:600;font-size:10.5px}
+.c3.sw{opacity:0}
+.ft{margin:8px 0 150px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);text-align:center;line-height:1.9}
+.hero2 .bg{position:absolute;inset:0;display:flex;gap:10px;padding:0 10px;z-index:-1;opacity:.55;pointer-events:none}
+.hero2 .col{flex:1;min-width:0;animation:drift var(--d,70s) linear infinite;will-change:transform}
+.hero2 .col.r{animation-direction:reverse}
+@keyframes drift{to{transform:translateY(-50%)}}
+.bgc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);border-radius:12px;padding:8px 10px;margin-bottom:10px;font-size:12px;line-height:1.7;color:#DDF1EA}
+.bgc small{display:block;color:#8FE0C6;font-weight:600;font-size:11px}
+.hero2::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 95% at 50% 45%,rgba(8,52,42,.72),rgba(8,52,42,.35) 62%,rgba(8,52,42,.04))}
+.hero2 h2{color:#fff;font-size:25px;line-height:1.45;margin:6px 0 4px}
+.hero2 p{color:#BFE6DA;margin:0}
+.hero2 .btn{background:#fff;color:#0B5A47}
+.hero2 .search{margin:14px 0 4px}
+.stat{display:flex;gap:14px;font-size:12.5px;color:#BFE6DA;margin-top:8px;flex-wrap:wrap}
+.today{border-right:4px solid var(--accent)}
+.today .sn{font-family:var(--read);font-size:17px;line-height:2}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div id="root" dir="rtl" lang="ar">
+  <header class="bar"><button class="iconbtn" id="back" aria-label="رجوع" hidden>→</button><h1 id="ttl">مرجع الأنظمة</h1><button class="iconbtn" id="fsbtn" aria-label="حجم الخط" hidden>أ±</button><button class="iconbtn" id="thbtn" aria-label="تبديل الوضع الداكن">◐</button></header>
+  <main id="app"><div class="loading">جارٍ التحميل…</div></main>
+  <footer class="ft" id="ft"></footer>
+  <nav class="tabs" id="tabs"></nav>
+</div>
+
+<script>
+(function(){
+'use strict';
+document.documentElement.lang='ar';document.documentElement.dir='rtl';
+
+/* ---------------- helpers ---------------- */
+const $=(s,r)=>(r||document).querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app=$('#app');
+let toastT;
+function toast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;document.body.appendChild(t);clearTimeout(toastT);toastT=setTimeout(()=>t.remove(),1800)}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+const AR_DIG='٠١٢٣٤٥٦٧٨٩';
+function norm(s){return String(s).replace(/[ً-ْـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/[٠-٩]/g,d=>AR_DIG.indexOf(d)).toLowerCase()}
+function tokRx(t){const m={'ا':'[اأإآٱ]','ي':'[يىئ]','ه':'[هة]','و':'[وؤ]'};return [...t].map(c=>m[c]||c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('[\\u064B-\\u0652]*')}
+function stripAl(t){return t.length>3&&t.startsWith('ال')?t.slice(2):t}
+function qTokens(q){return norm(q).split(/[\s،,.؟?؛:()«»"']+/).filter(Boolean).map(stripAl)}
+function hlFn(q){const toks=qTokens(q||'').filter(t=>t.length>1);if(!toks.length)return s=>s;const rx=new RegExp('('+toks.map(tokRx).join('|')+')','g');return s=>s.replace(rx,'<mark>$1</mark>')}
+const fmtN=(n,d)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:d==null?2:d});
+const money=n=>fmtN(n,2)+' ريال';
+/* ---- article cross references ---- */
+const OU={اولي:1,اول:1,ثاني:2,ثانيه:2,ثالث:3,ثالثه:3,رابع:4,رابعه:4,خامس:5,خامسه:5,سادس:6,سادسه:6,سابع:7,سابعه:7,ثامن:8,ثامنه:8,تاسع:9,تاسعه:9,عاشر:10,عاشره:10,حاديه:1,حادي:1};
+const OT={عشرون:20,عشرين:20,ثلاثون:30,ثلاثين:30,اربعون:40,اربعين:40,خمسون:50,خمسين:50,ستون:60,ستين:60,سبعون:70,سبعين:70,ثمانون:80,ثمانين:80,تسعون:90,تسعين:90};
+const OH={مايه:100,ميه:100,مايتين:200,ميتين:200,مايتان:200,ثلاثمايه:300,ثلاثميه:300,اربعمايه:400,اربعميه:400,خمسمايه:500,خمسميه:500,ستمايه:600,ستميه:600,سبعمايه:700,سبعميه:700,ثمانمايه:800,ثمانميه:800,تسعمايه:900,تسعميه:900};
+function ordNum(s){
+  const t=norm(s).split(/\s+/).filter(Boolean).map(w=>{if(w.length>3&&w[0]==='و')w=w.slice(1);return w.startsWith('ال')?w.slice(2):w});
+  let cur=0,tot=0,after=false,seen=false;
+  for(const w of t){
+    if(w==='بعد'){after=true;continue}
+    if(OU[w]!==undefined){cur+=OU[w];seen=true}
+    else if(w==='عشره'||w==='عشر'){cur+=10;seen=true}
+    else if(OT[w]){cur+=OT[w];seen=true}
+    else if(OH[w]){if(after)tot+=OH[w];else cur+=OH[w];seen=true}
+    else return null;
+  }
+  return seen?cur+tot:null;
+}
+const XR1=/المادة\s*\(([^()]{2,70})\)/g,XR2=/\(المادة\s+([^()]{2,70})\)/g;
+function xrefs(s,id,d){
+  const f=(m,a)=>{const n=ordNum(a);if(!n||!d||!d.items.some(x=>x.n===n))return m;return '<a class="xr" href="#n-'+id+'-'+n+'">'+m+'</a>'};
+  return s.replace(XR1,f).replace(XR2,f);
+}
+function refsOf(it){const o=new Set();const txt=it.x.filter(x=>x[0]!=='^').join(' ');
+  for(const m of txt.matchAll(XR1)){const n=ordNum(m[1]);if(n)o.add(n)}
+  for(const m of txt.matchAll(XR2)){const n=ordNum(m[1]);if(n)o.add(n)}
+  return o}
+function backrefs(d){
+  if(d._back)return d._back;const b={};
+  d.items.forEach((it,i)=>{refsOf(it).forEach(n=>{if(n!==it.n)(b[n]=b[n]||[]).push(i)})});
+  return d._back=b;
+}
+
+/* ---------------- content ---------------- */
+const CATS=[
+ {id:'c1',t:'العمل والعمال',cc:'var(--c1)'},
+ {id:'c2',t:'التقاضي والإجراءات',cc:'var(--c2)'},
+ {id:'c3',t:'المعاملات المدنية',cc:'var(--c3)'},
+ {id:'c4',t:'الجرائم الخاصة',cc:'var(--c4)'}
+];
+// refs: [label, article number, pdf page]
+const SYS=[
+{id:'amal',cat:'c1',t:'نظام العمل ولوائحه التنفيذية',s:'العمل',
+ d:'ينظم العلاقة بين العامل وصاحب العمل: التوظيف، عقد العمل، الأجور، الإجازات، إنهاء العلاقة، السلامة، تشغيل النساء والأحداث، تفتيش العمل، تسوية الخلافات والعقوبات.',
+ w:'مشكلتك في العمل: فصل أو استقالة، مكافأة نهاية الخدمة، إجازة، أجر، فترة تجربة.',
+ pts:[
+ ['لا تزيد فترة التجربة على 180 يوماً، ويجب النص عليها صراحة في العقد.',[['م53',53]]],
+ ['عقد غير محدد المدة بأجر شهري: إشعار كتابي قبل 30 يوماً من العامل، وقبل 60 يوماً من صاحب العمل.',[['م75',75]]],
+ ['من لم يراعِ مهلة الإشعار يدفع للطرف الآخر أجر مدة الإشعار.',[['م76',76]]],
+ ['الإنهاء لسبب غير مشروع: تعويض 15 يوماً عن كل سنة (عقد غير محدد المدة) أو أجر المدة الباقية (عقد محدد المدة)، وبحد أدنى أجر شهرين.',[['م77',77]]],
+ ['حالات يجوز فيها فسخ العقد دون مكافأة أو إشعار أو تعويض، وحالات يحق فيها للعامل ترك العمل دون إشعار.',[['م80',80],['م81',81]]],
+ ['مكافأة نهاية الخدمة: نصف شهر عن كل سنة من الخمس الأولى، وشهر عن كل سنة بعدها. وللاستقالة أحكام خاصة.',[['م84',84],['م85',85],['م87',87]]],
+ ['تصفية الحقوق خلال أسبوع من انتهاء العلاقة، أو أسبوعين إذا كان العامل هو من أنهى العقد.',[['م88',88]]],
+ ['ساعات العمل 8 يومياً أو 48 أسبوعياً، وفي رمضان 6 أو 36 للمسلمين. والجمعة يوم الراحة الأسبوعية.',[['م98',98],['م104',104]]],
+ ['الإجازة السنوية 21 يوماً، وتصبح 30 يوماً بعد خمس سنوات متصلة.',[['م109',109]]],
+ ['الإجازة المرضية: 30 يوماً بأجر كامل، ثم 60 يوماً بثلاثة أرباع الأجر، ثم 30 يوماً بلا أجر.',[['م117',117]]],
+ ['إجازة الوضع 12 أسبوعاً بأجر كامل.',[['م151',151]]]
+ ]},
+{id:'murafaat',cat:'c2',t:'نظام المرافعات الشرعية ولوائحه التنفيذية',s:'المرافعات',
+ d:'القواعد العامة للتقاضي: الاختصاص، رفع الدعوى وقيدها، حضور الخصوم وغيابهم، الجلسات، الدفوع، الإثبات، الأحكام، طرق الاعتراض، القضاء المستعجل والإنهاءات.',
+ w:'تريد رفع دعوى، أو تعرف مواعيد الاعتراض على حكم، أو تفهم سير الجلسات.',
+ pts:[
+ ['لا يُقبل طلب أو دفع إلا بمصلحة قائمة مشروعة، والدعوى الصورية أو الكيدية تُرفض.',[['م3',3,9]]],
+ ['يُضاف ستون يوماً إلى المواعيد النظامية لمن يقيم خارج المملكة.',[['م21',21,17]]],
+ ['حساب المواعيد: لا يُحسب يوم الإعلان، وإذا صادف آخر الموعد عطلة رسمية امتد إلى أول يوم عمل بعدها.',[['م22',22,17]]],
+ ['الدعوى تُرفع بصحيفة موقعة تُودع لدى المحكمة من أصل وصور بعدد المدعى عليهم.',[['م41',41,31]]],
+ ['إذا غاب المدعى عليه عن الجلسة التالية بلا عذر ولم يكن مبلَّغاً لشخصه أو وكيله حكمت المحكمة ويُعد حكمها غيابياً.',[['م57',57,39]]],
+ ['تُصدر المحكمة صك الحكم خلال مدة لا تتجاوز 20 يوماً من النطق بالحكم.',[['م166',166,89]]],
+ ['موعد الاعتراض يبدأ من تسليم صورة صك الحكم أو من التاريخ المحدد لتسلمها.',[['م179',179,95]]],
+ ['الاعتراض بطلب الاستئناف أو التدقيق: 30 يوماً، والأحكام المستعجلة 10 أيام.',[['م187',187,98]]],
+ ['الاعتراض بطلب النقض: 30 يوماً، والمستعجلة 15 يوماً.',[['م194',194,100]]],
+ ['القضاء المستعجل: حكم مؤقت في المسائل التي يُخشى فوات وقتها دون المساس بأصل الحق.',[['م205',205,105]]]
+ ]},
+{id:'tijariya',cat:'c2',t:'نظام المحاكم التجارية ولوائحه التنفيذية',s:'المحاكم التجارية',
+ d:'اختصاص المحاكم التجارية، قيد الدعوى، نظر الدعوى، الطلبات المستعجلة، الإثبات، أوامر الأداء، والاعتراض على الأحكام.',
+ w:'نزاع تجاري بين تجار أو شركات، أو مطالبة بدين ثابت بالكتابة.',
+ pts:[
+ ['يُخطر المدعي المدعى عليه كتابة بأداء الحق قبل 15 يوماً على الأقل من إقامة الدعوى، في الدعاوى التي تحددها اللائحة.',[['م19',19,21]]],
+ ['المرافعة كتابية في الأصل، ويجوز للدائرة سماع الأطراف مشافهة.',[['م25',25,28]]],
+ ['أمر الأداء: يُطلب إذا كان الحق ثابتاً بالكتابة والدين حالّ الأداء ومعيّن المقدار.',[['م67',67,60]]],
+ ['الاعتراض على الحكم للمحكوم عليه أو من لم يُقضَ له بكل طلباته، ويجوز الاتفاق ولو قبل رفع الدعوى على أن يكون حكم الدائرة الابتدائية نهائياً.',[['م74',74,64]]],
+ ['مهلة الاستئناف 30 يوماً من التاريخ المحدد لتسليم صورة الحكم، وعشرة أيام في أحكام الاختصاص والدعاوى المستعجلة.',[['م79',79,68]]]
+ ]},
+{id:'tanfeedh',cat:'c2',t:'نظام التنفيذ ولائحته التنفيذية',s:'التنفيذ',
+ d:'يحدد كيف تُنفَّذ الأحكام والسندات: الاختصاص، السندات التنفيذية، إجراءات التنفيذ، منازعات التنفيذ والتظلم، والعقوبات.',
+ w:'لديك حكم أو سند وتريد تحصيل الحق، أو صدر ضدك أمر تنفيذ وتريد الاعتراض.',
+ pts:[
+ ['لا تنفيذ جبري إلا بسند تنفيذي لحق معيّن حالّ الأداء. من السندات: الأحكام والأوامر والقرارات النهائية والمشمولة بالنفاذ المعجّل، وأحكام المحكّمين، واتفاقات التسوية الموثقة (وغيرها مما في المادة).',[['م7',7,24]]],
+ ['تنفيذ الحكم أو الأمر الأجنبي على أساس المعاملة بالمثل وبعد التحقق من الشروط التي ذكرتها المادة.',[['م9',9,26]]],
+ ['منازعة التنفيذ: لمن له مصلحة أن يتقدم بمنازعة تتعلق بصحة السند أو شروط تنفيذه أو اختصاص المحكمة.',[['م45',45,66]]],
+ ['التظلم من أوامر وقرارات إجراءات التنفيذ لدى رئيس المحكمة خلال 10 أيام عمل من اليوم التالي لإتاحة الاطلاع على القرار.',[['م46',46,67]]]
+ ]},
+{id:'ithbat',cat:'c2',t:'نظام الإثبات مع الفهارس',s:'الإثبات',
+ d:'أدلة الإثبات وحجيتها: الإقرار والاستجواب، الكتابة، الدليل الرقمي، الشهادة، القرائن، العرف، اليمين، المعاينة، والخبرة. ويتضمن قواعد الخبرة أمام المحاكم.',
+ w:'تحتاج أن تعرف كيف تُثبت حقك: بعقد مكتوب، شهود، رسائل، يمين، أو خبير.',
+ pts:[
+ ['إذا تعارضت أدلة الإثبات ولم يمكن الجمع بينها رجّحت المحكمة بحسب ظروف الدعوى وبيّنت أسباب ذلك في حكمها.',[['م4',4,14]]],
+ ['للمحكمة أن تأمر بحضور الخصم لاستجوابه، وإن تخلف بلا عذر استخلصت منه ما تراه.',[['م21',21,27]]],
+ ['كل تصرف تزيد قيمته على 100 ألف ريال أو كان غير محدد القيمة يجب إثباته بالكتابة، ولا تُقبل فيه الشهادة ما لم يوجد اتفاق أو نص بغير ذلك.',[['م66',66,54]]],
+ ['للمحكمة استنباط قرائن أخرى مع بيان وجه دلالتها، والاستعانة بالوسائل العلمية.',[['م85',85,66]]],
+ ['اليمين الحاسمة يؤديها المدعى عليه لدفع الدعوى ويجوز ردها، واليمين المتممة يؤديها المدعي لإتمام البينة ولا يجوز ردها.',[['م92',92,72]]]
+ ]},
+{id:'jazaiya',cat:'c2',t:'نظام الإجراءات الجزائية ولوائحه التنفيذية',s:'الإجراءات الجزائية',
+ d:'مراحل الدعوى الجزائية: الاستدلال والضبط، التحقيق، التوقيف، المحاكمة، طرق الاعتراض على الأحكام، وتنفيذها.',
+ w:'قضية جزائية: قبض أو توقيف، تحقيق، أو اعتراض على حكم جزائي.',
+ pts:[
+ ['لا يجوز القبض على أحد أو تفتيشه أو توقيفه أو سجنه إلا في الأحوال المنصوص عليها نظاماً، ويُحظر إيذاؤه جسدياً أو معنوياً أو تعذيبه.',[['م2',2,8]]],
+ ['عند حضور المتهم لأول مرة يدوّن المحقق بياناته ويبلغه بالتهمة ويثبت أقواله.',[['م101',101,50]]],
+ ['ينتهي التوقيف بمضي خمسة أيام ما لم يُمدَّد بأمر مختص، بحيث لا يزيد مجموع التمديد على 40 يوماً من تاريخ القبض في الحدود الواردة في المادة، وللحالات الأطول إجراء خاص.',[['م114',114,56]]],
+ ['للمحكوم عليه وللمدعي العام وللمدعي بالحق الخاص طلب الاستئناف أو التدقيق خلال المدة المقررة. ومدة الاعتراض 30 يوماً وإلا سقط الحق.',[['م192',192,92],['م194',194,93]]]
+ ]},
+{id:'muamalat',cat:'c3',t:'نظام المعاملات المدنية مع الفهارس',s:'المعاملات المدنية',
+ d:'الأصل العام للمعاملات: الأشخاص والأموال، مصادر الالتزام (العقد والفعل الضار)، آثار الالتزام وانقضاؤه، العقود المسماة، والحقوق العينية. وتنتهي أحكامه بقواعد كلية (م720).',
+ w:'خلاف على عقد، أو تعويض عن ضرر، أو دين، أو ملكية.',
+ pts:[
+ ['ترتيب الرجوع: نصوص النظام، ثم القواعد الكلية في الأحكام الختامية، ثم الأحكام المستمدة من الشريعة الأكثر ملاءمة.',[['م1',1,13]]],
+ ['المدد والمواعيد في النظام تُحسب بالتقويم الهجري.',[['م2',2,13]]],
+ ['تبدأ شخصية الإنسان بتمام ولادته حياً وتنتهي بموته.',[['م3',3,14]]],
+ ['يتحقق الرضا بتوافق إرادتين أو أكثر لدى أصحابهما أهلية التعاقد، مع التعبير عنها بما يدل عليها.',[['م32',32,23]]],
+ ['لا يكون الشخص مسؤولاً إذا نشأ الضرر عن سبب لا يد له فيه كقوة قاهرة أو خطأ الغير أو خطأ المتضرر، ما لم يُتفق على خلاف ذلك.',[['م125',125,42]]],
+ ['يُحكم على المدين بالتعويض لعدم الوفاء إذا استحال التنفيذ عيناً، ما لم يثبت أن عدم الوفاء بسبب لا يد له فيه.',[['م170',170,54]]],
+ ['القواعد الكلية (41 قاعدة) في المادة 720 تُطبَّق بالقدر الذي لا تتعارض فيه مع النصوص النظامية.',[['م720',720,181]]]
+ ]},
+{id:'mukhaddirat',cat:'c4',t:'نظام مكافحة المخدرات والمؤثرات العقلية ولائحته',s:'المخدرات',
+ d:'يعرّف المواد المخدرة والمؤثرات العقلية والسلائف الكيميائية، ثم يبيّن الأفعال المجرَّمة وعقوباتها وبقية الأحكام، ومعه اللائحة التنفيذية.',
+ w:'تريد معرفة وصف فعل معيّن وعقوبته في النظام.',
+ pts:[
+ ['تعريفات: المواد المخدرة، المؤثرات العقلية، السلائف الكيميائية، الجلب والتصدير والتهريب وغيرها.',[['م1',1,11]]],
+ ['لا يُعد جلباً أو تصديراً أو تهريباً حمل كميات محددة من الأدوية الطبية في وسائط النقل لمواجهة الحالات الطارئة، بشروطها.',[['م2',2,12]]],
+ ['صور التجريم والعقوبة موزعة في المواد 37 و38 و41، منها التهريب والحيازة والبيع والتعاطي أو الاستعمال الشخصي (اقرأ النص كاملاً قبل أي استنتاج).',[['م37',37,52],['م38',38,53],['م41',41,55]]]
+ ]},
+];
+const SMAP={};SYS.forEach(s=>SMAP[s.id]=s);
+const CMAP={};CATS.forEach(c=>CMAP[c.id]=c);
+
+/* ---------------- data ---------------- */
+const DATA={};
+function loadSys(id){
+  if(DATA[id])return Promise.resolve(DATA[id]);
+  return fetch('data/'+id+'.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+    d.items.forEach(it=>{it._n=norm(it.t+' '+it.x.filter(x=>x[0]!=='^').join(' '))});
+    DATA[id]=d;return d;
+  });
+}
+function loadAll(cb){
+  let done=0;const ids=SYS.map(s=>s.id);
+  return Promise.all(ids.map(id=>loadSys(id).then(d=>{done++;cb&&cb(done,ids.length);return d})));
+}
+function findItem(d,n,p){
+  let c=d.items.filter(it=>it.n===n);
+  if(p!=null){const e=c.find(it=>it.p===p);if(e)return d.items.indexOf(e)}
+  const nr=c.find(it=>!it.r)||c[0];
+  return nr?d.items.indexOf(nr):-1;
+}
+const pdfUrl=(id,p)=>'pdf/'+id+'.pdf'+(p?'#page='+p:'');
+
+/* ---------------- shell ---------------- */
+const TABS=[
+ ['home','الرئيسية','<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>'],
+ ['systems','الأنظمة','<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h11"/>'],
+ ['search','بحث','<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>'],
+ ['tools','الأدوات','<path d="M14 6l4 4-9 9H5v-4z"/><path d="M13 7l4 4"/>'],
+ ['map','الخريطة','<circle cx="12" cy="12" r="2.5"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="M10 10.5L6.5 7.5M14 10.5l3.5-3M10 13.5l-3.5 3M14 13.5l3.5 3"/>']
+];
+$('#tabs').innerHTML=TABS.map(t=>'<a href="#'+t[0]+'" data-t="'+t[0]+'"><svg viewBox="0 0 24 24">'+t[2]+'</svg>'+t[1]+'</a>').join('');
+let curTab='home';
+function setTab(t){curTab=t;document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.t===t))}
+function setTitle(t,back,fs){$('#ttl').textContent=t;$('#back').hidden=!back;$('#fsbtn').hidden=!fs;document.title=t==='مرجع الأنظمة'?t:t+' | مرجع الأنظمة'}
+$('#back').onclick=()=>{if(history.length>1)history.back();else location.hash='#home'};
+let FS=parseInt(store('fs'))||19;
+function applyFs(){document.documentElement.style.setProperty('--fs',FS+'px')}
+applyFs();
+let TH=store('theme')||'auto';
+function applyTh(){const r=document.documentElement;if(TH==='auto')r.removeAttribute('data-theme');else r.setAttribute('data-theme',TH);
+  $('#thbtn').textContent=TH==='dark'?'☾':TH==='light'?'☀':'◐'}
+applyTh();
+$('#thbtn').onclick=()=>{TH=TH==='auto'?'dark':TH==='dark'?'light':'auto';store('theme',TH);applyTh();toast(TH==='dark'?'الوضع الداكن':TH==='light'?'الوضع الفاتح':'حسب الجهاز')};
+$('#fsbtn').onclick=()=>{FS=FS>=27?17:FS+2;store('fs',String(FS));applyFs()};
+
+/* ---------------- views ---------------- */
+let LASTQ='';let CMP=[null,null];
+function viewHome(){
+  setTab('home');setTitle('مرجع الأنظمة',false,false);
+  const n=SYS.length;
+  app.innerHTML=
+  '<section class="hero2"><div class="bg3d" aria-hidden="true">'+ring3d()+'</div><p class="small">'+n+' ملفاً من أنظمتك ولوائحها</p><h2>أنظمتك في جيبك.<br>ابحث، اقرأ، واحسب.</h2>'+
+  '<form class="search" id="hq"><input id="hqi" type="search" placeholder="كلمة أو رقم مادة، مثل: الاعتراض أو 187" aria-label="بحث"><button class="btn" type="submit">بحث</button></form>'+
+  '<div class="stat"><span>+2,600 مادة</span><span>8 أدوات</span><span>خريطة ذهنية</span></div></section>'+
+  hourCard()+savedCard()+
+  '<h2>ابدأ من هنا</h2><div class="grid two">'+
+  '<a class="tile" href="#t-eosb"><b>حاسبة مكافأة نهاية الخدمة</b><span>م84 و85 و87 من نظام العمل</span></a>'+
+  '<a class="tile" href="#t-deadline"><b>حاسبة مواعيد الاعتراض</b><span>استئناف، نقض، تظلم تنفيذ</span></a>'+
+  '<a class="tile" href="#t-finder"><b>ماذا أفعل؟</b><span>اختر موقفك واعرف النظام والمواد</span></a>'+
+  '<a class="tile" href="#t-rules"><b>بطاقات القواعد الكلية</b><span>41 قاعدة مع تحدي الحفظ</span></a>'+
+  '<a class="tile" href="#train"><b>التدريب</b><span>قضايا ومحاكاة التقاضي</span></a>'+
+  '<a class="tile" href="#sim"><b>محاكاة التقاضي</b><span>دعوى، استئناف، نقض</span></a>'+
+  '</div>'+
+  CATS.map(c=>'<h2>'+c.t+'</h2>'+SYS.filter(s=>s.cat===c.id).map(sysCard).join('')).join('')+
+  disc();
+  $('#hq').onsubmit=e=>{e.preventDefault();LASTQ=$('#hqi').value.trim();location.hash='#search'};
+  startRing();
+}
+function allPts(){const a=[];SYS.forEach(s=>s.pts.forEach(p=>{if(p[1]&&p[1].length)a.push({s,t:p[0],r:p[1]})}));return a}
+function bgCols(){
+  const a=allPts();let seed=7;const rnd=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
+  const sh=a.map(x=>[rnd(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]);
+  const per=Math.ceil(Math.min(sh.length,24)/3);let h='';
+  for(let c=0;c<3;c++){
+    const part=sh.slice(c*per,c*per+per);
+    const one=part.map(x=>'<div class="bgc"><small>'+esc(x.s.s)+' · '+esc(x.r[0][0])+'</small>'+esc(x.t.length>78?x.t.slice(0,76)+'…':x.t)+'</div>').join('');
+    h+='<div class="col'+(c===1?' r':'')+'" style="--d:'+(62+c*14)+'s">'+one+one+'</div>';
+  }
+  return h;
+}
+const OWNER='محمد غازي الحربي';
+let HT=null,HT2=null,RINGPOOL=[];
+function ringCard(x){return '<small>'+esc(x.s.s)+' · '+esc(x.r[0][0])+'</small>'+esc(x.t.length>64?x.t.slice(0,62)+'…':x.t)}
+function ring3d(){
+  RINGPOOL=allPts();const h0=Math.floor(Date.now()/3600000);let h='<div class="scene"><div class="ring">';
+  for(let i=0;i<8;i++)h+='<div class="c3" style="--i:'+i+'">'+ringCard(RINGPOOL[(i*7+h0)%RINGPOOL.length])+'</div>';
+  return h+'</div></div>';
+}
+function startRing(){
+  clearInterval(HT);
+  HT=setInterval(()=>{
+    const els=document.querySelectorAll('.c3');if(!els.length){clearInterval(HT);return}
+    const el=els[Math.floor(Math.random()*els.length)],x=RINGPOOL[Math.floor(Math.random()*RINGPOOL.length)];
+    el.classList.add('sw');setTimeout(()=>{el.innerHTML=ringCard(x);el.classList.remove('sw')},480);
+  },2600);
+  clearTimeout(HT2);
+  HT2=setTimeout(()=>{if(curTab==='home'&&(location.hash===''||location.hash==='#home'))viewHome()},3600000-Date.now()%3600000+500);
+}
+function hourCard(){
+  const a=allPts();const hr=Math.floor(Date.now()/3600000);const x=a[hr%a.length];
+  const mins=Math.max(1,Math.ceil((3600000-Date.now()%3600000)/60000));
+  return '<div class="card today"><span class="tag">مادة الساعة</span> <span class="muted small">'+esc(x.s.s)+' · تتغير بعد '+mins+' دقيقة</span><p class="sn" style="margin:6px 0 8px">'+esc(x.t)+'</p>'+x.r.map(q=>'<a class="chip ref" href="#n-'+(q[3]||x.s.id)+'-'+q[1]+(q[2]?'-'+q[2]:'')+'">'+esc(q[0])+'</a>').join('')+'</div>';
+}
+function getSaved(){try{return JSON.parse(store('saved')||'[]')}catch(e){return[]}}
+function savedCard(){
+  let h='';const last=(()=>{try{return JSON.parse(store('last')||'null')}catch(e){return null}})();
+  if(last)h+='<a class="tile" style="margin-top:10px" href="#r-'+last.id+'-'+last.idx+'"><b>تابع القراءة</b><span>'+esc(last.t)+'</span></a>';
+  const sv=getSaved();
+  if(sv.length)h+='<h2>المحفوظات</h2>'+sv.slice(0,6).map(x=>'<a class="hit" href="#r-'+x.id+'-'+x.idx+'"><b>★ '+esc(x.t)+'</b></a>').join('');
+  return h;
+}
+function sysCard(s){return '<a class="sys" style="--cc:'+CMAP[s.cat].cc+'" href="#s-'+s.id+'"><i></i><div><b>'+esc(s.t)+'</b><span>'+esc(s.d.length>96?s.d.slice(0,94)+'…':s.d)+'</span></div></a>'}
+function disc(){return '<div class="note">المصادر: إصدارات الجمعية العلمية القضائية السعودية (قضاء) — <a href="#sources">التفاصيل</a>.<br><br>مرجع تعليمي مبني على الملفات التي أضفتَها، وليس استشارة قانونية. النص مستخرج آلياً من ملفات PDF وقد تبقى فيه أخطاء حروف قليلة. للاقتباس أو الاعتماد ارجع إلى الإصدار الرسمي أو أحدث نسخة من الجمعية، ورقم الصفحة المكتوب مع كل مادة يدلّك على موضعها في الملف الأصلي.</div>'}
+
+function viewSystems(){
+  setTab('systems');setTitle('الأنظمة',false,false);
+  app.innerHTML=CATS.map(c=>'<h2 style="margin-top:6px">'+c.t+'</h2>'+SYS.filter(s=>s.cat===c.id).map(sysCard).join('')).join('')+disc();
+}
+
+function viewSystem(id){
+  const s=SMAP[id];if(!s)return viewHome();
+  setTab('systems');setTitle(s.s,true,false);
+  app.innerHTML='<div class="loading">جارٍ فتح النظام…</div>';
+  loadSys(id).then(d=>{
+    const isArt=d.mode==='articles';
+    let h='<div class="crumb">'+CMAP[s.cat].t+'</div><h2 style="margin-top:0">'+esc(s.t)+'</h2>'+
+    '<p>'+esc(s.d)+'</p>'+
+    '<div class="card" style="margin:10px 0"><b>متى تحتاجه؟</b><div class="muted">'+esc(s.w)+'</div></div>'+
+    '<div class="row" style="margin-bottom:6px"><a class="btn" href="#r-'+id+'-0">'+(isArt?'ابدأ القراءة':'افتح الكتاب')+'</a><a class="btn ghost" href="#sources">المصادر</a></div>'+
+    '<p class="small muted">'+(isArt?d.items.length+' مادة/فقرة مقسّمة من '+Math.max(...d.items.map(i=>i.p))+' صفحة':d.items.length+' صفحة')+'</p>';
+    if(isArt){
+      h+='<form class="search" id="jf"><input id="jn" inputmode="numeric" placeholder="اذهب إلى المادة رقم…" aria-label="رقم المادة"><button class="btn" type="submit">اذهب</button></form>';
+    }
+    h+='<h2>أهم ما فيه</h2><ul class="pts">'+s.pts.map(p=>'<li>'+esc(p[0])+(p[1]?'<div style="margin-top:6px">'+p[1].map(r=>'<a class="chip ref" href="#n-'+(r[3]||id)+'-'+r[1]+(r[2]?'-'+r[2]:'')+'">'+esc(r[0])+'</a>').join('')+'</div>':'')+'</li>').join('')+'</ul>';
+    if(d.outline&&d.outline.length){
+      h+='<h2>الأبواب والفصول</h2><div class="card" style="padding:6px 10px">'+
+      d.outline.map(o=>'<a class="leaf" style="padding-right:'+(o[0]===1?10:28)+'px;'+(o[0]===1?'font-weight:600':'')+'" href="#r-'+id+'-'+o[2]+'">'+esc(o[1])+' <span class="muted small">'+(isArt?'':'ص ')+(isArt?'':o[3])+'</span></a>').join('')+'</div>';
+    }
+    if(isArt)h+='<div style="margin-top:14px"><a class="btn ghost" href="#a-'+id+'">قائمة كل المواد</a></div>';
+    h+=disc();
+    app.innerHTML=h;
+    const jf=$('#jf');
+    if(jf)jf.onsubmit=e=>{e.preventDefault();const n=parseInt(norm($('#jn').value));if(!n)return;location.hash='#n-'+id+'-'+n};
+  }).catch(()=>{app.innerHTML='<div class="badbox">تعذّر تحميل بيانات هذا النظام. تحقق من الاتصال وأعد المحاولة.</div>'});
+}
+
+function viewList(id){
+  const s=SMAP[id];if(!s)return viewHome();
+  setTab('systems');setTitle('مواد '+s.s,true,false);
+  app.innerHTML='<div class="loading">…</div>';
+  loadSys(id).then(d=>{
+    let shown=80,filt='';
+    app.innerHTML='<form class="search" onsubmit="return false"><input id="lf" type="search" placeholder="تصفية: رقم المادة أو كلمة" aria-label="تصفية"></form><div id="ll"></div><div id="lm" style="text-align:center;margin-top:10px"></div>';
+    const draw=()=>{
+      const nq=norm(filt).trim();
+      const list=d.items.map((it,i)=>[it,i]).filter(([it])=>!nq||(/^\d+$/.test(nq)?String(it.n)===nq:it._n.includes(nq)));
+      $('#ll').innerHTML=list.slice(0,shown).map(([it,i])=>'<a class="hit" href="#r-'+id+'-'+i+'"><b>'+esc(it.t)+'</b> '+(it.r?'<span class="tag">لائحة</span> ':'')+'<span class="src">ص '+it.p+'</span><div class="muted small">'+esc((it.x.find(x=>x[0]!=='^'&&x[0]!=='#')||'').slice(0,90))+'</div></a>').join('')||'<p class="muted">لا نتائج.</p>';
+      $('#lm').innerHTML=list.length>shown?'<button class="btn ghost sm" id="more">عرض المزيد ('+(list.length-shown)+')</button>':'';
+      const m=$('#more');if(m)m.onclick=()=>{shown+=120;draw()};
+    };
+    $('#lf').oninput=e=>{filt=e.target.value;shown=80;draw()};draw();
+  });
+}
+
+function renderParas(paras,hl,xr){
+  let html='';const foot=[];
+  paras.forEach(p=>{
+    if(p[0]==='^'){foot.push(p.slice(1));return}
+    if(p.startsWith('##')){html+='<h4 class="sub">'+esc(p.slice(2))+'</h4>';return}
+    if(p[0]==='#'){html+='<h3 class="reg">'+esc(p.slice(1))+'</h3>';return}
+    html+='<p>'+hl(xr?xr(esc(p)):esc(p))+'</p>';
+  });
+  if(foot.length)html+='<details class="foot"><summary>الحواشي ('+foot.length+')</summary>'+foot.map(f=>'<p>'+esc(f)+'</p>').join('')+'</details>';
+  return html;
+}
+
+function viewRead(id,idx){
+  const s=SMAP[id];if(!s)return viewHome();
+  setTab('systems');setTitle(s.s,true,true);
+  app.innerHTML='<div class="loading">…</div>';
+  loadSys(id).then(d=>{
+    idx=Math.max(0,Math.min(d.items.length-1,idx));
+    const it=d.items[idx];const isArt=d.mode==='articles';
+    const hl=hlFn(LASTQ);
+    const sib=isArt&&it.n?d.items.map((x,i)=>[x,i]).filter(([x,i])=>x.n===it.n&&i!==idx):[];
+    const grp=(isArt&&d.groups&&d.groups.length>1)?d.groups.filter(g=>g.start<=idx).pop():null;
+    let h='<div class="crumb">'+esc(s.t)+(grp?' · '+esc(grp.name):'')+'</div>'+
+    '<h2 style="margin:0 0 4px">'+esc(isArt?it.t:('الصفحة '+it.p))+(it.r?' <span class="tag">لائحة</span>':'')+'</h2>'+
+    '<div class="muted small" style="margin-bottom:10px">'+(isArt?'ص '+it.p+' في الملف · ':'')+(idx+1)+' من '+d.items.length+'</div>';
+    if(sib.length)h+='<div style="margin-bottom:8px"><span class="small muted">تتكرر هذه المادة في الملف (نظام ولائحة):</span> '+sib.slice(0,6).map(([x,i])=>'<a class="chip" href="#r-'+id+'-'+i+'">ص '+x.p+(x.r?' · لائحة':'')+'</a>').join('')+'</div>';
+    h+='<article class="card read">'+renderParas(it.x,hl,isArt?(s2=>xrefs(s2,id,d)):null)+'</article>'+
+    (()=>{
+      if(!isArt)return '';
+      const out=[...refsOf(it)].filter(n=>n!==it.n&&d.items.some(x=>x.n===n)).slice(0,10);
+      const bk=it.n?(backrefs(d)[it.n]||[]).filter(i=>i!==idx).slice(0,10):[];
+      if(!out.length&&!bk.length)return '';
+      return '<div class="card" style="margin-top:10px"><b class="small">روابط ذات صلة</b>'+
+        (out.length?'<div style="margin-top:6px"><span class="small muted">تُحيل إلى:</span> '+out.map(n=>'<a class="chip ref" href="#n-'+id+'-'+n+'">م'+n+'</a>').join('')+'</div>':'')+
+        (bk.length?'<div style="margin-top:6px"><span class="small muted">يُحال إليها من:</span> '+bk.map(i=>'<a class="chip" href="#r-'+id+'-'+i+'">م'+d.items[i].n+(d.items[i].r?' · لائحة':'')+'</a>').join('')+'</div>':'')+'</div>';
+    })()+
+    '<div class="card" style="margin-top:10px"><label class="small" for="nt"><b>ملاحظتي</b> <span class="muted">(تُحفظ على هذا الجهاز)</span></label><textarea id="nt" rows="3" style="width:100%;margin-top:6px;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)" placeholder="اكتب ملاحظتك على هذه المادة"></textarea></div>'+
+    '<div class="row w" style="margin-top:12px"><button class="btn ghost sm" id="sv">★ حفظ</button><button class="btn ghost sm" id="cmpb">قارن</button><button class="btn ghost sm" id="cp">نسخ النص</button><span class="small muted" style="align-self:center;text-align:center">ص '+it.p+' في الملف الأصلي</span></div>'+
+    '<div style="height:70px"></div>'+
+    '<div class="rnav"><a class="btn sm" id="nx" '+(idx<d.items.length-1?'href="#r-'+id+'-'+(idx+1)+'"':'aria-disabled="true" style="opacity:.4"')+'>التالي ←</a><div class="mid"><a href="#s-'+id+'">'+esc(s.s)+'</a></div><a class="btn sm" id="pv" '+(idx>0?'href="#r-'+id+'-'+(idx-1)+'"':'aria-disabled="true" style="opacity:.4"')+'>→ السابق</a></div>';
+    app.innerHTML=h;
+    const lbl=(isArt?it.t:'صفحة '+it.p)+' — '+s.s;
+    store('last',JSON.stringify({id,idx,t:lbl}));
+    const nkey=id+':'+idx;const nt=$('#nt');
+    const getN=()=>{try{return JSON.parse(store('notes')||'{}')}catch(e){return{}}};
+    if(nt){nt.value=(getN()[nkey]||{}).txt||'';let nT;
+      nt.oninput=()=>{clearTimeout(nT);nT=setTimeout(()=>{const o=getN();const v=nt.value.trim();if(v)o[nkey]={id,idx,t:lbl,txt:v};else delete o[nkey];store('notes',JSON.stringify(o))},400)}}
+    const svb=$('#sv');
+    const paint=()=>{svb.textContent=getSaved().some(x=>x.id===id&&x.idx===idx)?'★ محفوظة':'☆ حفظ'};paint();
+    svb.onclick=()=>{let l=getSaved();if(l.some(x=>x.id===id&&x.idx===idx))l=l.filter(x=>!(x.id===id&&x.idx===idx));else l.unshift({id,idx,t:lbl});store('saved',JSON.stringify(l.slice(0,60)));paint();toast('تم')};
+    $('#cmpb').onclick=()=>{CMP=[{id,idx},null];location.hash='#cmp'};
+    $('#cp').onclick=()=>{
+      const t=it.t+' — '+s.t+' (ص '+it.p+')\n\n'+it.x.filter(x=>x[0]!=='^').map(x=>x.replace(/^#+/,'')).join('\n');
+      const ok=()=>toast('تم النسخ');
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,()=>sel())}else sel();
+      function sel(){const r=document.createRange();r.selectNodeContents($('article.read'));const S=getSelection();S.removeAllRanges();S.addRange(r);toast('حدّد النص وانسخه')}
+    };
+    window.scrollTo(0,0);
+  });
+}
+
+function viewNum(id,n,p){
+  setTab('systems');app.innerHTML='<div class="loading">…</div>';
+  loadSys(id).then(d=>{
+    const i=findItem(d,n,p);
+    if(i<0){
+      const s=SMAP[id];setTitle(s.s,true,false);
+      app.innerHTML='<div class="note">لم أجد المادة '+n+' في هذا الملف. ربما لم تُستخرج بشكل صحيح، أو أنها ملغاة.</div><a class="btn" href="#a-'+id+'">تصفح كل المواد</a>';
+      return;
+    }
+    history.replaceState(null,'','#r-'+id+'-'+i);viewRead(id,i);
+  });
+}
+
+function viewSearch(){
+  setTab('search');setTitle('بحث',false,false);
+  let sel='all',shown=30;
+  app.innerHTML='<form class="search" id="sf"><input id="sq" type="search" placeholder="كلمة أو عبارة أو رقم مادة" aria-label="بحث" value="'+esc(LASTQ)+'"><button class="btn" type="submit">بحث</button></form>'+
+  '<div id="chips"></div><div id="sr"><p class="muted">اكتب كلمة مثل «الاستئناف» أو «مكافأة» أو رقم مادة مثل «84». يبحث في كل الأنظمة.</p></div>';
+  const chips=$('#chips');
+  chips.innerHTML='<span class="chip on" data-s="all">الكل</span>'+SYS.map(s=>'<span class="chip" data-s="'+s.id+'">'+esc(s.s)+'</span>').join('');
+  chips.onclick=e=>{const c=e.target.closest('.chip');if(!c)return;sel=c.dataset.s;chips.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));shown=30;run()};
+  let ready=false;
+  function ensure(){
+    if(ready)return Promise.resolve();
+    $('#sr').innerHTML='<div class="loading" id="ld">جارٍ تجهيز البحث…</div>';
+    return loadAll((a,b)=>{const l=$('#ld');if(l)l.textContent='جارٍ تجهيز البحث… '+a+'/'+b}).then(()=>{ready=true});
+  }
+  function run(){
+    LASTQ=$('#sq').value.trim();
+    if(!LASTQ){$('#sr').innerHTML='';return}
+    ensure().then(()=>{
+      const q=LASTQ;const nq=norm(q).trim();
+      const hl=hlFn(q);
+      const numM=nq.match(/^(?:الماده\s*)?\(?(\d{1,3})\)?$/);
+      const toks=qTokens(q).filter(Boolean);
+      const hits=[];
+      SYS.forEach(s=>{
+        if(sel!=='all'&&sel!==s.id)return;
+        const d=DATA[s.id];
+        d.items.forEach((it,i)=>{
+          let sc=0;
+          if(numM){if(it.n===parseInt(numM[1])&&d.mode==='articles')sc=100-(it.r?5:0)}
+          else if(toks.length){
+            let ok=true;
+            for(const t of toks){const c=it._n.split(t).length-1;if(!c){ok=false;break}sc+=Math.min(c,5)}
+            if(!ok)sc=0;else{if(norm(it.t).includes(toks[0]))sc+=3;if(toks.length>1&&it._n.includes(toks.join(' ')))sc+=8}
+          }
+          if(sc>0)hits.push([sc,s,it,i]);
+        });
+      });
+      hits.sort((a,b)=>b[0]-a[0]);
+      const rx=toks.length?new RegExp(tokRx(toks[0])):null;
+      const out=hits.slice(0,shown).map(([sc,s,it,i])=>{
+        const txt=it.x.filter(x=>x[0]!=='^').map(x=>x.replace(/^#+/,'')).join(' ');
+        let pos=0;if(rx){const m=rx.exec(txt);if(m)pos=Math.max(0,m.index-60)}
+        const sn=(pos>0?'… ':'')+txt.slice(pos,pos+190)+(txt.length>pos+190?' …':'');
+        return '<a class="hit" href="#r-'+s.id+'-'+i+'"><b>'+esc(d_label(s,it))+'</b> '+(it.r?'<span class="tag">لائحة</span> ':'')+'<div class="sn">'+hl(esc(sn))+'</div><div class="src">'+esc(s.s)+' · ص '+it.p+'</div></a>';
+      }).join('');
+      $('#sr').innerHTML='<p class="small muted">'+hits.length+' نتيجة'+(hits.length>shown?' (أول '+shown+')':'')+'</p>'+(out||'<p class="muted">لا نتائج. جرّب كلمة أقصر أو بدون «ال».</p>')+(hits.length>shown?'<div style="text-align:center"><button class="btn ghost sm" id="sm">عرض المزيد</button></div>':'');
+      const sm=$('#sm');if(sm)sm.onclick=()=>{shown+=30;run()};
+    });
+  }
+  function d_label(s,it){return DATA[s.id].mode==='articles'?it.t:'صفحة '+it.p}
+  $('#sf').onsubmit=e=>{e.preventDefault();shown=30;run()};
+  if(LASTQ)run();else setTimeout(()=>{const i=$('#sq');if(i)i.focus()},50);
+}
+
+function viewTools(){
+  setTab('tools');setTitle('الأدوات',false,false);
+  const T=[
+   ['train','التدريب','أكثر من 130 قضية ومحاكاة التقاضي'],
+   ['sim','محاكاة التقاضي','رفع دعوى، استئناف، نقض'],
+   ['paths','مسارات خطوة بخطوة','دعوى، اعتراض، تنفيذ، إنهاء عمل'],
+   ['notes','ملاحظاتي','ما كتبته تحت المواد'],
+   ['cmp','مقارنة مادتين','جنباً إلى جنب مع إبراز الاختلاف'],
+   ['finder','ماذا أفعل؟','اختر موقفك واعرف النظام والمواد'],
+   ['eosb','مكافأة نهاية الخدمة','حساب المستحق حسب سبب الانتهاء'],
+   ['notice','الإشعار والتعويض','مهلة الإشعار وتعويض الإنهاء'],
+   ['probation','مدة التجربة','متى تنتهي وما لا يدخل فيها'],
+   ['leave','الإجازات','سنوية ومرضية وحالات خاصة'],
+   ['deadline','مواعيد الاعتراض','آخر يوم للاستئناف والنقض والتظلم'],
+   ['rules','بطاقات القواعد الكلية','41 قاعدة وتحدي الكلمة الناقصة'],
+   ['quiz','اختبر نفسك','أسئلة سريعة من المواد']
+  ];
+  app.innerHTML='<div class="grid two">'+T.map(t=>'<a class="tile" href="#t-'+t[0]+'"><b>'+t[1]+'</b><span>'+t[2]+'</span></a>').join('')+'</div>'+disc();
+}
+
+/* ---- tool helpers ---- */
+const D0=()=>{const n=new Date();return new Date(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))};
+const iso=d=>d.toISOString().slice(0,10);
+const parseD=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||'');return m?new Date(Date.UTC(+m[1],+m[2]-1,+m[3])):null};
+const addDays=(d,n)=>new Date(d.getTime()+n*86400000);
+function fmtG(d){try{return d.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}catch(e){return iso(d)}}
+function fmtH(d){try{return d.toLocaleDateString('ar-SA-u-ca-islamic-umalqura-nu-latn',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}catch(e){return ''}}
+function ref(id,n,p,label){return '<a class="chip ref" href="#n-'+id+'-'+n+(p?'-'+p:'')+'">'+esc(label)+'</a>'}
+function toolShell(title,intro,body){setTab('tools');setTitle(title,true,false);app.innerHTML='<h2 style="margin-top:0">'+esc(title)+'</h2><p class="muted">'+intro+'</p>'+body+'<div class="note">أداة مساعدة للحساب التقريبي بحسب نص المواد المذكورة، وليست حكماً ولا استشارة. تحقق من العقد والحالة الواقعية.</div>'}
+function fld(id,label,type,val,extra){return '<div class="field"><label for="'+id+'">'+label+'</label><input id="'+id+'" type="'+type+'" '+(val!=null?'value="'+val+'" ':'')+(extra||'')+'></div>'}
+function diffYMD(a,b){ // inclusive of last day
+  let end=addDays(b,1);let y=end.getUTCFullYear()-a.getUTCFullYear(),m=end.getUTCMonth()-a.getUTCMonth(),d=end.getUTCDate()-a.getUTCDate();
+  if(d<0){m--;d+=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth(),0)).getUTCDate()}
+  if(m<0){y--;m+=12}
+  return {y,m,d,yrs:y+m/12+d/365};
+}
+
+function toolEosb(){
+  toolShell('مكافأة نهاية الخدمة','تُحسب على الأجر الأخير. الأساس: نصف شهر عن كل سنة من الخمس الأولى، وشهر عن كل سنة بعدها، وبنسبة الكسور.',
+  fld('w','الأجر الشهري الأخير (ريال)','number','','inputmode="decimal" min="0" step="any" placeholder="مثال: 8000"')+
+  '<div class="row">'+fld('d1','بداية العمل','date','2018-01-01')+fld('d2','نهاية العمل','date',iso(D0()))+'</div>'+
+  '<div class="field"><label for="why">سبب انتهاء العلاقة</label><select id="why">'+
+   '<option value="full">انتهاء العقد، أو إنهاؤه من صاحب العمل (م84)</option>'+
+   '<option value="res">استقالة العامل (م85)</option>'+
+   '<option value="fm">قوة قاهرة، أو ترك العمل لأحد أسباب م81 (مكافأة كاملة)</option>'+
+   '<option value="wom">عاملة أنهت العقد خلال 6 أشهر من الزواج أو 3 أشهر من الوضع (م87)</option>'+
+   '<option value="m80">فسخ من صاحب العمل لإحدى حالات م80 (بلا مكافأة)</option></select></div>'+
+  '<div id="out" class="result"></div>'+
+  '<div style="margin-top:10px">'+ref('amal',84,null,'م84')+ref('amal',85,null,'م85')+ref('amal',87,null,'م87')+ref('amal',80,null,'م80')+ref('amal',81,null,'م81')+'</div>'+
+  '<p class="small muted">الأجر المعتمد في المادة 84 هو «الأجر الأخير»، وتعريف الأجر الأساسي في المادة 2: كل ما يعطى للعامل مقابل عمله مضافاً إليه العلاوات الدورية.</p>');
+  const calc=()=>{
+    const w=parseFloat($('#w').value),a=parseD($('#d1').value),b=parseD($('#d2').value),why=$('#why').value,o=$('#out');
+    if(!(w>0)||!a||!b||b<a){o.innerHTML='<div class="muted">أدخل الأجر وتاريخي البداية والنهاية.</div>';return}
+    const df=diffYMD(a,b),Y=df.yrs;
+    const first=Math.min(Y,5)*0.5*w,rest=Math.max(Y-5,0)*1*w,full=first+rest;
+    let share=1,why_t='مكافأة كاملة';
+    if(why==='res'){if(Y<2){share=0;why_t='لا تستحق المكافأة: الاستقالة قبل إتمام سنتين'}else if(Y<=5){share=1/3;why_t='ثلث المكافأة (سنتان فأكثر حتى خمس سنوات)'}else if(Y<10){share=2/3;why_t='ثلثا المكافأة (أكثر من خمس وأقل من عشر)'}else why_t='المكافأة كاملة (عشر سنوات فأكثر)'}
+    if(why==='m80'){share=0;why_t='الفسخ وفق م80 يكون دون مكافأة'}
+    o.innerHTML='<div class="card"><div class="kv"><span>مدة الخدمة</span><b>'+df.y+' سنة · '+df.m+' شهر · '+df.d+' يوم</b></div>'+
+    '<div class="kv"><span>عن أول 5 سنوات (نصف شهر لكل سنة)</span><b>'+money(first)+'</b></div>'+
+    '<div class="kv"><span>عما زاد على 5 سنوات (شهر لكل سنة)</span><b>'+money(rest)+'</b></div>'+
+    '<div class="kv"><span>المكافأة الكاملة</span><b>'+money(full)+'</b></div>'+
+    '<div class="kv"><span>الحالة</span><b style="text-align:left">'+why_t+'</b></div></div>'+
+    '<div class="card" style="margin-top:10px;text-align:center"><div class="muted small">المستحق</div><div class="big">'+money(full*share)+'</div></div>';
+  };
+  ['w','d1','d2','why'].forEach(i=>$('#'+i).addEventListener('input',calc));calc();
+}
+
+function toolNotice(){
+  toolShell('الإشعار والتعويض','لعقد العمل الذي ينهيه أحد الطرفين. يحسب مهلة الإشعار، وبدلها إن لم تُراعَ، والتعويض إن كان الإنهاء بلا سبب مشروع.',
+  '<div class="field"><label for="ct">نوع العقد</label><select id="ct"><option value="open">غير محدد المدة</option><option value="fixed">محدد المدة</option></select></div>'+
+  '<div class="field"><label for="by">من أنهى العقد؟</label><select id="by"><option value="er">صاحب العمل</option><option value="ee">العامل</option></select></div>'+
+  '<div class="field"><label for="pm">الأجر يُدفع</label><select id="pm"><option value="m">شهرياً</option><option value="o">بغير الشهري</option></select></div>'+
+  fld('nw','الأجر الشهري (ريال)','number','','inputmode="decimal" min="0" step="any" placeholder="مثال: 8000"')+
+  '<div class="row">'+fld('ny','سنوات الخدمة','number','3','inputmode="decimal" min="0" step="any"')+fld('nrem','الأشهر المتبقية من العقد المحدد','number','0','inputmode="decimal" min="0" step="any"')+'</div>'+
+  fld('ng','عدد أيام الإشعار التي أُعطيت فعلاً','number','0','inputmode="numeric" min="0"')+
+  '<div class="field"><label for="vr">هل الإنهاء لسبب مشروع؟</label><select id="vr"><option value="y">نعم، لسبب مشروع</option><option value="n">لا، لسبب غير مشروع</option></select></div>'+
+  '<div id="out" class="result"></div><div style="margin-top:10px">'+ref('amal',75,null,'م75')+ref('amal',76,null,'م76')+ref('amal',77,null,'م77')+'</div>');
+  const calc=()=>{
+    const w=parseFloat($('#nw').value),y=parseFloat($('#ny').value)||0,rem=parseFloat($('#nrem').value)||0,given=parseFloat($('#ng').value)||0;
+    const ct=$('#ct').value,by=$('#by').value,pm=$('#pm').value,vr=$('#vr').value,o=$('#out');
+    if(!(w>0)){o.innerHTML='<div class="muted">أدخل الأجر الشهري.</div>';return}
+    let h='<div class="card">';
+    if(ct==='open'){
+      const need=(pm==='m'&&by==='er')?60:30;
+      const miss=Math.max(0,need-given);const pay=w/30*miss;
+      h+='<div class="kv"><span>مهلة الإشعار المطلوبة</span><b>'+need+' يوماً</b></div>'+
+         '<div class="kv"><span>المتبقي دون إشعار</span><b>'+miss+' يوماً</b></div>'+
+         '<div class="kv"><span>بدل الإشعار (أجر المدة المتروكة)</span><b>'+money(pay)+'</b></div>';
+    }else h+='<div class="kv"><span>الإشعار</span><b style="text-align:left">قاعدة الإشعار في م75 للعقود غير المحددة المدة</b></div>';
+    let comp=0;
+    if(vr==='n'){
+      comp=ct==='open'?(w/30*15*y):(w*rem);
+      const mn=w*2;const fin=Math.max(comp,mn);
+      h+='<div class="kv"><span>تعويض الإنهاء بلا سبب مشروع '+(ct==='open'?'(15 يوماً عن كل سنة)':'(أجر المدة الباقية)')+'</span><b>'+money(comp)+'</b></div>'+
+         '<div class="kv"><span>الحد الأدنى (أجر شهرين)</span><b>'+money(mn)+'</b></div>'+
+         '<div class="kv"><span>التعويض بعد تطبيق الحد الأدنى</span><b>'+money(fin)+'</b></div>';
+      comp=fin;
+    }else h+='<div class="kv"><span>تعويض الإنهاء</span><b>لا ينطبق (الإنهاء لسبب مشروع)</b></div>';
+    h+='</div><p class="small muted">ملاحظة: م77 تقول إن هذا التعويض يُستحق «ما لم يتضمن العقد تعويضاً محدداً». وبدل الإشعار في م76 يقابل أجر مدة الإشعار نفسها.</p>';
+    o.innerHTML=h;
+  };
+  ['ct','by','pm','nw','ny','nrem','ng','vr'].forEach(i=>$('#'+i).addEventListener('input',calc));calc();
+}
+
+function toolProbation(){
+  toolShell('مدة التجربة','يجب النص على التجربة صراحة في العقد، ولا يزيد مجموعها على 180 يوماً. لا يدخل في حسابها عيدا الفطر والأضحى واليوم الوطني ويوم التأسيس والإجازة المرضية (اللائحة).',
+  '<div class="row">'+fld('ps','بداية العمل','date',iso(D0()))+fld('pd','مدة التجربة المتفق عليها (يوم)','number','90','inputmode="numeric" min="1"')+'</div>'+
+  fld('px','عدد أيام الإجازات التي لا تُحسب (أعياد وإجازة مرضية)','number','0','inputmode="numeric" min="0"')+
+  '<div id="out" class="result"></div><div style="margin-top:10px">'+ref('amal',53,null,'م53 واللائحة')+'</div>');
+  const calc=()=>{
+    const s=parseD($('#ps').value),d=parseInt($('#pd').value)||0,x=parseInt($('#px').value)||0,o=$('#out');
+    if(!s||d<1){o.innerHTML='';return}
+    const end=addDays(s,d-1+x);
+    let h='<div class="card"><div class="kv"><span>آخر يوم في التجربة</span><b>'+fmtG(end)+'</b></div><div class="kv"><span>هجرياً</span><b>'+fmtH(end)+'</b></div></div>';
+    if(d>180)h+='<div class="badbox" style="margin-top:10px">المدة المتفق عليها تزيد على 180 يوماً، وهذا أكثر مما تجيزه المادة 53.</div>';
+    h+='<p class="small muted">الحساب يعدّ يوم البداية يوماً أول. لم أتحقق من طريقة عدّ يوم البداية في اللائحة، فراجع النص عند الخلاف.</p>';
+    o.innerHTML=h;
+  };
+  ['ps','pd','px'].forEach(i=>$('#'+i).addEventListener('input',calc));calc();
+}
+
+function toolLeave(){
+  toolShell('الإجازات','سنوية ومرضية وحالات خاصة من نظام العمل.',
+  '<h3>الإجازة السنوية</h3>'+fld('ly','سنوات الخدمة المتصلة','number','2','inputmode="decimal" min="0" step="any"')+
+  fld('lm','أشهر العمل في السنة الأخيرة (لاحتساب بدل الإجازة غير المستعملة)','number','6','inputmode="numeric" min="0" max="12"')+
+  '<div id="o1" class="result"></div>'+
+  '<h3>الإجازة المرضية في السنة الواحدة</h3>'+fld('ls','مجموع أيام المرض المثبتة','number','45','inputmode="numeric" min="0" max="120"')+
+  '<div id="o2" class="result"></div>'+
+  '<h3>حالات أخرى</h3><div class="card"><ul class="pts">'+
+  '<li>زواج أو وفاة زوج أو أصل أو فرع: 5 أيام بأجر كامل. وفاة أخ أو أخت: 3 أيام. ولادة مولود له: 3 أيام خلال 7 أيام من الولادة. '+ref('amal',113,null,'م113')+'</li>'+
+  '<li>الحج لمرة واحدة: من 10 إلى 15 يوماً بأجر، بشرط سنتين متصلتين في العمل. '+ref('amal',114,null,'م114')+'</li>'+
+  '<li>إجازة الوضع: 12 أسبوعاً بأجر كامل، منها وجوباً 6 أسابيع بعد الوضع. '+ref('amal',151,null,'م151')+'</li>'+
+  '<li>عدة الوفاة للمسلمة: أربعة أشهر وعشرة أيام بأجر كامل. '+ref('amal',160,null,'م160')+'</li>'+
+  '<li>ساعات العمل: 8 يومياً أو 48 أسبوعياً، وفي رمضان للمسلمين 6 أو 36. '+ref('amal',98,null,'م98')+'</li></ul></div>');
+  const calc=()=>{
+    const y=parseFloat($('#ly').value)||0,m=Math.min(12,Math.max(0,parseInt($('#lm').value)||0));
+    const ent=y>=5?30:21;
+    $('#o1').innerHTML='<div class="card"><div class="kv"><span>استحقاق السنة الكاملة</span><b>'+ent+' يوماً</b></div><div class="kv"><span>عن '+m+' أشهر من السنة</span><b>'+fmtN(ent*m/12,1)+' يوماً</b></div></div><p class="small muted">يستحق أجر الإجازة عن أجزاء السنة بنسبة ما قضاه العامل (م111). '+ref('amal',109,null,'م109')+ref('amal',111,null,'م111')+'</p>';
+    const s=Math.max(0,parseInt($('#ls').value)||0);
+    const a=Math.min(s,30),b=Math.min(Math.max(s-30,0),60),c=Math.min(Math.max(s-90,0),30),ex=Math.max(s-120,0);
+    $('#o2').innerHTML='<div class="card"><div class="kv"><span>بأجر كامل (أول 30)</span><b>'+a+' يوماً</b></div><div class="kv"><span>بثلاثة أرباع الأجر (60 التالية)</span><b>'+b+' يوماً</b></div><div class="kv"><span>بدون أجر (30 التالية)</span><b>'+c+' يوماً</b></div>'+(ex?'<div class="kv"><span>خارج ما نصت عليه المادة</span><b>'+ex+' يوماً</b></div>':'')+'</div><p class="small muted">'+ref('amal',117,null,'م117')+'</p>';
+  };
+  ['ly','lm','ls'].forEach(i=>$('#'+i).addEventListener('input',calc));calc();
+}
+
+const DL=[
+ {k:'a',t:'استئناف أو تدقيق حكم (المرافعات)',days:30,sys:'murafaat',n:187,p:98,st:'تسلّم صورة صك الحكم أو التاريخ المحدد لتسلمها (م179)',ov:true},
+ {k:'b',t:'استئناف حكم مستعجل (المرافعات)',days:10,sys:'murafaat',n:187,p:98,st:'تسلّم صورة صك الحكم أو التاريخ المحدد لتسلمها',ov:true},
+ {k:'c',t:'طلب النقض (المرافعات)',days:30,sys:'murafaat',n:194,p:100,st:'بداية موعد الاعتراض على الحكم',ov:true},
+ {k:'d',t:'طلب النقض في حكم مستعجل (المرافعات)',days:15,sys:'murafaat',n:194,p:100,st:'بداية موعد الاعتراض على الحكم',ov:true},
+ {k:'e',t:'استئناف حكم تجاري',days:30,sys:'tijariya',n:79,p:68,st:'التاريخ المحدد لتسليم صورة نسخة الحكم'},
+ {k:'f',t:'استئناف حكم تجاري في الاختصاص أو الدعاوى المستعجلة',days:10,sys:'tijariya',n:79,p:68,st:'التاريخ المحدد لتسليم صورة نسخة الحكم'},
+ {k:'g',t:'الاعتراض بطلب الاستئناف أو التدقيق (الجزائية)',days:30,sys:'jazaiya',n:194,p:93,st:'تاريخ الحكم أو إعلامه بحسب النظام (راجع المادة)'},
+ {k:'h',t:'التظلم من أمر أو قرار تنفيذ (10 أيام عمل)',days:10,work:true,sys:'tanfeedh',n:46,p:67,st:'اليوم التالي لتاريخ إتاحة الاطلاع على القرار'}
+];
+function toolDeadline(){
+  toolShell('مواعيد الاعتراض','اختر نوع الاعتراض وأدخل تاريخ البداية. تُحسب المدة دون يوم البداية، كما تقرر المادة 22 من المرافعات.',
+  '<div class="field"><label for="dk">نوع الموعد</label><select id="dk">'+DL.map(x=>'<option value="'+x.k+'">'+esc(x.t)+'</option>').join('')+'</select></div>'+
+  fld('ds','تاريخ بداية الموعد','date',iso(D0()))+
+  '<div id="hint" class="small muted" style="margin:-6px 0 10px"></div>'+
+  '<label class="small" style="display:flex;gap:8px;align-items:center;margin-bottom:12px" id="ovl"><input type="checkbox" id="ov" style="width:20px;height:20px"> المحكوم عليه مقيم خارج المملكة (+60 يوماً، م21 مرافعات)</label>'+
+  '<div id="out" class="result"></div>');
+  const calc=()=>{
+    const x=DL.find(z=>z.k===$('#dk').value),s=parseD($('#ds').value),o=$('#out');
+    $('#hint').textContent='بداية الموعد: '+x.st;
+    $('#ovl').style.display=x.ov?'flex':'none';
+    if(!s){o.innerHTML='';return}
+    let end,desc;
+    if(x.work){let d=s,c=0;while(c<x.days){d=addDays(d,1);const wd=d.getUTCDay();if(wd!==5&&wd!==6)c++}end=d;desc=x.days+' أيام عمل (افتراض: الجمعة والسبت عطلة)'}
+    else{let n=x.days+((x.ov&&$('#ov').checked)?60:0);end=addDays(s,n);desc=n+' يوماً'}
+    const wd=end.getUTCDay();let h='<div class="card"><div class="kv"><span>المدة</span><b>'+desc+'</b></div><div class="kv"><span>آخر يوم</span><b style="text-align:left">'+fmtG(end)+'</b></div><div class="kv"><span>هجرياً</span><b>'+fmtH(end)+'</b></div>';
+    const left=Math.round((end-D0())/86400000);
+    h+='<div class="kv"><span>المتبقي من اليوم</span><b>'+(left>=0?left+' يوماً':'انتهى منذ '+(-left)+' يوماً')+'</b></div></div>';
+    if(!x.work&&(wd===5||wd===6)){const nx=addDays(end,wd===5?2:1);h+='<div class="note">يصادف آخر الموعد يوم عطلة أسبوعية. إن كان عطلة رسمية يمتد الموعد إلى أول يوم عمل بعدها (م22 مرافعات)، أي نحو '+fmtG(nx)+'. تأكد من التقويم الرسمي ولا تعتمد على هذا الامتداد دون تحقق.</div>'}
+    h+='<div style="margin-top:8px">'+ref(x.sys,x.n,x.p,'نص المادة '+x.n)+ref('murafaat',22,17,'م22 احتساب المواعيد')+'</div>';
+    h+='<p class="small muted">المدة بالأيام تتساوى في التقويمين الهجري والميلادي، لكن النظام ينص على الحساب بالتقويم الهجري، فاعتمد التاريخ الهجري عند التسجيل.</p>';
+    o.innerHTML=h;
+  };
+  ['dk','ds','ov'].forEach(i=>$('#'+i).addEventListener('input',calc));calc();
+}
+
+const RULES=[
+['الأمور بمقاصدها','يُحكم على التصرف بحسب نية صاحبه وغرضه.'],
+['العبرة في العقود بالمقاصد والمعاني لا بالألفاظ والمباني','يُنظر إلى حقيقة ما أراده المتعاقدان لا إلى الألفاظ التي استعملاها.'],
+['العادة مُحكَّمة','العرف الشائع يُرجع إليه عند عدم وجود نص أو اتفاق.'],
+['التعيين بالعرف كالتعيين بالنص','ما حدده العرف يُعامل كأنه منصوص عليه.'],
+['المعروف عرفًا كالمشروط شرطًا','ما جرى به العرف بين الناس كأنه مشروط في العقد.'],
+['الممتنع عادة كالممتنع حقيقة','ما لا يمكن وقوعه في المعتاد يُعامل كأنه مستحيل.'],
+['اليقين لا يزول بالشك','ما ثبت بيقين لا يُلغى بمجرد الشك.'],
+['الأصل بقاء ما كان على ما كان','يُستصحب الوضع القائم حتى يثبت ما يغيّره.'],
+['الأصل براءة الذمة','الأصل أن الشخص غير مدين حتى يثبت العكس.'],
+['الأصل في العقود والشروط الصحة واللزوم','العقد صحيح وملزم ما لم يثبت ما يبطله.'],
+['الأصل في الصفات العارضة العدم','من ادّعى صفة طارئة فعليه إثباتها.'],
+['الأصل إضافة الحادث إلى أقرب أوقاته','يُنسب الأمر الحادث إلى أقرب وقت ممكن ما لم يثبت خلافه.'],
+['لا ينسب إلى ساكت قول، لكن السكوت في معرض الحاجة إلى البيان بيان','السكوت لا يُعد قولاً، لكنه يُعد بياناً إذا كان الموقف يستدعي الكلام.'],
+['لا عبرة بالدلالة في مقابلة التصريح','النص الصريح مقدَّم على ما يُفهم من القرائن.'],
+['لا عبرة بالظن البين خطؤه','لا يُبنى حكم على ظن ظهر خطؤه.'],
+['الضرر يزال','يجب رفع الضرر الواقع.'],
+['الضرر لا يزال بمثله','لا يُرفع ضرر بإحداث ضرر مماثل.'],
+['يُدفع الضرر الأشد بالضرر الأخف','عند التعارض يُتحمَّل الأخف لدفع الأشد.'],
+['درء المفاسد مقدم على جلب المصالح','دفع الضرر أولى من تحصيل النفع عند التعارض.'],
+['إذا تعارض المانع والمقتضي قُدِّم المانع','إذا وُجد سبب للحكم ومانع منه، يُقدَّم المانع.'],
+['المشقة تجلب التيسير','الصعوبة الشديدة سبب للتخفيف.'],
+['الضرورات تقدر بقدرها','الرخصة للضرورة تقتصر على قدر الحاجة.'],
+['الاضطرار لا يُبطل حق الغير','الضرورة لا تُسقط حق الآخرين، ويبقى الضمان.'],
+['الأصل في الكلام الحقيقة','يُحمل الكلام على معناه الحقيقي ما لم يوجد ما يصرفه.'],
+['إعمال الكلام أولى من إهماله','يُفسَّر الكلام على وجه يعطيه أثراً بدل إلغائه.'],
+['المطلق يجري على إطلاقه؛ ما لم يقم دليل التقييد نصًّا أو دلالة','النص المطلق يبقى على إطلاقه ما لم يرد ما يقيّده.'],
+['الوصف في الحاضر لغو وفي الغائب معتبر','وصف شيء حاضر معيَّن لا أثر له، أما في الغائب فيُعتدّ به.'],
+['التابع تابع','التابع يأخذ حكم أصله.'],
+['يُغتفر في التوابع ما لا يُغتفر في غيرها','يُتسامح في التوابع ما لا يُتسامح في الأصول.'],
+['يُغتفر في البقاء ما لا يُغتفر في الابتداء','يُتسامح في استمرار الأمر القائم أكثر من إنشائه ابتداءً.'],
+['إذا سقط الأصل سقط الفرع','بسقوط الأصل يسقط ما بُني عليه.'],
+['لا مساغ للاجتهاد في مورد النص','لا اجتهاد مع وجود نص صريح.'],
+['على اليد ما أخذت حتى تؤديه','من أخذ مال غيره فعليه ردّه أو ضمانه.'],
+['الخراج بالضمان','من يتحمل ضمان الشيء يستحق غلّته ومنفعته.'],
+['ما لا يتم الواجب إلا به فهو واجب','ما يتوقف عليه أداء الواجب يكون واجباً.'],
+['إذا زال المانع عاد الممنوع','إذا زال المانع رجع الحكم.'],
+['ما ثبت لعذر يزول بزواله','ما أُبيح لعذر ينتهي بانتهاء العذر.'],
+['الساقط لا يعود','الحق الذي سقط لا يعود إلا بسبب جديد.'],
+['إذا تعذَّر الأصل يُصار إلى البدل','إذا تعذر الأصل يُنتقل إلى البديل.'],
+['من سعى في نقض ما تمَّ من جهته فسعيه مردودٌ عليه','من تصرف ثم سعى في نقض تصرفه لا يُقبل نقضه.'],
+['الجهل بالحكم ليس عذرًا','لا يُعذر أحد بجهله بالنظام أو الحكم.']
+];
+function toolRules(){
+  setTab('tools');setTitle('بطاقات القواعد الكلية',true,false);
+  let mode='list',filt='';
+  const head='<h2 style="margin-top:0">بطاقات القواعد الكلية</h2><p class="muted">القواعد الواردة في المادة 720 من نظام المعاملات المدنية. نصّ القاعدة من النظام، وسطر «بالمعنى» تبسيط من إعدادي وليس من النص.</p>'+
+   '<div style="margin-bottom:10px"><span class="chip on" data-m="list">كل القواعد</span><span class="chip" data-m="cloze">تحدي الكلمة الناقصة</span> '+ref('muamalat',720,181,'نص المادة 720')+'</div><div id="tb"></div>';
+  app.innerHTML=head;
+  app.querySelectorAll('[data-m]').forEach(c=>c.onclick=()=>{mode=c.dataset.m;app.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('on',x===c));draw()});
+  function draw(){mode==='list'?drawList():drawCloze()}
+  function drawList(){
+    $('#tb').innerHTML='<form class="search" onsubmit="return false"><input id="rf" type="search" placeholder="ابحث في القواعد" value="'+esc(filt)+'"></form><div id="rl"></div>';
+    const upd=()=>{const q=norm(filt);$('#rl').innerHTML=RULES.map((r,i)=>[r,i]).filter(([r])=>!q||norm(r[0]+' '+r[1]).includes(q)).map(([r,i])=>'<details class="card" style="margin-bottom:8px"><summary style="cursor:pointer;font-weight:600"><span class="tag">'+(i+1)+'</span> '+esc(r[0])+'</summary><p class="muted" style="margin:8px 0 0">بالمعنى: '+esc(r[1])+'</p></details>').join('')};
+    $('#rf').oninput=e=>{filt=e.target.value;upd()};upd();
+  }
+  let score=0,tot=0;
+  function drawCloze(){
+    const i=Math.floor(Math.random()*RULES.length),r=RULES[i][0];
+    const words=r.split(' ');
+    const cand=words.map((w,k)=>[w,k]).filter(([w])=>norm(w).length>=4);
+    if(!cand.length)return drawCloze();
+    const [ans,k]=cand[Math.floor(Math.random()*cand.length)];
+    const pool=[...new Set(RULES.flatMap(x=>x[0].split(' ')).filter(w=>norm(w).length>=4&&norm(w)!==norm(ans)))];
+    const opts=[ans];while(opts.length<4){const w=pool[Math.floor(Math.random()*pool.length)];if(!opts.some(o=>norm(o)===norm(w)))opts.push(w)}
+    opts.sort(()=>Math.random()-.5);
+    $('#tb').innerHTML='<div class="small muted">النتيجة: '+score+' / '+tot+'</div><div class="card cloze">'+words.map((w,j)=>j===k?'<u>'+esc(w)+'</u>':esc(w)).join(' ')+'</div><div style="margin-top:12px" id="op">'+opts.map(o=>'<button class="opt" data-o="'+esc(o)+'">'+esc(o)+'</button>').join('')+'</div><div id="fb"></div>';
+    $('#op').onclick=e=>{
+      const b=e.target.closest('.opt');if(!b||b.disabled)return;
+      tot++;const ok=norm(b.dataset.o)===norm(ans);if(ok)score++;
+      document.querySelectorAll('#op .opt').forEach(x=>{x.disabled=true;if(norm(x.dataset.o)===norm(ans))x.classList.add('good')});
+      if(!ok)b.classList.add('bad');
+      document.querySelector('.cloze u').style.color='inherit';
+      $('#fb').innerHTML='<div class="'+(ok?'okbox':'badbox')+'" style="margin-top:6px">'+(ok?'أحسنت.':'الكلمة الصحيحة: '+esc(ans))+' <div class="small" style="margin-top:4px">بالمعنى: '+esc(RULES[i][1])+'</div></div><div style="margin-top:10px"><button class="btn" id="nx2">قاعدة أخرى</button></div>';
+      $('#nx2').onclick=drawCloze;
+    };
+  }
+  draw();
+}
+
+const QZ=[
+ ['ما أقصى مدة للتجربة في عقد العمل؟',['90 يوماً','120 يوماً','180 يوماً','270 يوماً'],2,'م53 من نظام العمل: لا يزيد مجموع المدة على 180 يوماً.',['amal',53]],
+ ['عقد غير محدد المدة بأجر شهري. كم يوماً إشعاراً على صاحب العمل لإنهائه؟',['30 يوماً','45 يوماً','60 يوماً','90 يوماً'],2,'م75: 30 يوماً من العامل، و60 يوماً من صاحب العمل.',['amal',75]],
+ ['الإجازة السنوية بعد خمس سنوات متصلة؟',['21 يوماً','25 يوماً','30 يوماً','35 يوماً'],2,'م109: 21 يوماً، وتزاد إلى 30 بعد خمس سنوات متصلة.',['amal',109]],
+ ['أول 30 يوماً من الإجازة المرضية تكون بـ:',['أجر كامل','ثلاثة أرباع الأجر','نصف الأجر','بدون أجر'],0,'م117: أجر كامل عن الثلاثين الأولى.',['amal',117]],
+ ['مهلة تصفية حقوق العامل إذا كان العامل هو من أنهى العقد؟',['يوم واحد','أسبوع','أسبوعان','شهر'],2,'م88: أسبوع في الحالة العامة، وأسبوعان إذا كان العامل هو الذي أنهى العقد.',['amal',88]],
+ ['مدة إجازة الوضع بأجر كامل؟',['6 أسابيع','10 أسابيع','12 أسبوعاً','16 أسبوعاً'],2,'م151: اثنا عشر أسبوعاً منها وجوباً الأسابيع الستة التالية للوضع.',['amal',151]],
+ ['مدة الاعتراض بطلب الاستئناف أو التدقيق في المرافعات؟',['10 أيام','15 يوماً','30 يوماً','60 يوماً'],2,'م187: ثلاثون يوماً.',['murafaat',187,98]],
+ ['مدة الاعتراض على الحكم المستعجل بطلب الاستئناف؟',['5 أيام','10 أيام','15 يوماً','30 يوماً'],1,'م187: الأحكام المستعجلة عشرة أيام.',['murafaat',187,98]],
+ ['مدة الاعتراض بطلب النقض في المسائل المستعجلة؟',['5 أيام','10 أيام','15 يوماً','30 يوماً'],2,'م194: خمسة عشر يوماً.',['murafaat',194,100]],
+ ['عند حساب موعد بالأيام، ماذا عن يوم الإعلان؟',['يُحسب يوماً أول','لا يُحسب','يُحسب نصف يوم','يُحسب فقط إن كان يوم عمل'],1,'م22: لا يحسب يوم الإعلان أو اليوم الذي حدث فيه الأمر المجري للموعد.',['murafaat',22,17]],
+ ['التصرف الذي تزيد قيمته على كم يجب إثباته بالكتابة؟',['10 آلاف ريال','50 ألف ريال','100 ألف ريال','مليون ريال'],2,'م66 من نظام الإثبات: مائة ألف ريال أو غير محدد القيمة.',['ithbat',66,54]],
+ ['اليمين التي يؤديها المدعى عليه لدفع الدعوى ويجوز ردها؟',['اليمين المتممة','اليمين الحاسمة','يمين الاستظهار','يمين الشهود'],1,'م92: اليمين الحاسمة يؤديها المدعى عليه ويجوز ردها على المدعي.',['ithbat',92,72]],
+ ['بحسب م46 من نظام التنفيذ، يُرفع التظلم من قرار التنفيذ خلال:',['3 أيام عمل','10 أيام عمل','30 يوماً','60 يوماً'],1,'م46: عشرة أيام عمل من اليوم التالي لتاريخ إتاحة الاطلاع على القرار.',['tanfeedh',46,67]],
+ ['من شروط أمر الأداء في المحاكم التجارية أن يكون الحق:',['ثابتاً بالكتابة','محل نزاع','مؤجل الأداء','غير محدد المقدار'],0,'م67: ثابتاً بالكتابة، والدين حالّ الأداء، ومعيّن المقدار.',['tijariya',67,60]],
+ ['الاعتراض على الأحكام الجزائية بطلب الاستئناف أو التدقيق خلال:',['10 أيام','15 يوماً','30 يوماً','90 يوماً'],2,'م194 من نظام الإجراءات الجزائية: ثلاثون يوماً وإلا سقط الحق.',['jazaiya',194,93]]
+];
+function toolQuiz(){
+  setTab('tools');setTitle('اختبر نفسك',true,false);
+  const order=QZ.map((_,i)=>i).sort(()=>Math.random()-.5).slice(0,10);let k=0,sc=0;
+  function show(){
+    if(k>=order.length){app.innerHTML='<h2 style="margin-top:0">انتهى الاختبار</h2><div class="card" style="text-align:center"><div class="muted">نتيجتك</div><div class="big">'+sc+' / '+order.length+'</div></div><div style="margin-top:12px"><button class="btn" id="rs">اختبار جديد</button></div>';$('#rs').onclick=()=>toolQuiz();return}
+    const q=QZ[order[k]];
+    app.innerHTML='<div class="small muted">السؤال '+(k+1)+' من '+order.length+'</div><div class="prog"><i style="width:'+(k/order.length*100)+'%"></i></div><h2 style="margin-top:0">'+esc(q[0])+'</h2><div id="op">'+q[1].map((o,i)=>'<button class="opt" data-i="'+i+'">'+esc(o)+'</button>').join('')+'</div><div id="fb"></div>';
+    $('#op').onclick=e=>{
+      const b=e.target.closest('.opt');if(!b||b.disabled)return;const i=+b.dataset.i;const ok=i===q[2];if(ok)sc++;
+      document.querySelectorAll('#op .opt').forEach(x=>{x.disabled=true;if(+x.dataset.i===q[2])x.classList.add('good')});if(!ok)b.classList.add('bad');
+      $('#fb').innerHTML='<div class="'+(ok?'okbox':'badbox')+'">'+(ok?'صحيح. ':'ليست الإجابة الصحيحة. ')+esc(q[3])+'</div><div style="margin-top:10px;display:flex;gap:8px;align-items:center"><button class="btn" id="nq">'+(k+1<order.length?'السؤال التالي':'النتيجة')+'</button>'+ref(q[4][0],q[4][1],q[4][2],'اقرأ المادة')+'</div>';
+      $('#nq').onclick=()=>{k++;show()};
+    };
+  }
+  show();
+}
+
+const SCN=[
+ ['فُصلت من العمل أو أريد إنهاء العقد',[['amal',75,null,'م75 الإشعار'],['amal',76,null,'م76 بدل الإشعار'],['amal',77,null,'م77 التعويض'],['amal',80,null,'م80 الفسخ دون مكافأة'],['amal',84,null,'م84 المكافأة'],['amal',88,null,'م88 تصفية الحقوق']],['eosb','notice']],
+ ['أريد معرفة إجازاتي',[['amal',109,null,'م109 السنوية'],['amal',117,null,'م117 المرضية'],['amal',151,null,'م151 الوضع'],['amal',113,null,'م113 الزواج والوفاة']],['leave']],
+ ['صدر ضدي حكم وأريد الاعتراض',[['murafaat',179,95,'م179 بداية الموعد'],['murafaat',187,98,'م187 الاستئناف'],['murafaat',194,100,'م194 النقض'],['tijariya',79,68,'م79 تجاري'],['jazaiya',194,93,'م194 جزائي']],['deadline']],
+ ['لدي حكم أو سند وأريد تحصيل حقي',[['tanfeedh',7,24,'م7 السندات التنفيذية'],['tanfeedh',45,66,'م45 منازعة التنفيذ'],['tanfeedh',46,67,'م46 التظلم']],['deadline']],
+ ['أريد رفع دعوى',[['murafaat',41,31,'م41 صحيفة الدعوى'],['murafaat',3,9,'م3 المصلحة'],['tijariya',19,21,'م19 إخطار 15 يوماً (تجاري)']],[]],
+ ['عندي دين بدون حكم بعد',[['tijariya',67,60,'م67 أمر الأداء'],['ithbat',66,54,'م66 الإثبات بالكتابة'],['muamalat',170,54,'م170 التعويض']],[]],
+ ['أريد إثبات حقي بالأدلة',[['ithbat',66,54,'م66 الكتابة'],['ithbat',85,66,'م85 القرائن'],['ithbat',92,72,'م92 اليمين'],['ithbat',4,14,'م4 تعارض الأدلة']],['quiz']],
+ ['أخلّ الطرف الآخر بعقد',[['muamalat',170,54,'م170 التعويض عن عدم الوفاء'],['muamalat',125,42,'م125 نفي المسؤولية'],['muamalat',32,23,'م32 الرضا']],['rules']],
+ ['قُبض على شخص أو أُوقف',[['jazaiya',2,8,'م2 الضمانات'],['jazaiya',101,50,'م101 أول تحقيق'],['jazaiya',114,56,'م114 التوقيف']],[]],
+];
+const TN={eosb:'حاسبة المكافأة',notice:'حاسبة الإشعار والتعويض',leave:'حاسبة الإجازات',deadline:'حاسبة المواعيد',quiz:'اختبر نفسك',rules:'القواعد الكلية'};
+function toolFinder(){
+  setTab('tools');setTitle('ماذا أفعل؟',true,false);
+  app.innerHTML='<h2 style="margin-top:0">ماذا أفعل؟</h2><p class="muted">اختر موقفك لتعرف أين تبدأ في أنظمتك. هذه إشارة إلى المواد ذات الصلة وليست رأياً في قضيتك.</p>'+
+  SCN.map((s,i)=>'<details class="card" style="margin-bottom:8px"><summary style="cursor:pointer;font-weight:600">'+esc(s[0])+'</summary><div style="margin-top:10px">'+s[1].map(r=>ref(r[0],r[1],r[2],r[3])).join('')+s[2].map(t=>t.startsWith('sys:')?'<a class="chip" href="#s-'+t.slice(4)+'">افتح الكتاب: '+esc(SMAP[t.slice(4)].s)+'</a>':'<a class="chip" href="#t-'+t+'">'+TN[t]+'</a>').join('')+'</div></details>').join('');
+}
+
+function viewMap(){
+  setTab('map');setTitle('الخريطة الذهنية',false,false);
+  app.innerHTML='<p class="muted">اضغط لفتح فرع. ثم اضغط على الباب أو الفصل للقراءة.</p><div style="text-align:center;margin:6px 0 14px"><span class="tag" style="font-size:15px;padding:6px 18px">الأنظمة السعودية</span></div>'+
+  CATS.map(c=>'<details class="node" style="--cc:'+c.cc+'" open><summary>'+c.t+'</summary>'+SYS.filter(s=>s.cat===c.id).map(s=>'<details class="node" data-id="'+s.id+'" style="--cc:'+c.cc+'"><summary>'+esc(s.s)+'</summary><div class="body"><div class="muted small" style="padding:4px 10px">'+esc(s.t)+'</div><div class="loading small">…</div></div></details>').join('')+'</details>').join('');
+  app.querySelectorAll('details[data-id]').forEach(el=>el.addEventListener('toggle',()=>{
+    if(!el.open||el.dataset.done)return;el.dataset.done='1';const id=el.dataset.id;
+    loadSys(id).then(d=>{
+      const isArt=d.mode==='articles';let h='<a class="leaf" style="font-weight:600" href="#s-'+id+'">صفحة النظام وشرحه</a>';
+      if(d.outline&&d.outline.length)h+=d.outline.map(o=>'<a class="leaf" style="padding-right:'+(o[0]===1?10:28)+'px;'+(o[0]===1?'font-weight:600':'')+'" href="#r-'+id+'-'+o[2]+'">'+esc(o[1])+'</a>').join('');
+      else h+='<a class="leaf" href="#r-'+id+'-0">ابدأ القراءة</a>';
+      el.querySelector('.body').innerHTML=h;
+    });
+  }));
+}
+
+function viewCompare(){
+  setTab('tools');setTitle('مقارنة مادتين',true,false);
+  const PRE=[
+   ['الاستئناف: مرافعات وتجارية',[['murafaat',187,98],['tijariya',79,68]]],
+   ['الاعتراض: مرافعات وجزائية',[['murafaat',187,98],['jazaiya',194,93]]],
+   ['استئناف ونقض في المرافعات',[['murafaat',187,98],['murafaat',194,100]]],
+   ['الإنهاء: الإشعار م75 والتعويض م77',[['amal',75,null],['amal',77,null]]]
+  ];
+  let diff=false;const CI=[null,null];
+  app.innerHTML='<h2 style="margin-top:0">مقارنة مادتين</h2><p class="muted">اعرض مادتين متجاورتين، وأبرز الكلمات التي تختلف بينهما.</p><div id="pre"></div><div style="margin:8px 0"><span class="chip" id="df">أبرز الاختلاف</span><span class="chip" id="cl">مسح</span></div><div class="cmp" id="cmp"></div>';
+  $('#pre').innerHTML=PRE.map((p,i)=>'<span class="chip ref" data-p="'+i+'">'+esc(p[0])+'</span>').join('');
+  $('#pre').onclick=e=>{const c=e.target.closest('[data-p]');if(!c)return;const p=PRE[+c.dataset.p][1];
+    Promise.all(p.map(r=>loadSys(r[0]).then(d=>({id:r[0],idx:findItem(d,r[1],r[2])})))).then(v=>{CMP=v;draw()})};
+  $('#df').onclick=()=>{diff=!diff;$('#df').classList.toggle('on',diff);draw()};
+  $('#cl').onclick=()=>{CMP=[null,null];draw()};
+  function picker(i,msg){
+    return '<div class="card"><b>المادة '+(i?'الثانية':'الأولى')+'</b><div class="field" style="margin-top:8px"><select id="ps'+i+'">'+SYS.map(s=>'<option value="'+s.id+'">'+esc(s.s)+'</option>').join('')+'</select></div><div class="row"><input id="pn'+i+'" inputmode="numeric" placeholder="رقم المادة" style="font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)"><button class="btn sm" data-go="'+i+'">اعرض</button></div><div id="pc'+i+'" style="margin-top:8px" class="small muted">'+(msg||'')+'</div></div>';
+  }
+  function draw(){
+    const box=$('#cmp');box.innerHTML='<div id="s0"></div><div id="s1"></div>';
+    const need=[0,1].map(i=>CMP[i]&&CMP[i].idx>=0?loadSys(CMP[i].id).then(d=>{CI[i]={s:SMAP[CMP[i].id],it:d.items[CMP[i].idx],id:CMP[i].id,idx:CMP[i].idx,d}}):(CI[i]=null,Promise.resolve()));
+    Promise.all(need).then(()=>{
+      [0,1].forEach(i=>{
+        const el=$('#s'+i);
+        if(!CI[i]){el.innerHTML=picker(i);return}
+        const o=CI[1-i];let hl=s=>s;
+        if(diff&&o){const set=new Set(norm(o.it.x.filter(x=>x[0]!=='^').join(' ')).split(/[^ء-ي0-9]+/).map(stripAl));
+          hl=s=>s.replace(/[ء-ي]+/g,w=>set.has(stripAl(norm(w)))?w:'<mark>'+w+'</mark>')}
+        const c=CI[i];
+        el.innerHTML='<div class="card"><div class="crumb">'+esc(c.s.t)+'</div><b>'+esc(c.it.t)+'</b> <span class="muted small">ص '+c.it.p+'</span><div class="read" style="margin-top:8px">'+renderParas(c.it.x,hl)+'</div><div class="row" style="margin-top:8px"><a class="btn ghost sm" href="#r-'+c.id+'-'+c.idx+'">اقرأ</a><button class="btn ghost sm" data-clr="'+i+'">تغيير</button></div></div>';
+      });
+    });
+  }
+  box_events();
+  function box_events(){
+    $('#cmp').onclick=e=>{
+      const g=e.target.closest('[data-go]'),cl=e.target.closest('[data-clr]'),pk=e.target.closest('[data-pick]');
+      if(cl){CMP[+cl.dataset.clr]=null;draw();return}
+      if(pk){const [i,id,idx]=pk.dataset.pick.split(',');CMP[+i]={id,idx:+idx};draw();return}
+      if(g){const i=+g.dataset.go,id=$('#ps'+i).value,n=parseInt(norm($('#pn'+i).value));if(!n)return;
+        loadSys(id).then(d=>{const m=d.items.map((x,k)=>[x,k]).filter(([x])=>x.n===n);
+          if(!m.length){$('#pc'+i).textContent='لم أجد هذه المادة في هذا الملف.';return}
+          if(m.length===1){CMP[i]={id,idx:m[0][1]};draw();return}
+          $('#pc'+i).innerHTML='تتكرر في الملف، اختر:<br>'+m.slice(0,8).map(([x,k])=>'<span class="chip" data-pick="'+i+','+id+','+k+'">ص '+x.p+(x.r?' · لائحة':'')+'</span>').join('')});}
+    };
+  }
+  draw();
+}
+
+// step: [title, text, refs[[label,sysId,n,page]], toolKey?]
+const PATHS=[
+{k:'dawa',t:'رفع دعوى والسير فيها',d:'من المصلحة إلى النقض في المرافعات',steps:[
+ ['المصلحة أولاً','لا يُقبل طلب أو دفع بلا مصلحة قائمة مشروعة، والدعوى الصورية أو الكيدية تُرفض.',[['م3','murafaat',3,9]]],
+ ['صحيفة الدعوى','تُودع صحيفة موقعة لدى المحكمة من أصل وصور بعدد المدعى عليهم، وتشمل البيانات المذكورة في المادة.',[['م41','murafaat',41,31]]],
+ ['الحضور والغياب','غياب المدعى عليه عن الجلسة التالية بلا عذر وهو غير مبلَّغ لشخصه أو وكيله يجعل الحكم غيابياً.',[['م57','murafaat',57,39]]],
+ ['صدور الحكم','تصدر المحكمة صك الحكم خلال مدة لا تتجاوز 20 يوماً من النطق.',[['م166','murafaat',166,89]]],
+ ['بداية موعد الاعتراض','يبدأ من تسليم صورة صك الحكم أو التاريخ المحدد لتسلمها. لا يُحسب يوم الإعلان (م22).',[['م179','murafaat',179,95],['م22','murafaat',22,17]],'deadline'],
+ ['الاستئناف أو التدقيق','30 يوماً، والأحكام المستعجلة 10 أيام، ويسقط الحق إن لم يُقدَّم الاعتراض في المدة.',[['م187','murafaat',187,98]],'deadline'],
+ ['النقض','30 يوماً، والمستعجلة 15 يوماً.',[['م194','murafaat',194,100]],'deadline']
+]},
+{k:'e3tiraad',t:'الاعتراض على حكم',d:'أي نظام ينطبق وكم المدة',steps:[
+ ['حدّد نوع الحكم','مدني أو شرعي: المرافعات. تجاري: المحاكم التجارية. جزائي: الإجراءات الجزائية.',[]],
+ ['متى يبدأ الموعد؟','في المرافعات من تسليم صورة صك الحكم أو التاريخ المحدد لتسلمها. وفي التجارية من التاريخ المحدد لتسليم صورة نسخة الحكم.',[['م179','murafaat',179,95],['م79 تجاري','tijariya',79,68]]],
+ ['حساب المدة','لا يُحسب يوم الإعلان، ويمتد الموعد إلى أول يوم عمل إن صادف آخره عطلة رسمية، ويُضاف 60 يوماً لمن يقيم خارج المملكة.',[['م22','murafaat',22,17],['م21','murafaat',21,17]],'deadline'],
+ ['مدة الاستئناف','المرافعات: 30 يوماً (10 للمستعجل). التجارية: 30 يوماً (10 للاختصاص والمستعجل). الجزائية: 30 يوماً.',[['م187','murafaat',187,98],['م79 تجاري','tijariya',79,68],['م194 جزائي','jazaiya',194,93]],'deadline'],
+ ['من يحق له الاعتراض','في التجارية: المحكوم عليه أو من لم يُقضَ له بكل طلباته. وفي الجزائية: المحكوم عليه والمدعي العام والمدعي بالحق الخاص.',[['م74 تجاري','tijariya',74,64],['م192 جزائي','jazaiya',192,92]]],
+ ['بعد الاستئناف','طلب النقض في المرافعات خلال 30 يوماً (15 للمستعجل).',[['م194','murafaat',194,100]]]
+]},
+{k:'tijari',t:'دعوى تجارية',d:'من الإخطار إلى الاستئناف',steps:[
+ ['إخطار قبل الدعوى','في الدعاوى التي تحددها اللائحة يُخطر المدعي المدعى عليه كتابة بأداء الحق قبل 15 يوماً على الأقل من إقامة الدعوى.',[['م19','tijariya',19,21]]],
+ ['هل يكفي أمر الأداء؟','إن كان الحق ثابتاً بالكتابة والدين حالّ الأداء ومعيّن المقدار فللدائن طلب أمر بالأداء.',[['م67','tijariya',67,60]]],
+ ['نظر الدعوى','المرافعة كتابية في الأصل، ويجوز للدائرة سماع الأطراف مشافهة.',[['م25','tijariya',25,28]]],
+ ['الاعتراض','للمحكوم عليه أو من لم يُقضَ له بكل طلباته، ويجوز الاتفاق على أن يكون حكم الابتدائية نهائياً.',[['م74','tijariya',74,64]]],
+ ['الاستئناف','30 يوماً من التاريخ المحدد لتسليم صورة الحكم، و10 أيام في الاختصاص والمستعجل.',[['م79','tijariya',79,68]],'deadline']
+]},
+{k:'tanfeedh',t:'تنفيذ حكم أو سند',d:'من السند التنفيذي إلى التظلم',steps:[
+ ['هل لديك سند تنفيذي؟','لا تنفيذ جبري إلا بسند تنفيذي لحق معيّن حالّ الأداء.',[['م7','tanfeedh',7,24]]],
+ ['حكم أو أمر أجنبي','يُنفَّذ على أساس المعاملة بالمثل وبعد التحقق من الشروط.',[['م9','tanfeedh',9,26]]],
+ ['منازعة في التنفيذ','لمن له مصلحة منازعة في صحة السند أو شروط تنفيذه أو اختصاص المحكمة.',[['م45','tanfeedh',45,66]]],
+ ['التظلم من القرارات','لدى رئيس المحكمة خلال 10 أيام عمل من اليوم التالي لإتاحة الاطلاع على القرار.',[['م46','tanfeedh',46,67]],'deadline']
+]},
+{k:'amal',t:'إنهاء عقد العمل',d:'من الإشعار إلى تصفية الحقوق',steps:[
+ ['هل أنت في التجربة؟','لا تزيد التجربة على 180 يوماً ويجب النص عليها في العقد، ولكل طرف إنهاؤه خلالها.',[['م53','amal',53,null]],'probation'],
+ ['الإشعار','عقد غير محدد المدة بأجر شهري: 30 يوماً من العامل و60 يوماً من صاحب العمل.',[['م75','amal',75,null]],'notice'],
+ ['إن لم يُراعَ الإشعار','يدفع من أنهى العقد أجر مدة الإشعار.',[['م76','amal',76,null]],'notice'],
+ ['إن كان الإنهاء بلا سبب مشروع','تعويض 15 يوماً عن كل سنة (أو أجر المدة الباقية في المحدد)، وبحد أدنى أجر شهرين.',[['م77','amal',77,null]],'notice'],
+ ['حالات الفسخ وترك العمل','حالات يجوز فيها فسخ العقد دون مكافأة أو إشعار أو تعويض، وحالات يحق فيها للعامل ترك العمل دون إشعار.',[['م80','amal',80,null],['م81','amal',81,null]]],
+ ['مكافأة نهاية الخدمة','نصف شهر عن كل سنة من الخمس الأولى وشهر بعدها، وللاستقالة نسب خاصة.',[['م84','amal',84,null],['م85','amal',85,null],['م87','amal',87,null]],'eosb'],
+ ['تصفية الحقوق','خلال أسبوع من انتهاء العلاقة، أو أسبوعين إذا كان العامل هو من أنهى العقد.',[['م88','amal',88,null]]]
+]},
+{k:'ithbat',t:'إثبات حقك',d:'ترتيب الأدلة في نظام الإثبات',steps:[
+ ['الكتابة','كل تصرف تزيد قيمته على 100 ألف ريال أو غير محدد القيمة يجب إثباته بالكتابة.',[['م66','ithbat',66,54]]],
+ ['استجواب الخصم','للمحكمة أن تأمر بحضور الخصم لاستجوابه، وتخلفه بلا عذر يُستخلص منه ما تراه.',[['م21','ithbat',21,27]]],
+ ['القرائن','للمحكمة استنباط قرائن أخرى مع بيان وجه دلالتها.',[['م85','ithbat',85,66]]],
+ ['اليمين','الحاسمة للمدعى عليه ويجوز ردها، والمتممة للمدعي ولا يجوز ردها.',[['م92','ithbat',92,72]]],
+ ['إن تعارضت الأدلة','ترجّح المحكمة بحسب ظروف الدعوى وتبيّن أسباب الترجيح.',[['م4','ithbat',4,14]]]
+]},
+{k:'qabd',t:'القبض والتوقيف والاعتراض',d:'في الإجراءات الجزائية',steps:[
+ ['الضمانات','لا قبض ولا تفتيش ولا توقيف ولا سجن إلا في الأحوال المنصوص عليها نظاماً، ويُحظر الإيذاء والتعذيب.',[['م2','jazaiya',2,8]]],
+ ['أول تحقيق','يدوّن المحقق بيانات المتهم ويبلغه بالتهمة ويثبت أقواله.',[['م101','jazaiya',101,50]]],
+ ['مدة التوقيف','ينتهي بمضي 5 أيام ما لم يُمدَّد بأمر مختص، وفق الحدود الواردة في المادة.',[['م114','jazaiya',114,56]]],
+ ['الاعتراض على الحكم','30 يوماً وإلا سقط الحق في طلب الاستئناف أو التدقيق.',[['م192','jazaiya',192,92],['م194','jazaiya',194,93]],'deadline']
+]}
+];
+function viewSources(){
+  setTab('home');setTitle('المصادر',true,false);
+  const X={amal:'فهرسة الملف وإعداده: الشيخ عاصم بن عبد الله السديس والشيخ إياد بن محمد السحيباني، كما ورد في مقدمته.'};
+  app.innerHTML='<h2 style="margin-top:0">المصادر</h2>'+
+  '<div class="card"><p style="margin:0">جميع الملفات الثمانية التي بُني عليها هذا الموقع من إصدارات <b>الجمعية العلمية القضائية السعودية (قضاء)</b>، وتحمل مقدمتها. ننقل الشكر لها ولمن أعدّ هذه الملفات وفهرسها.</p>'+
+  '<p style="margin:10px 0 0"><a href="https://qadha.org.sa/ar/books" target="_blank" rel="noopener">الموقع الرسمي للجمعية: qadha.org.sa</a></p></div>'+
+  '<h3>الملفات المستخدمة</h3>'+SYS.map(s=>'<div class="card" style="margin-bottom:8px"><b>'+esc(s.t)+'</b><div class="small muted" style="margin-top:4px">إصدار الجمعية العلمية القضائية السعودية (قضاء).'+(X[s.id]?' '+esc(X[s.id]):'')+'</div><a class="chip ref" style="margin-top:8px" href="#s-'+s.id+'">افتح</a></div>').join('')+
+  '<div class="note">هذا الموقع مشروع مستقل، ولا يمثل الجمعية ولا يتبع لها. نصوص الأنظمة صادرة عن الجهات الرسمية، والتصنيف والفهرسة لأصحابها المذكورين. للاعتماد على أي نص ارجع إلى الإصدار الرسمي أو إلى أحدث نسخة من الجمعية.</div>';
+}
+function viewPaths(){
+  setTab('tools');setTitle('مسارات خطوة بخطوة',true,false);
+  app.innerHTML='<h2 style="margin-top:0">مسارات خطوة بخطوة</h2><p class="muted">اختر مساراً لترى الخطوات بترتيبها ومادة كل خطوة. هذه إرشاد للقراءة وليست استشارة.</p>'+
+  PATHS.map(p=>'<a class="sys" href="#p-'+p.k+'" style="--cc:var(--accent)"><i></i><div><b>'+esc(p.t)+'</b><span>'+esc(p.d)+' · '+p.steps.length+' خطوات</span></div></a>').join('');
+}
+function viewPath(k){
+  const p=PATHS.find(x=>x.k===k);if(!p)return viewPaths();
+  setTab('tools');setTitle(p.t,true,false);
+  let done=[];try{done=JSON.parse(store('pp:'+k)||'[]')}catch(e){}
+  const draw=()=>{
+    $('#tl').innerHTML=p.steps.map((s,i)=>'<div class="st'+(done.includes(i)?' done':'')+'" data-n="'+(i+1)+'"><div class="card"><b>'+esc(s[0])+'</b><p class="muted" style="margin:4px 0 8px">'+esc(s[1])+'</p>'+
+      s[2].map(r=>'<a class="chip ref" href="#n-'+r[1]+'-'+r[2]+(r[3]?'-'+r[3]:'')+'">'+esc(r[0])+'</a>').join('')+(s[3]?'<a class="chip" href="#t-'+s[3]+'">'+esc(TN[s[3]]||'حاسبة مدة التجربة')+'</a>':'')+
+      '<button class="chip" data-d="'+i+'">'+(done.includes(i)?'تراجع':'تمّت')+'</button></div></div>').join('');
+    $('#pc').textContent=done.length+' من '+p.steps.length+' خطوات';
+  };
+  app.innerHTML='<h2 style="margin-top:0">'+esc(p.t)+'</h2><p class="muted">'+esc(p.d)+'</p><div class="small muted" id="pc"></div><div class="tl" id="tl"></div><a class="btn ghost" href="#paths">كل المسارات</a>';
+  $('#tl').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;const i=+b.dataset.d;done=done.includes(i)?done.filter(x=>x!==i):done.concat(i);store('pp:'+k,JSON.stringify(done));draw()};
+  draw();
+}
+function viewNotes(){
+  setTab('tools');setTitle('ملاحظاتي',true,false);
+  let o={};try{o=JSON.parse(store('notes')||'{}')}catch(e){}
+  const ks=Object.keys(o);
+  app.innerHTML='<h2 style="margin-top:0">ملاحظاتي</h2><p class="muted">الملاحظات التي كتبتها تحت المواد. تُحفظ على هذا الجهاز فقط.</p>'+
+  (ks.length?ks.map(k=>'<div class="card" style="margin-bottom:8px"><a href="#r-'+o[k].id+'-'+o[k].idx+'"><b>'+esc(o[k].t)+'</b></a><p style="margin:6px 0 0;white-space:pre-wrap">'+esc(o[k].txt)+'</p></div>').join('')+'<button class="btn" id="cn">نسخ كل الملاحظات</button>':'<div class="note">لا توجد ملاحظات بعد. افتح أي مادة واكتب في خانة «ملاحظتي».</div>');
+  const b=$('#cn');if(b)b.onclick=()=>{const t=ks.map(k=>o[k].t+'\n'+o[k].txt).join('\n\n');if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>toast('تم النسخ'),()=>toast('تعذّر النسخ'));else toast('تعذّر النسخ')};
+}
+
+/* ================= التدريب: بنك القضايا ================= */
+function mkRng(seed){let s=seed>>>0;return()=>{s=(Math.imul(s,1664525)+1013904223)>>>0;return s/4294967296}}
+const RG=mkRng(20261130);
+const NAMES=['خالد','سارة','فهد','نورة','عبدالله','منى','ماجد','ريم','سلطان','هند','تركي','لينا','بدر','أمل','يزيد','دانة','وليد','شهد'];
+const COS=['شركة الأفق للمقاولات','مؤسسة النخيل التجارية','شركة المسار للخدمات','مؤسسة الرواد للتجهيزات','شركة الوادي للتقنية','مؤسسة البناء الحديث','شركة الصفوة للتوريدات','مصنع الجزيرة للأغذية'];
+const fm=x=>fmtN(Math.round(x*100)/100,2)+' ريال';
+const fdS=d=>{try{return d.toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch(e){return iso(d)}};
+const ltr=s=>String(s).replace(/\d{4}-\d{2}-\d{2}/g,m=>'⁦'+m+'⁩');
+const CASES=[];
+function padNum(ans,list,fmt){const out=[],seen=new Set([Math.round(ans*100)]);
+  [...list,ans*1.5,ans*0.5,ans*2,ans*1.25,ans*0.75,ans+1000,ans*3].forEach(v=>{v=Math.round(v*100)/100;if(v>0&&!seen.has(Math.round(v*100))&&out.length<3){seen.add(Math.round(v*100));out.push(fmt(v))}});return out}
+function addC(k,lvl,t,f,q,c,w,why,r){CASES.push({k,lvl,t,f,q,c,w,why,r})}
+(function build(){
+  const A=(id,n,p,l)=>[l||('م'+n),id,n,p];
+  // 1) مكافأة نهاية الخدمة
+  const W=[4500,5200,6000,7500,8000,9500,11000,12500];
+  const full=(y,w)=>y<=5?y*0.5*w:2.5*w+(y-5)*w, fac=y=>y<2?0:y<=5?1/3:y<10?2/3:1;
+  [[3,0],[4,0],[7,0],[12,0],[6,1],[3,1],[8,1],[11,1],[1,1],[2,1],[5,1],[9,1]].forEach(([y,res],i)=>{
+    const w=W[(i*3)%W.length],n=NAMES[i%NAMES.length],co=COS[i%COS.length],F=full(y,w),ans=res?F*fac(y):F;
+    const txt=v=>v===0?'لا يستحق مكافأة':fm(v);
+    const wr=padNum(ans,[F,y*0.5*w,y*w,F/3,F*2/3],fm);
+    addC('عمل',res?'صعب':'متوسط','مكافأة '+n+' بعد '+y+(y>10?' سنة':' سنوات'),
+     'عمل '+n+' لدى '+co+' مدة '+y+(y>10?' سنة':' سنوات')+' بأجر أخير '+fm(w)+' شهرياً، '+(res?'ثم قدّم استقالته.':'ثم انتهت علاقة العمل بقرار من صاحب العمل دون أن يكون الفسخ لإحدى حالات م80.'),
+     'كم مكافأة نهاية الخدمة المستحقة؟',ans===0?'لا يستحق مكافأة (الاستقالة قبل سنتين)':fm(ans),wr,
+     'الكاملة: نصف شهر عن كل سنة من الخمس الأولى وشهر عن كل سنة بعدها = '+fm(F)+'.'+(res?' وفي الاستقالة: لا شيء قبل سنتين، ثلث لمن بلغ سنتين حتى خمس، وثلثان فوق الخمس حتى العشر، وكاملة لعشر فأكثر.':''),[A('amal',84),A('amal',85)]);
+  });
+  // 2) الإشعار
+  [['er',9000,20],['er',6000,0],['er',7500,45],['ee',6000,10],['ee',9000,0],['er',12000,30],['ee',4500,20],['er',4500,55],['ee',7500,25],['er',10500,15]].forEach(([by,w,g],i)=>{
+    const need=by==='er'?60:30,miss=Math.max(0,need-g),ans=w/30*miss,who=by==='er'?'صاحب العمل':'العامل';
+    const wr=padNum(ans,[w/30*Math.max(0,(by==='er'?30:60)-g),w,w/30*g,w/30*need],fm);
+    addC('عمل',i%3===0?'صعب':'متوسط','بدل الإشعار ('+(i+1)+')','أنهى '+who+' عقداً غير محدد المدة، الأجر فيه يُدفع شهرياً ('+fm(w)+')، وأعطى إشعاراً كتابياً قبل '+g+' يوماً فقط.',
+     'كم يلتزم '+who+' بدفعه بدل مهلة الإشعار؟',fm(ans),wr,'المهلة المطلوبة '+need+' يوماً ('+(by==='er'?'من صاحب العمل':'من العامل')+')، والناقص '+miss+' أيام × أجر اليوم ('+fm(w/30)+').',[A('amal',75),A('amal',76)]);
+  });
+  // 3) التعويض
+  [['o',1,6000],['o',2,9000],['o',3,7500],['o',4,6000],['o',6,9000],['o',8,7500],['f',3,6000],['f',10,9000],['f',1,7500],['f',5,4500]].forEach(([t,v,w],i)=>{
+    const raw=t==='o'?w/30*15*v:w*v,ans=Math.max(raw,w*2),n=NAMES[(i+4)%NAMES.length];
+    const wr=padNum(ans,[w*v,raw,w*2*v,w/30*15],fm);
+    addC('عمل',t==='o'&&v<4?'صعب':'متوسط','تعويض إنهاء بلا سبب ('+(i+1)+')',
+     t==='o'?'أنهى صاحب العمل عقد '+n+' (غير محدد المدة) لسبب غير مشروع بعد '+v+' سنوات، والأجر '+fm(w)+' ولا يوجد تعويض محدد في العقد.':'أنهى صاحب العمل عقد '+n+' المحدد المدة لسبب غير مشروع وبقي من العقد '+v+' أشهر، والأجر '+fm(w)+' ولا يوجد تعويض محدد في العقد.',
+     'كم التعويض المستحق؟',fm(ans),wr,t==='o'?'15 يوماً عن كل سنة = '+fm(raw)+'، ولا يقل التعويض عن أجر شهرين ('+fm(w*2)+').':'أجر المدة الباقية = '+fm(raw)+'، ولا يقل التعويض عن أجر شهرين ('+fm(w*2)+').',[A('amal',77)]);
+  });
+  // 4) التجربة والإجازات
+  const S=(k,l,t,f,q,c,w,why,r)=>addC(k,l,t,f,q,c,w,why,r);
+  S('عمل','سهل','مدة التجربة 90 يوماً','نص العقد على تجربة مدتها 90 يوماً.','هل المدة ضمن الحد النظامي؟','نعم، فهي أقل من 180 يوماً',['لا، الحد الأقصى 60 يوماً','لا، الحد الأقصى 120 يوماً','لا، لا تجوز التجربة أصلاً'],'لا يزيد مجموع مدة التجربة على 180 يوماً.',[A('amal',53)]);
+  S('عمل','سهل','مدة التجربة 180 يوماً','نص العقد على تجربة مدتها 180 يوماً.','هل المدة نظامية؟','نعم، فهي في الحد الأقصى',['لا، تزيد على الحد','لا، الحد الأقصى 90 يوماً','نعم لكن بشرط موافقة الوزارة'],'الحد الأقصى 180 يوماً في جميع الأحوال.',[A('amal',53)]);
+  S('عمل','متوسط','مدة التجربة 240 يوماً','اتفق الطرفان كتابة على تجربة 240 يوماً.','ما حكم هذا الاتفاق من حيث المدة؟','لا يجوز؛ مجموع المدة لا يزيد على 180 يوماً في جميع الأحوال',['يصح ما دام العامل وافق','يصح إن قُسمت إلى مدتين','لا يجوز؛ الحد الأقصى 90 يوماً'],'مجموع المدة لا يزيد على 180 يوماً في جميع الأحوال.',[A('amal',53)]);
+  S('عمل','متوسط','التجربة غير المذكورة في العقد','العقد لم يذكر التجربة، وأراد صاحب العمل إنهاء الخدمة في اليوم 40 باعتبار العامل تحت التجربة.','ما الذي يشترطه النظام لاعتبار العامل خاضعاً للتجربة؟','النص عليها صراحة في العقد مع تحديد مدتها بوضوح',['يكفي أنه عامل جديد','يكفي العرف المعتاد في المنشأة','لا يُشترط شيء'],'إذا كان العامل خاضعاً للتجربة وجب النص على ذلك صراحة في عقد العمل وتحديد مدتها بوضوح.',[A('amal',53)]);
+  S('عمل','متوسط','الإجازة المرضية والتجربة','مرض عامل 20 يوماً أثناء فترة التجربة بإجازة مرضية.','هل تدخل أيام الإجازة المرضية في حساب مدة التجربة؟','لا تدخل في حسابها',['تدخل كاملة','تدخل نصفها','تدخل إن لم تتجاوز 30 يوماً'],'اللائحة: لا يدخل في حساب مدة التجربة إجازتا العيدين واليوم الوطني ويوم التأسيس والإجازة المرضية.',[A('amal',53)]);
+  S('عمل','متوسط','عيد الفطر والتجربة','تخللت فترة التجربة إجازة عيد الفطر.','هل تُحسب إجازة العيد من مدة التجربة؟','لا تُحسب',['تُحسب كاملة','تُحسب يومين فقط','يقرر صاحب العمل'],'اللائحة: لا يدخل في حساب مدة التجربة إجازة عيدي الفطر والأضحى.',[A('amal',53)]);
+  [['خاص','متى يحق للعامل 5 أيام بأجر كامل؟','عند زواجه أو وفاة زوجه أو أحد أصوله أو فروعه',['عند وفاة صديق','عند ولادة مولود له','عند السفر'],'م113: خمسة أيام عند الزواج أو وفاة الزوج أو أحد الأصول أو الفروع.'],
+   ['خاص','كم إجازة العامل عند وفاة أخيه أو أخته؟','3 أيام بأجر كامل',['يوم واحد','5 أيام','7 أيام'],'م113: ثلاثة أيام في حالة وفاة الأخ أو الأخت.'],
+   ['خاص','كم إجازة العامل عند ولادة مولود له؟','3 أيام، خلال 7 أيام من الولادة',['يوم واحد','5 أيام متصلة بلا قيد','10 أيام'],'م113: ثلاثة أيام خلال سبعة أيام من تاريخ الولادة.'],
+   ['خاص','شروط إجازة الحج وفق النظام؟','من 10 إلى 15 يوماً بأجر، لمرة واحدة، بعد سنتين متصلتين في العمل',['30 يوماً كل سنة','5 أيام بعد سنة','من 10 إلى 15 يوماً بعد 6 أشهر'],'م114: لمرة واحدة طوال الخدمة بشرط سنتين متصلتين.'],
+   ['خاص','كم إجازة الوضع للمرأة العاملة بأجر كامل؟','12 أسبوعاً',['6 أسابيع','8 أسابيع','10 أسابيع'],'م151: اثنا عشر أسبوعاً منها وجوباً الأسابيع الستة التالية للوضع.'],
+   ['خاص','كم أسبوعاً منها وجوباً بعد الوضع؟','6 أسابيع',['4 أسابيع','8 أسابيع','12 أسبوعاً'],'م151: منها وجوباً الأسابيع الستة التالية للوضع.'],
+   ['خاص','كم إجازة العدة للعاملة المسلمة المتوفى زوجها؟','4 أشهر و10 أيام بأجر كامل',['شهر واحد','3 أشهر','15 يوماً'],'م160: لا تقل عن أربعة أشهر وعشرة أيام من تاريخ الوفاة.'],
+   ['خاص','ما الحد الأقصى لساعات العمل الفعلية؟','8 ساعات يومياً أو 48 ساعة أسبوعياً',['10 ساعات يومياً','6 ساعات يومياً','54 ساعة أسبوعياً'],'م98: لا يزيد على ثماني ساعات يومياً أو ثمان وأربعين ساعة أسبوعياً بحسب المعيار.'],
+   ['خاص','ما ساعات العمل في رمضان للمسلمين؟','6 ساعات يومياً أو 36 أسبوعياً',['8 ساعات يومياً','4 ساعات يومياً','48 ساعة أسبوعياً'],'م98: تخفض خلال رمضان بحيث لا تزيد على ست ساعات يومياً أو ست وثلاثين أسبوعياً.'],
+   ['خاص','أي يوم هو الراحة الأسبوعية الأصلية؟','الجمعة، بأجر كامل ولا تقل عن 24 ساعة متتالية',['السبت دائماً','الخميس','يحددها العامل']  ,'م104: يوم الجمعة، بأجر كامل ولا يقل عن أربع وعشرين ساعة متتالية.']
+  ].forEach((x,i)=>{const nr=[113,113,113,114,151,151,160,98,98,104][i];S('عمل',i>6?'سهل':'متوسط','إجازات وساعات ('+(i+1)+')','سؤال معرفي من نظام العمل.',x[1],x[2],x[3],x[4],[A('amal',nr)])});
+  // 5) الإجازة السنوية
+  [[2,0],[4,0],[5,0],[7,0],[1,3],[2,6],[3,9],[4,6]].forEach(([y,m],i)=>{
+    const n=NAMES[(i+2)%NAMES.length];
+    if(!m){const ent=y>=5?30:21;addC('عمل','متوسط','الإجازة السنوية ('+(i+1)+')',n+' أمضى '+y+' سنوات متصلة في خدمة صاحب العمل.','كم يوماً إجازة سنوية يستحق عن السنة؟',ent+' يوماً',[21,25,30,35].filter(v=>v!==ent).map(v=>v+' يوماً'),'21 يوماً، وتُزاد إلى 30 يوماً إذا أمضى العامل خمس سنوات متصلة.',[A('amal',109)])}
+    else{const ent=21,d=ent*m/12;addC('عمل','صعب','بدل إجازة غير مستعملة ('+(i+1)+')',n+' ترك العمل بعد '+m+' أشهر من سنة جديدة (خدمته السابقة '+y+' سنوات) ولم يستعمل إجازتها.','كم يوماً يستحق أجرها عن أجزاء السنة؟',fmtN(d,2)+' يوماً',padNum(d,[21,ent*(12-m)/12,ent*m/6],v=>fmtN(v,2)+' يوماً'),'يستحق أجرة الإجازة عن أجزاء السنة بنسبة ما قضاه: 21 × '+m+' ÷ 12.',[A('amal',111),A('amal',109)])}
+  });
+  // 6) الإجازة المرضية
+  [[20,6000],[45,9000],[70,7200],[100,4800],[115,9000],[25,7200],[90,6000],[120,4800]].forEach(([s,w],i)=>{
+    const day=w/30,a=Math.min(s,30),b=Math.min(Math.max(s-30,0),60),c=Math.min(Math.max(s-90,0),30),ans=day*(a+0.75*b);
+    const wr=padNum(ans,[day*s,day*(a+b),day*(a+0.5*b),day*(a+0.75*b+0.5*c)],fm);
+    addC('عمل','صعب','الأجر عن الإجازة المرضية ('+(i+1)+')','مرض عامل أجره '+fm(w)+' شهرياً '+s+' يوماً خلال السنة الواحدة بشهادات مثبتة.','كم مجموع الأجر المستحق عن هذه الإجازة؟ (اعتبر اليوم = الأجر ÷ 30)',fm(ans),wr,a+' يوماً بأجر كامل'+(b?' + '+b+' يوماً بثلاثة أرباع الأجر':'')+(c?' + '+c+' يوماً بلا أجر':'')+'.',[A('amal',117)]);
+  });
+  // 7) المواعيد
+  const DLT=[
+   {N:30,id:'murafaat',n:187,p:98,t:'حكم عام',nm:'مدة الاعتراض بطلب الاستئناف أو التدقيق'},
+   {N:30,id:'murafaat',n:187,p:98,t:'حكم عام',nm:'مدة الاعتراض بطلب الاستئناف أو التدقيق'},
+   {N:10,id:'murafaat',n:187,p:98,t:'حكم صادر في مسألة مستعجلة',nm:'الأحكام المستعجلة'},
+   {N:10,id:'murafaat',n:187,p:98,t:'حكم صادر في مسألة مستعجلة',nm:'الأحكام المستعجلة'},
+   {N:30,id:'murafaat',n:194,p:100,t:'حكم استئناف يُراد نقضه',nm:'طلب النقض'},
+   {N:15,id:'murafaat',n:194,p:100,t:'حكم مستعجل يُراد نقضه',nm:'طلب النقض في المستعجل'},
+   {N:30,id:'murafaat',n:187,p:98,t:'حكم عام',out:1,nm:'مقيم خارج المملكة'},
+   {N:10,id:'murafaat',n:187,p:98,t:'حكم مستعجل',out:1,nm:'مقيم خارج المملكة'},
+   {N:30,id:'murafaat',n:194,p:100,t:'حكم استئناف يُراد نقضه',out:1,nm:'مقيم خارج المملكة'},
+   {N:30,id:'tijariya',n:79,p:68,t:'حكم تجاري',nm:'الاستئناف التجاري'},
+   {N:10,id:'tijariya',n:79,p:68,t:'حكم تجاري في الاختصاص',nm:'الاستئناف التجاري في الاختصاص'},
+   {N:10,id:'tijariya',n:79,p:68,t:'حكم تجاري في دعوى مستعجلة',nm:'الاستئناف التجاري المستعجل'},
+   {N:30,id:'jazaiya',n:194,p:93,t:'حكم جزائي',nm:'الاعتراض الجزائي'},
+   {N:30,id:'jazaiya',n:194,p:93,t:'حكم جزائي',nm:'الاعتراض الجزائي'}
+  ];
+  DLT.forEach((x,i)=>{
+    let D=addDays(parseD('2026-02-01'),Math.floor(RG()*480));const tot=x.N+(x.out?60:0);
+    for(let g=0;g<3;g++){const wd=addDays(D,tot).getUTCDay();if(wd!==5&&wd!==6)break;D=addDays(D,1)}
+    const end=addDays(D,tot),opts=[addDays(D,tot-1),addDays(D,tot+1),addDays(D,x.out?x.N:(x.N===30?10:30))].filter(d=>+d!==+end);
+    addC('مواعيد',x.out?'صعب':'متوسط','آخر يوم للاعتراض ('+(i+1)+')',x.t+'. تسلّم المحكوم عليه صورة الحكم يوم '+fdS(D)+(x.out?' وهو مقيم خارج المملكة':'')+'.','ما آخر يوم لتقديم الاعتراض؟',fdS(end),opts.map(fdS),
+     'المدة '+x.N+' يوماً'+(x.out?' + 60 يوماً لمن يقيم خارج المملكة (م21)':'')+' ولا يُحسب يوم الإعلان (م22). فتكون '+tot+' يوماً بعد التاريخ المذكور.',[A(x.id,x.n,x.p),A('murafaat',22,17)].concat(x.out?[A('murafaat',21,17)]:[]));
+  });
+  // 8) التنفيذ
+  [['سهل','حكم نهائي لصالح دائن','صدر حكم نهائي لصالح دائن.','هل يُعد سنداً تنفيذياً؟','نعم، الأحكام النهائية من السندات التنفيذية',['لا، لا بد من دعوى جديدة','لا، إلا بعد مضي سنة','نعم لكن بعد موافقة المدين'],'م7: الأحكام والأوامر والقرارات النهائية والأحكام المشمولة بالنفاذ المعجل من السندات.',7,24],
+   ['سهل','نفاذ معجّل','صدر حكم مشمول بالنفاذ المعجل ولم يصبح نهائياً بعد.','هل يجوز طلب تنفيذه؟','نعم، فالأحكام المشمولة بالنفاذ المعجل من السندات',['لا، حتى يصبح نهائياً','لا، إلا بقرار من الوزير','نعم، لكن في حدود نصف المبلغ'],'م7 تشمل الأحكام المشمولة بالنفاذ المعجل.',7,24],
+   ['سهل','اتفاق تسوية موثق','اتفق الطرفان على تسوية ووثّقاها وفق نظام التوثيق.','هل هو سند تنفيذي؟','نعم، اتفاقات التسوية الموثقة من السندات',['لا، التسوية لا تُنفذ','لا، إلا بحكم قضائي جديد','نعم بدون توثيق'],'م7: اتفاقات التسوية ووثائق الصلح الموثقة وفق نظام التوثيق.',7,24],
+   ['سهل','وعد شفهي','قال المدين شفهياً: سأسدد في الشهر القادم، دون أي ورقة.','هل يجوز التنفيذ الجبري بناءً على ذلك؟','لا، فلا تنفيذ جبري إلا بسند تنفيذي',['نعم، يكفي شاهدان','نعم، يكفي بلاغ الدائن','نعم بعد تبليغ المدين'],'م7: لا يجوز التنفيذ الجبري إلا بسند تنفيذي.',7,24],
+   ['متوسط','حق لم يحل','دين مؤجل بسند تنفيذي ولم يحل أجله بعد.','هل يجوز التنفيذ الجبري الآن؟','لا، فالتنفيذ لحق معيّن حالّ الأداء',['نعم، بمجرد وجود السند','نعم بعد إنذار المدين','نعم بنصف المبلغ'],'م7: اقتضاءً لحق معيّن حالّ الأداء.',7,24],
+   ['متوسط','حكم أجنبي','يريد دائن تنفيذ حكم صادر من محكمة دولة أجنبية.','ما الأساس الذي يقوم عليه تنفيذه؟','المعاملة بالمثل وبعد التحقق من الشروط الواردة في المادة',['مجرد صدوره من محكمة رسمية','موافقة المدين','لا يجوز تنفيذه مطلقاً'],'م9: لا يجوز تنفيذ الحكم الأجنبي إلا على أساس المعاملة بالمثل وبعد التحقق من الشروط.',9,26],
+   ['متوسط','مدة التظلم','صدر قرار في إجراءات التنفيذ ويريد ذو المصلحة التظلم منه.','خلال كم يُقدَّم التظلم؟','10 أيام عمل من اليوم التالي لإتاحة الاطلاع على القرار',['3 أيام عمل','30 يوماً','60 يوماً'],'م46: خلال عشرة أيام عمل من اليوم التالي لتاريخ إتاحة الاطلاع.',46,67],
+   ['متوسط','جهة التظلم','يريد منفَّذ ضده التظلم من أمر تنفيذ.','أمام من يكون التظلم؟','رئيس المحكمة أو من يحدده المجلس',['المحكمة العليا','النيابة العامة','وزير العدل'],'م46: لدى رئيس المحكمة أو من يحدده المجلس.',46,67]
+  ].forEach((x,i)=>S('تنفيذ',x[0],x[1],x[2],x[3],x[4],x[5],x[6],[A('tanfeedh',x[7],x[8])]));
+  // 9) الإثبات
+  [[60000],[100000],[100001],[250000],[null],[45000],[480000],[99999]].forEach(([v],i)=>{
+    const need=v===null||v>100000,n=NAMES[(i+5)%NAMES.length];
+    addC('إثبات',(v===100000||v===100001)?'صعب':'متوسط','الإثبات بالكتابة ('+(i+1)+')','تصرف بين '+n+' وآخر '+(v===null?'غير محدد القيمة':'قيمته '+fm(v))+'.','هل يجب إثباته بالكتابة؟',
+     need?'نعم، يجب إثباته بالكتابة':'لا يوجب النظام الكتابة؛ فالقيمة لا تزيد على 100 ألف ريال',
+     need?['لا، تكفي شهادة الشهود وحدها','لا، يكفي أن يحلف المدعي','لا، يكفي إقرار شفهي أمام الغير']:['نعم، كل التصرفات تُثبت بالكتابة وجوباً','نعم، لأن القيمة أكبر من 10 آلاف','نعم، إن حضر شهود'],
+     'الكتابة واجبة لكل تصرف تزيد قيمته على 100 ألف ريال أو كان غير محدد القيمة.'+(v===100000?' والقيمة هنا تساوي الحد ولا تزيد عليه.':''),[A('ithbat',66,54)]);
+  });
+  [['سهل','يمين المدعى عليه','ينكر المدعى عليه الدين ويطلب أداء يمين لدفع الدعوى.','ما نوع هذه اليمين؟','اليمين الحاسمة',['اليمين المتممة','لا يمين في النظام','يمين شهادة'],'اليمين الحاسمة يؤديها المدعى عليه لدفع الدعوى.',92,72],
+   ['سهل','يمين إتمام البينة','قدّم المدعي بينة ناقصة ويريد إتمامها بيمين.','ما نوع اليمين؟','اليمين المتممة',['اليمين الحاسمة','يمين الخصم الثالث','لا يجوز ذلك'],'اليمين المتممة يؤديها المدعي لإتمام البينة.',92,72],
+   ['متوسط','رد اليمين','طُلب رد اليمين المتممة على المدعى عليه.','هل يجوز ردها؟','لا، اليمين المتممة لا يجوز ردها',['نعم دائماً','نعم إن وافق القاضي','نعم خلال 30 يوماً'],'م92: المتممة لا يجوز ردها على المدعى عليه.',92,72],
+   ['متوسط','رد اليمين الحاسمة','وُجّهت إلى المدعى عليه يمين حاسمة.','هل يجوز ردها على المدعي؟','نعم، يجوز ردها',['لا يجوز ردها','يجوز بإذن الوزير','يجوز مرة واحدة بعد سنة'],'م92: الحاسمة يجوز ردها على المدعي.',92,72],
+   ['صعب','تعارض الأدلة','تعارضت أدلة المدعي والمدعى عليه ولم يمكن الجمع بينها.','ماذا تفعل المحكمة؟','ترجّح بحسب ظروف الدعوى وتبيّن أسباب ذلك في حكمها',['تأخذ بدليل المدعي دائماً','ترفض الدعوى دائماً','تُحيل الخصوم للصلح فقط'],'م4: تأخذ بما يترجح لها، فإن تعذر فلا تأخذ بأي منها، وتبين الأسباب.',4,14],
+   ['صعب','تخلف عن الاستجواب','أمرت المحكمة بحضور الخصم للاستجواب فتخلف بلا عذر مقبول.','ما أثر ذلك؟','تستخلص المحكمة ما تراه، وقد تقبل الشهادة والقرائن حيث لا تجوز',['تحكم بإلغاء الدعوى','لا أثر','يُحبس الخصم'],'م21: استخلصت المحكمة ما تراه وجاز لها قبول الشهادة والقرائن في الأحوال التي لا يجوز فيها ذلك.',21,27]
+  ].forEach(x=>S('إثبات',x[0],x[1],x[2],x[3],x[4],x[5],x[6],[A('ithbat',x[7],x[8])]));
+  // 10) المحاكم التجارية
+  [[1,1,1],[0,1,1],[1,0,1],[1,1,0]].forEach(([wr,du,fx],i)=>{
+    const miss=!wr?'لا، لأن الحق غير ثابت بالكتابة':!du?'لا، لأن الدين غير حالّ الأداء':!fx?'لا، لأن الدين غير معيّن المقدار':'نعم، تتوافر الشروط الثلاثة';
+    const all=['نعم، تتوافر الشروط الثلاثة','لا، لأن الحق غير ثابت بالكتابة','لا، لأن الدين غير حالّ الأداء','لا، لأن الدين غير معيّن المقدار'].filter(o=>o!==miss);
+    addC('تجاري',i?'متوسط':'سهل','أمر الأداء ('+(i+1)+')','دائن '+(wr?'بيده سند كتابي':'ليس بيده أي سند مكتوب')+'، والدين '+(du?'حالّ الأداء':'لم يحل أجله')+'، والمبلغ '+(fx?'معيّن المقدار':'غير معيّن (يحتاج تقديراً)')+'.','هل تتوافر شروط طلب أمر الأداء؟',miss,all,'الشروط: أن يكون الحق ثابتاً بالكتابة، والدين حالّ الأداء، ومعيّن المقدار إذا كان نقداً.',[A('tijariya',67,60)]);
+  });
+  S('تجاري','متوسط','الإخطار قبل الدعوى','أراد تاجر رفع دعوى تجارية من الدعاوى التي تحددها اللائحة.','قبل كم يوماً على الأقل يُخطر المدعي خصمه كتابة؟','15 يوماً',['3 أيام','30 يوماً','60 يوماً'],'م19: يخطر المدعي المدعى عليه كتابة بأداء الحق قبل خمسة عشر يوماً على الأقل من إقامة الدعوى في الدعاوى التي تحددها اللائحة.',[A('tijariya',19,21)]);
+  S('تجاري','صعب','إخطار قبل 5 أيام','أرسل مدعٍ خطاب مطالبة كتابياً، ثم رفع دعوى تجارية بعد 5 أيام (والدعوى من التي تحددها اللائحة).','هل تحقق شرط الإخطار؟','لا، فالمطلوب 15 يوماً على الأقل',['نعم، يكفي أي إخطار','نعم، يكفي أسبوع','لا، المطلوب 60 يوماً'],'م19: قبل خمسة عشر يوماً على الأقل.',[A('tijariya',19,21)]);
+  S('تجاري','متوسط','استئناف حكم الاختصاص','صدر حكم تجاري في الاختصاص.','كم مهلة الاستئناف؟','10 أيام من التاريخ المحدد لتسليم صورة الحكم',['30 يوماً','60 يوماً','5 أيام'],'م79: عشرة أيام في أحكام الاختصاص والدعاوى المستعجلة.',[A('tijariya',79,68)]);
+  S('تجاري','سهل','استئناف حكم موضوعي','صدر حكم تجاري موضوعي عادي.','كم مهلة الاستئناف؟','30 يوماً من التاريخ المحدد لتسليم صورة الحكم',['10 أيام','15 يوماً','90 يوماً'],'م79: ثلاثون يوماً.',[A('tijariya',79,68)]);
+  // 11) المدني
+  [['قوة قاهرة','فيضان غير متوقع أتلف بضاعة المدين وهو مسؤول عنها.','لا يُسأل ما لم يُتفق على خلاف ذلك'],['خطأ المتضرر','تضرر شخص بسبب خطئه هو وحده.','لا يُسأل المدعى عليه'],['خطأ الغير','نشأ الضرر عن خطأ شخص ثالث لا علاقة للمدين به.','لا يُسأل المدين']].forEach((x,i)=>
+    addC('مدني','متوسط','نفي المسؤولية: '+x[0],x[1],'هل يُسأل الشخص عن الضرر؟',x[2],['يُسأل دائماً','يُسأل بنصف التعويض','يُسأل إن كان غنياً'],'م125: لا يكون الشخص مسؤولاً إذا نشأ الضرر عن سبب لا يد له فيه كقوة قاهرة أو خطأ الغير أو خطأ المتضرر، ما لم يُتفق على خلاف ذلك.',[A('muamalat',125,42)]));
+  S('مدني','صعب','الاتفاق على تحمل القوة القاهرة','اتفق الطرفان في العقد على أن يتحمل المدين تبعة القوة القاهرة، ثم وقعت قوة قاهرة.','هل ينفي ذلك مسؤوليته؟','لا ينفيها، لأن النص يجيز الاتفاق على خلافه',['ينفيها دائماً','ينفيها بنصف التعويض','لا اعتبار للعقد هنا'],'م125 تنتهي بعبارة: ما لم يُتفق على خلاف ذلك.',[A('muamalat',125,42)]);
+  S('مدني','متوسط','التعويض لعدم الوفاء','تأخر مدين في التنفيذ العيني حتى صار غير مجدٍ للدائن.','ما أثر ذلك؟','يُحكم عليه بالتعويض لعدم الوفاء',['يُعفى من التنفيذ','يؤجل التنفيذ سنة','لا يحق للدائن شيء'],'م170: يحكم بالتعويض إذا استحال التنفيذ عيناً بما في ذلك أن يتأخر حتى يصبح غير مجدٍ.',[A('muamalat',170,54)]);
+  S('مدني','صعب','عدم الوفاء لسبب لا يد للمدين فيه','لم ينفذ المدين التزامه بسبب لا يد له فيه.','هل يُحكم عليه بالتعويض؟','لا، إذا أثبت أن عدم الوفاء بسبب لا يد له فيه',['نعم دائماً','نعم بنصف المبلغ','نعم بعد سنة'],'م170(3).',[A('muamalat',170,54)]);
+  S('مدني','سهل','تقويم المدد','تتعدد التقاويم في الحياة اليومية.','بأي تقويم تُحسب المدد والمواعيد في نظام المعاملات المدنية؟','التقويم الهجري',['الميلادي','الأقل مدة منهما','الذي يتفق عليه الطرفان فقط'],'م2: تحسب المدد والمواعيد بالتقويم الهجري.',[A('muamalat',2,13)]);
+  S('مدني','سهل','بداية شخصية الإنسان','سؤال عن بداية الشخصية القانونية.','متى تبدأ شخصية الإنسان؟','بتمام ولادته حياً',['من الحمل','من بلوغ 18 سنة','من تسجيله في السجل المدني'],'م3: تبدأ بتمام ولادته حياً وتنتهي بموته.',[A('muamalat',3,14)]);
+  S('مدني','متوسط','ترتيب المصادر','لا يوجد نص ينطبق على مسألة عقدية.','ماذا يُطبَّق بعد عدم وجود النص؟','القواعد الكلية في الأحكام الختامية، ثم أحكام الشريعة الأكثر ملاءمة',['الأعراف فقط','رأي القاضي مباشرة','القانون الأجنبي'],'م1: النصوص، ثم القواعد الكلية، ثم الأحكام المستمدة من الشريعة الأكثر ملاءمة.',[A('muamalat',1,13)]);
+  S('مدني','متوسط','الرضا في العقد','يتساءل طرفان عن تحقق الرضا.','متى يتحقق الرضا؟','إذا توافقت إرادتان لديهما أهلية التعاقد وعُبّر عنهما بما يدل عليهما',['بمجرد توقيع أحدهما','بحضور شاهدين فقط','بعد مضي 30 يوماً'],'م32.',[A('muamalat',32,23)]);
+  // 12) الجزائية
+  [['سهل','القبض دون سند','قُبض على شخص دون أن يكون ذلك في حال منصوص عليها نظاماً.','هل يجوز؟','لا؛ لا يجوز القبض إلا في الأحوال المنصوص عليها نظاماً',['نعم إن اشتُبه به','نعم لمدة 24 ساعة','نعم بإذن شفهي'],'م2.',2,8],
+   ['سهل','حظر التعذيب','أراد محقق انتزاع اعتراف بالإيذاء.','هل يجوز؟','لا؛ يُحظر الإيذاء الجسدي والمعنوي والتعذيب والمعاملة المهينة',['نعم إن كانت التهمة خطيرة','نعم مرة واحدة','نعم بإذن الجهة المختصة'],'م2.',2,8],
+   ['متوسط','مدة التوقيف','وُقف متهم على ذمة التحقيق.','متى ينتهي التوقيف ما لم يُمدَّد بأمر مختص؟','بمضي خمسة أيام',['24 ساعة','10 أيام','30 يوماً'],'م114: ينتهي بمضي خمسة أيام إلا إذا رأى المحقق تمديده.',114,56],
+   ['صعب','سقف التمديد','مُدّد توقيف متهم لمدد متعاقبة.','ما مجموع المدد وفق الفقرة الأولى من م114؟','لا يزيد على أربعين يوماً من تاريخ القبض',['10 أيام','90 يوماً','سنة'],'م114: على ألا تزيد في مجموعها على أربعين يوماً من تاريخ القبض عليه.',114,56],
+   ['متوسط','أول تحقيق','حضر متهم لأول مرة للتحقيق.','ماذا يفعل المحقق؟','يدوّن بياناته الشخصية ويبلغه بالتهمة ويثبت أقواله',['يحبسه مباشرة','يسمع الشهود فقط','يحيله للمحكمة'],'م101.',101,50],
+   ['سهل','مهلة الاعتراض الجزائي','صدر حكم جزائي.','كم مهلة الاعتراض بطلب الاستئناف أو التدقيق؟','30 يوماً',['10 أيام','15 يوماً','90 يوماً'],'م194.',194,93],
+   ['متوسط','فوات مهلة الاعتراض','لم يقدم المعترض اعتراضه خلال المدة.','ما الأثر؟','يسقط حقه في طلب الاستئناف أو التدقيق',['يمدّ القاضي المهلة تلقائياً','لا أثر','يبدأ الميعاد من جديد'],'م194.',194,93],
+   ['متوسط','من يطلب الاستئناف','صدر حكم من محكمة الدرجة الأولى في قضية جزائية.','من يحق له طلب الاستئناف أو التدقيق؟','المحكوم عليه والمدعي العام والمدعي بالحق الخاص',['المحكوم عليه فقط','المدعي العام فقط','أي شخص'],'م192.',192,92]
+  ].forEach(x=>S('جزائي',x[0],x[1],x[2],x[3],x[4],x[5],x[6],[A('jazaiya',x[7],x[8])]));
+  // 13) أسباب الفسخ والترك
+  [['متوسط','اعتداء على المدير','اعتدى عامل على المدير المسؤول أثناء العمل.','هل يجوز لصاحب العمل فسخ العقد دون مكافأة أو إشعار أو تعويض؟','نعم (م80)، بشرط أن يتيح له الفرصة ليبدي أسباب معارضته',['لا، يلزمه إشعار 60 يوماً','نعم دون أي شرط','لا، يجب المكافأة كاملة'],'م80(1).',80],
+   ['متوسط','تزوير للحصول على العمل','ثبت أن عاملاً لجأ إلى التزوير ليحصل على العمل.','ما الحكم؟','يجوز الفسخ دون مكافأة أو إشعار أو تعويض (م80)',['لا يجوز الفسخ إطلاقاً','يجوز مع المكافأة كاملة','يجوز بإشعار 30 يوماً'],'م80(5).',80],
+   ['صعب','غياب متقطع','تغيب عامل بلا سبب مشروع 35 يوماً خلال السنة العقدية.','ما الشرط قبل الفصل؟','إنذار كتابي بعد غيابه عشرين يوماً',['إنذار بعد 5 أيام','لا شرط','إشعار 60 يوماً'],'م80(7): إنذار كتابي بعد غيابه عشرين يوماً في الحالة الأولى.',80],
+   ['صعب','غياب متتالٍ','تغيب عامل بلا سبب مشروع 16 يوماً متتالية.','ما الشرط قبل الفصل؟','إنذار كتابي بعد انقطاعه عشرة أيام',['إنذار بعد 20 يوماً','لا شرط','إنذار بعد 30 يوماً'],'م80(7): وانقطاعه عشرة أيام في الحالة الثانية.',80],
+   ['متوسط','عامل تحت الاختبار','فُسخ عقد عامل معيَّن تحت الاختبار.','هل يجوز الفسخ دون مكافأة أو إشعار أو تعويض؟','نعم (م80 البند 6)',['لا، يلزم الإشعار','لا، يلزم التعويض','لا يجوز'],'م80(6).',80],
+   ['صعب','شرط قبل الفسخ','يريد صاحب العمل فسخ عقد بسبب إحدى حالات م80.','ما الشرط الذي ينص عليه صدر المادة؟','أن يتيح له الفرصة لكي يبدي أسباب معارضته للفسخ',['موافقة الوزير','حضور شاهدين','إشعار 60 يوماً'],'صدر م80.',80],
+   ['متوسط','عدم دفع الالتزامات','لم يوفِ صاحب العمل بالتزاماته العقدية الجوهرية تجاه العامل.','هل يحق للعامل ترك العمل دون إشعار؟','نعم مع احتفاظه بحقوقه النظامية كلها (م81)',['لا، عليه إشعار 30 يوماً','نعم لكن بنصف المكافأة','لا يجوز'],'م81(1).',81],
+   ['متوسط','اعتداء من صاحب العمل','وقع من المدير المسؤول اعتداء يتسم بالعنف على العامل.','هل يحق للعامل ترك العمل دون إشعار؟','نعم مع احتفاظه بحقوقه كلها (م81)',['لا','نعم بدون مكافأة','نعم بعد 60 يوماً'],'م81(4).',81],
+   ['متوسط','القسوة والإهانة','اتسمت معاملة المدير بمظاهر من القسوة والجور والإهانة.','هل يحق للعامل ترك العمل دون إشعار؟','نعم مع احتفاظه بحقوقه (م81)',['لا','نعم دون حقوق','نعم بنصف الأجر'],'م81(5).',81],
+   ['صعب','خطر جسيم معلوم','في مقر العمل خطر جسيم يهدد سلامة العامل، وصاحب العمل يعلم به ولم يتخذ ما يزيله.','هل يحق للعامل ترك العمل دون إشعار؟','نعم مع احتفاظه بحقوقه (م81)',['لا','نعم بعد شكوى مكتوبة فقط','نعم بدون مكافأة'],'م81(6): بشرط علم صاحب العمل وعدم اتخاذ ما يدل على إزالته.',81]
+  ].forEach(x=>S('عمل',x[0],x[1],x[2],x[3],x[4],x[5],x[6],[A('amal',x[7])]));
+  CASES.forEach((c,i)=>{c.id=i+1;
+    const set=[c.c];c.w.forEach(w=>{if(!set.includes(w)&&set.length<4)set.push(w)});
+    while(set.length<4)set.push('لا أعرف');
+    const ord=set.map((_,j)=>j).sort(()=>RG()-.5);c.o=ord.map(j=>set[j]);c.a=c.o.indexOf(c.c);
+  });
+})();
+function getTr(){try{return JSON.parse(store('tr')||'{}')}catch(e){return{}}}
+const TOPICS=['الكل','عمل','مواعيد','إثبات','تنفيذ','تجاري','مدني','جزائي'];
+function viewTrain(){
+  setTab('tools');setTitle('التدريب',true,false);
+  const tr=getTr();const done=Object.keys(tr).length,okc=Object.values(tr).filter(v=>v===1).length;
+  let tp='الكل',lv='الكل',shown=30;
+  app.innerHTML='<h2 style="margin-top:0">التدريب</h2><p class="muted">'+CASES.length+' قضية ومشكلة مبنية على مواد أنظمتك، وثلاث محاكاة لإجراءات الدعوى والاستئناف والنقض.</p>'+
+  '<div class="grid two"><a class="tile" href="#sim"><b>محاكاة التقاضي</b><span>رفع دعوى، استئناف، نقض</span></a><a class="tile" href="#tc-r"><b>قضية عشوائية</b><span>من غير المحلولة</span></a></div>'+
+  '<div class="card" style="margin:12px 0"><div class="kv"><span>حللتَ</span><b>'+done+' من '+CASES.length+'</b></div><div class="kv"><span>الصحيح</span><b>'+okc+'</b></div></div>'+
+  '<div id="tc1"></div><div id="tc2"></div><div id="tl2"></div><div id="tm" style="text-align:center;margin-top:8px"></div>';
+  const chips=(id,arr,cur,k)=>$(id).innerHTML=arr.map(x=>'<span class="chip'+(x===cur?' on':'')+'" data-k="'+k+'" data-v="'+x+'">'+x+'</span>').join('');
+  const draw=()=>{
+    chips('#tc1',TOPICS,tp,'tp');chips('#tc2',['الكل','سهل','متوسط','صعب'],lv,'lv');
+    const l=CASES.filter(c=>(tp==='الكل'||c.k===tp)&&(lv==='الكل'||c.lvl===lv));
+    $('#tl2').innerHTML=l.slice(0,shown).map(c=>'<a class="hit" href="#tc-'+c.id+'"><b>'+(tr[c.id]===1?'✓ ':tr[c.id]===0?'✗ ':'')+'قضية '+c.id+': '+esc(c.t)+'</b> <span class="tag">'+c.lvl+'</span><div class="small muted">'+esc(c.k)+'</div></a>').join('')||'<p class="muted">لا قضايا بهذا التصفية.</p>';
+    $('#tm').innerHTML=l.length>shown?'<button class="btn ghost sm" id="mm">عرض المزيد ('+(l.length-shown)+')</button>':'';
+    const m=$('#mm');if(m)m.onclick=()=>{shown+=40;draw()};
+  };
+  app.onclick=e=>{const c=e.target.closest('[data-k]');if(!c)return;if(c.dataset.k==='tp')tp=c.dataset.v;else lv=c.dataset.v;shown=30;draw()};
+  draw();
+}
+function viewCase(id){
+  setTab('tools');setTitle('قضية تدريبية',true,false);
+  const tr=getTr();
+  if(id==='r'){const left=CASES.filter(c=>tr[c.id]===undefined);const pool=left.length?left:CASES;id=pool[Math.floor(Math.random()*pool.length)].id;history.replaceState(null,'','#tc-'+id)}
+  const c=CASES[(+id)-1];if(!c)return viewTrain();
+  app.innerHTML='<div class="crumb">'+esc(c.k)+' · <span class="tag">'+c.lvl+'</span> · قضية '+c.id+' من '+CASES.length+'</div><h2 style="margin:0 0 8px">'+esc(c.t)+'</h2>'+
+  '<div class="card"><p style="margin:0">'+esc(c.f)+'</p></div><h3>'+esc(c.q)+'</h3><div id="op">'+c.o.map((o,i)=>'<button class="opt" data-i="'+i+'">'+esc(o)+'</button>').join('')+'</div><div id="fb"></div>';
+  $('#op').onclick=e=>{
+    const b=e.target.closest('.opt');if(!b||b.disabled)return;const i=+b.dataset.i,ok=i===c.a;
+    const t=getTr();t[c.id]=ok?1:0;store('tr',JSON.stringify(t));
+    document.querySelectorAll('#op .opt').forEach(x=>{x.disabled=true;if(+x.dataset.i===c.a)x.classList.add('good')});if(!ok)b.classList.add('bad');
+    $('#fb').innerHTML='<div class="'+(ok?'okbox':'badbox')+'">'+(ok?'إجابة صحيحة. ':'الإجابة الصحيحة موضّحة بالأخضر. ')+esc(c.why)+'</div><div style="margin:8px 0">'+c.r.map(r=>'<a class="chip ref" href="#n-'+r[1]+'-'+r[2]+(r[3]?'-'+r[3]:'')+'">'+esc(r[0])+'</a>').join('')+'</div><div class="row"><a class="btn" href="#tc-r">قضية أخرى</a><a class="btn ghost" href="#train">القائمة</a></div>';
+  };
+}
+
+/* ================= التدريب: محاكاة التقاضي ================= */
+const SIMD={
+ dawa:{t:'رفع دعوى',d:'من اختيار المحكمة إلى تقديم الصحيفة',steps:[
+  {t:'المحكمة',f:[{k:'court',l:'المحكمة المرفوعة أمامها الدعوى',t:'sel',o:['','المحكمة العامة','المحكمة التجارية','المحكمة العمالية','محكمة التنفيذ']}]},
+  {t:'بيانات المدعي',f:[{k:'pName',l:'الاسم الكامل للمدعي',d:1},{k:'pId',l:'رقم الهوية أو السجل',d:1},{k:'pJob',l:'المهنة أو النشاط',d:1},{k:'pRes',l:'مكان الإقامة',d:1},{k:'pWork',l:'مكان العمل',d:1},{k:'pNat',l:'العنوان الوطني',d:1},{k:'pChosen',l:'مكان إقامة مختار في بلد المحكمة',d:1}]},
+  {t:'بيانات المدعى عليه',f:[{k:'dName',l:'الاسم الكامل للمدعى عليه',d:1},{k:'dJob',l:'المهنة أو النشاط (إن توافر)',d:1},{k:'dRes',l:'مكان الإقامة',d:1},{k:'dWork',l:'مكان العمل',d:1}]},
+  {t:'موضوع الدعوى',f:[{k:'subject',l:'موضوع الدعوى',t:'area'},{k:'claims',l:'اختر الطلبات التي تضعها في هذه الصحيفة',t:'multi',from:'claims'},{k:'grounds',l:'الأسانيد',t:'area'}]},
+  {t:'المرفقات',f:[{k:'docs',l:'حدّد المستندات التي ترفقها',t:'multi',from:'docs'}]},
+  {t:'التقديم',f:[{k:'notice',l:'هل مضى 15 يوماً على الأقل على إخطار المدعى عليه كتابة؟',t:'sel',o:['','نعم','لا','لا ينطبق على هذه الدعوى']},{k:'sign',l:'وقّعت الصحيفة',t:'chk'},{k:'sdate',l:'تاريخ تقديم الصحيفة',t:'date'}]}
+ ],scn:[
+  {id:'t1',t:'نزاع تجاري على توريد بضاعة',court:'المحكمة التجارية',noticeDays:20,facts:'وردّت مؤسسة الرواد معدات بقيمة 180,000 ريال إلى شركة الوادي، فتسلمتها ولم تسدد الفواتير. أُرسل خطاب مطالبة كتابي قبل 20 يوماً ولم يُجب. وللمؤسسة نزاع آخر مستقل على سيارة مع شخص ثالث.',
+   data:{pName:'مؤسسة الرواد للتجهيزات',pId:'7001234567 (تجريبي)',pJob:'تجارة المعدات',pRes:'الرياض، حي الملز',pWork:'الرياض، حي الملز',pNat:'RRRD1234 الرياض (تجريبي)',pChosen:'الرياض، حي الملز',dName:'شركة الوادي للتقنية',dJob:'تقنية المعلومات',dRes:'جدة، حي الروضة',dWork:'جدة، حي الروضة'},
+   claims:[['إلزام المدعى عليها بسداد 180,000 ريال قيمة الفواتير',1],['إلزامها بالتعويض عن ضرر تأخر السداد',1],['إلزام شخص ثالث بتسليم سيارة بموجب عقد مستقل',0]],
+   docs:[['عقد التوريد',1],['فواتير التوريد',1],['محاضر استلام البضاعة',1],['خطاب المطالبة الكتابي',1],['صورة هوية صديق مدير المؤسسة',0],['إيصال سداد إيجار شقة سكنية',0]]},
+  {id:'t2',t:'مطالبة عمالية بأجور متأخرة',court:'المحكمة العمالية',noticeDays:0,noNotice:1,facts:'عمل ماجد لدى شركة المسار ثلاثة أشهر دون أن يتسلم أجره (7,500 ريال شهرياً)، ثم انتهت علاقة العمل. وله دين شخصي منفصل على مدير الشركة في معاملة عقارية.',
+   data:{pName:'ماجد بن عبدالله (تجريبي)',pId:'1000000001 (تجريبي)',pJob:'فني صيانة',pRes:'الدمام، حي الفيصلية',pWork:'الدمام، حي الفيصلية',pNat:'DMMF5678 الدمام (تجريبي)',pChosen:'الدمام، حي الفيصلية',dName:'شركة المسار للخدمات',dJob:'خدمات',dRes:'الدمام، حي الشاطئ',dWork:'الدمام، حي الشاطئ'},
+   claims:[['إلزام الشركة بدفع الأجور المتأخرة (22,500 ريال)',1],['إلزامها بدفع مكافأة نهاية الخدمة المستحقة',1],['مطالبة مدير الشركة بدين شخصي في معاملة عقارية',0]],
+   docs:[['عقد العمل',1],['كشف حساب بنكي يبين انقطاع الأجر',1],['خطاب أو إشعار إنهاء الخدمة',1],['صورة جواز سفر قريب للعامل',0],['إعلان وظيفة قديم لشركة أخرى',0]]},
+  {id:'t3',t:'دين بين فردين',court:'المحكمة العامة',noticeDays:0,noNotice:1,facts:'اقترض خالد من فهد 95,000 ريال بسند كتابي (إقرار دين)، وحلّ الأجل ولم يسدد. ولفهد نزاع مستقل مع شخص ثالث على إخلاء عقار.',
+   data:{pName:'فهد بن سعد (تجريبي)',pId:'1000000002 (تجريبي)',pJob:'موظف',pRes:'الرياض، حي النخيل',pWork:'الرياض، حي العليا',pNat:'RNKH2468 الرياض (تجريبي)',pChosen:'الرياض، حي النخيل',dName:'خالد بن علي (تجريبي)',dJob:'غير معروف',dRes:'بريدة، حي الصفراء',dWork:'غير معروف'},
+   claims:[['إلزام المدعى عليه بسداد 95,000 ريال قيمة سند الدين',1],['طلب إخلاء عقار مؤجر لشخص ثالث',0]],
+   docs:[['إقرار الدين الكتابي',1],['كشف تحويل بنكي للمبلغ',1],['رسائل مطالبة بالسداد',1],['صورة بطاقة تعريف صديق',0]]}
+ ]},
+ istinaf:{t:'رفع استئناف',d:'التحقق من الميعاد ثم إيداع مذكرة الاعتراض',steps:[
+  {t:'الميعاد',f:[{k:'last',l:'آخر يوم لتقديم الاعتراض',t:'sel',from:'dates'},{k:'inTime',l:'هل اعتراضك اليوم في الميعاد؟',t:'sel',o:['','نعم','لا']}]},
+  {t:'جهة الإيداع',f:[{k:'where',l:'أين تودع مذكرة الاعتراض؟',t:'sel',o:['','إدارة المحكمة التي أصدرت الحكم','محكمة الاستئناف مباشرة','المحكمة العليا','المحكمة الأقرب لإقامتي']}]},
+  {t:'مذكرة الاعتراض',f:[{k:'jCourt',l:'المحكمة مصدرة الحكم',d:1},{k:'jNo',l:'رقم الحكم',d:1},{k:'jDate',l:'تاريخ الحكم',d:1},{k:'grounds',l:'الأسباب التي بُني عليها الاعتراض',t:'area'},{k:'reqs',l:'طلبات المعترض',t:'area'},{k:'sign',l:'وقّعت المذكرة',t:'chk'}]}
+ ],scn:[
+  {id:'a1',t:'حكم عام داخل المدة',N:30,out:0,rec:'2026-03-01',today:'2026-03-26',facts:'صدر حكم ابتدائي في دعوى عامة. تسلمت صورة صك الحكم يوم 2026-03-01 وتريد الاعتراض اليوم 2026-03-26. أنت مقيم داخل المملكة.',data:{jCourt:'المحكمة العامة بالرياض (تجريبي)',jNo:'4612345 (تجريبي)',jDate:'2026-02-24'}},
+  {id:'a2',t:'حكم مستعجل متأخر',N:10,out:0,rec:'2026-03-01',today:'2026-03-12',facts:'صدر حكم في مسألة مستعجلة. تسلمت صورة صك الحكم يوم 2026-03-01 وتريد الاعتراض اليوم 2026-03-12. أنت مقيم داخل المملكة.',data:{jCourt:'المحكمة العامة بجدة (تجريبي)',jNo:'4698765 (تجريبي)',jDate:'2026-02-26'}},
+  {id:'a3',t:'مقيم خارج المملكة',N:30,out:1,rec:'2026-03-01',today:'2026-05-20',facts:'صدر حكم ابتدائي عام وأنت مقيم خارج المملكة. تسلمت صورة صك الحكم يوم 2026-03-01 وتريد الاعتراض اليوم 2026-05-20.',data:{jCourt:'المحكمة العامة بالدمام (تجريبي)',jNo:'4655555 (تجريبي)',jDate:'2026-02-22'}}
+ ]},
+ naqd:{t:'الاعتراض أمام المحكمة العليا',d:'طلب النقض: الميعاد والمذكرة والأسباب',steps:[
+  {t:'الميعاد',f:[{k:'last',l:'آخر يوم لتقديم الاعتراض بطلب النقض',t:'sel',from:'dates'},{k:'inTime',l:'هل اعتراضك اليوم في الميعاد؟',t:'sel',o:['','نعم','لا']}]},
+  {t:'جهة الإيداع',f:[{k:'where',l:'أين تودع مذكرة الاعتراض؟',t:'sel',o:['','إدارة محكمة الاستئناف التي أصدرت الحكم أو أيدته','المحكمة العليا مباشرة','المحكمة الابتدائية','النيابة العامة']}]},
+  {t:'بيانات المذكرة',f:[{k:'parties',l:'أسماء الخصوم',d:1},{k:'addr',l:'عنوان كل منهم',d:1},{k:'jNo',l:'رقم الحكم المعترض عليه',d:1},{k:'jDate',l:'تاريخه',d:1}]},
+  {t:'أسباب الاعتراض',f:[{k:'gr',l:'اختر الأسباب التي تتمسك بها',t:'multi',from:'grounds'},{k:'detail',l:'لكل سبب: موضعه من الحكم، ووجه المخالفة، وأثرها فيه',t:'area'},{k:'prior',l:'بيان سبق إبداء الأسباب في الاستئناف',t:'sel',o:['','سبق إبداؤها في الاستئناف','لم يسبق إبداؤها وكان ممكناً','لم يكن إبداؤها ممكناً في الاستئناف']},{k:'asRef',l:'اكتفيت بالإحالة إلى مذكرة الاستئناف',t:'chk'}]},
+  {t:'وقف التنفيذ والتوقيع',f:[{k:'stay',l:'هل تطلب وقف تنفيذ الحكم مؤقتاً؟',t:'sel',o:['','لا أطلب','أطلب وقف التنفيذ']},{k:'stayWhy',l:'إن طلبت: سبب الطلب',t:'area'},{k:'sign',l:'وقّعت المذكرة',t:'chk'}]}
+ ],scn:[
+  {id:'n1',t:'نقض داخل المدة',N:30,rec:'2026-04-02',today:'2026-04-20',stay:0,facts:'أيدت محكمة الاستئناف الحكم. تسلمت صورة حكمها يوم 2026-04-02 وتريد طلب النقض اليوم 2026-04-20. ملخص مذكرة استئنافك السابقة: أُثير السببان (أ) و(ب).',data:{parties:'خالد بن علي ضد فهد بن سعد (تجريبي)',addr:'بريدة، حي الصفراء / الرياض، حي النخيل (تجريبي)',jNo:'5712345 (تجريبي)',jDate:'2026-03-30'},
+   grounds:[['(أ) مخالفة الحكم لنص نظامي في احتساب الدين (سبق إبداؤه في الاستئناف)',1],['(ب) إغفال الحكم الرد على دفع جوهري (سبق إبداؤه في الاستئناف)',1],['(ج) سبب جديد لم يُذكر في الاستئناف وكان ممكناً إبداؤه فيه',0]]},
+  {id:'n2',t:'نقض مستعجل متأخر',N:15,rec:'2026-04-02',today:'2026-04-20',stay:0,facts:'صدر حكم استئناف في مسألة مستعجلة. تسلمت صورة حكمه يوم 2026-04-02 وتريد طلب النقض اليوم 2026-04-20. ملخص مذكرة الاستئناف: أُثير السبب (أ).',data:{parties:'شركة الوادي ضد مؤسسة الرواد (تجريبي)',addr:'جدة / الرياض (تجريبي)',jNo:'5798765 (تجريبي)',jDate:'2026-03-31'},
+   grounds:[['(أ) خطأ في تطبيق النظام (سبق إبداؤه في الاستئناف)',1],['(ب) سبب جديد لم يُذكر في الاستئناف وكان ممكناً إبداؤه',0]]},
+  {id:'n3',t:'نقض مع خطر تنفيذ جسيم',N:30,rec:'2026-04-02',today:'2026-04-15',stay:1,facts:'أيدت محكمة الاستئناف حكماً بإخلاء منشأتك، ويُخشى من التنفيذ ضرر جسيم يتعذر تداركه. تسلمت صورة الحكم يوم 2026-04-02 وتريد الاعتراض اليوم 2026-04-15. أُثير السببان (أ) و(ب) في الاستئناف.',data:{parties:'مؤسسة النخيل ضد شركة البناء الحديث (تجريبي)',addr:'الرياض / الخبر (تجريبي)',jNo:'5733333 (تجريبي)',jDate:'2026-03-31'},
+   grounds:[['(أ) مخالفة الحكم لنص نظامي (سبق إبداؤه في الاستئناف)',1],['(ب) عدم تسبيب الحكم تسبيباً كافياً (سبق إبداؤه في الاستئناف)',1],['(ج) سبب جديد لم يُذكر في الاستئناف وكان ممكناً إبداؤه',0]]}
+ ]}
+};
+let SS=null;
+function viewSim(){
+  setTab('tools');setTitle('محاكاة التقاضي',true,false);
+  app.innerHTML='<h2 style="margin-top:0">محاكاة التقاضي</h2><div class="note">محاكاة تعليمية مستقلة، وليست منصة رسمية ولا تتصل بأي جهة حكومية. لا تُدخل بياناتك الحقيقية؛ كل البيانات تجريبية. المحاكاة مبنية على مواد المرافعات والمحاكم التجارية في ملفاتك، فراجع الإجراءات الفعلية في المنصات الرسمية.</div>'+
+  Object.keys(SIMD).map(k=>'<a class="sys" href="#sf-'+k+'" style="--cc:var(--accent)"><i></i><div><b>'+SIMD[k].t+'</b><span>'+SIMD[k].d+' · '+SIMD[k].scn.length+' سيناريوهات</span></div></a>').join('');
+}
+function viewSimPick(k){
+  const F=SIMD[k];if(!F)return viewSim();
+  setTab('tools');setTitle(F.t,true,false);
+  app.innerHTML='<h2 style="margin-top:0">'+F.t+'</h2><p class="muted">اختر سيناريو للتدريب:</p>'+F.scn.map(s=>'<a class="sys" href="#ss-'+k+'-'+s.id+'" style="--cc:var(--accent)"><i></i><div><b>'+esc(s.t)+'</b><span>'+esc(s.facts.slice(0,90))+'…</span></div></a>').join('');
+}
+const DATEOPT=(scn)=>{const tot=scn.N+(scn.out?60:0),r=parseD(scn.rec),end=addDays(r,tot);const o=[end,addDays(r,tot-1),addDays(r,tot+1),addDays(r,scn.out?scn.N:(scn.N===30?10:30))];
+  const rot=(scn.N+(scn.out?1:0))%4;return {end,opts:o.map((_,i)=>o[(i+rot)%4])}};
+function viewSimRun(k,sid){
+  const F=SIMD[k],scn=F&&F.scn.find(x=>x.id===sid);if(!scn)return viewSim();
+  SS={k,F,scn,step:0,v:{}};
+  if(k==='dawa')SS.v.sdate=iso(D0());
+  drawSim();
+}
+function drawSim(){
+  const {k,F,scn,step,v}=SS;const st=F.steps[step];
+  setTab('tools');setTitle(F.t,true,false);
+  const dt=(k!=='dawa')?DATEOPT(scn):null;
+  let h='<div class="portal"><b>منصة التقاضي التدريبية</b><span>بيئة محاكاة · '+esc(F.t)+'</span></div>'+
+  '<div class="small muted" style="margin:8px 0">الخطوة '+(step+1)+' من '+F.steps.length+' — '+esc(st.t)+'</div><div class="prog"><i style="width:'+((step+1)/F.steps.length*100)+'%"></i></div>'+
+  '<details class="card" '+(step===0?'open':'')+' style="margin-bottom:12px"><summary style="cursor:pointer;font-weight:600">ملف القضية (بيانات تجريبية)</summary><p style="margin:8px 0">'+ltr(esc(scn.facts))+'</p>'+
+  (scn.data?'<div class="small">'+Object.keys(scn.data).map(x=>{const f=F.steps.flatMap(s=>s.f).find(z=>z.k===x);return '<div class="kv"><span>'+esc(f?f.l:x)+'</span><b style="text-align:left">'+esc(scn.data[x])+'</b></div>'}).join('')+'</div>':'')+'</details>';
+  h+=st.f.map(f=>{
+    const id='sf_'+f.k,val=v[f.k];
+    if(f.t==='sel'){const opts=f.from==='dates'?['',...dt.opts.map(fdS)]:f.o;return '<div class="field"><label for="'+id+'">'+esc(f.l)+'</label><select id="'+id+'">'+opts.map(o=>'<option'+(val===o?' selected':'')+'>'+esc(o)+'</option>').join('')+'</select></div>'}
+    if(f.t==='area')return '<div class="field"><label for="'+id+'">'+esc(f.l)+'</label><textarea id="'+id+'" rows="3" style="width:100%;font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)">'+esc(val||'')+'</textarea></div>';
+    if(f.t==='chk')return '<label class="small" style="display:flex;gap:8px;align-items:center;margin:10px 0"><input type="checkbox" id="'+id+'" style="width:20px;height:20px"'+(val?' checked':'')+'> '+esc(f.l)+'</label>';
+    if(f.t==='multi'){const it=scn[f.from];return '<div class="field"><label>'+esc(f.l)+'</label>'+it.map((x,i)=>'<label class="small" style="display:flex;gap:8px;align-items:flex-start;margin:6px 0"><input type="checkbox" data-m="'+f.k+'" data-i="'+i+'" style="width:20px;height:20px;flex:none"'+((v[f.k]||[]).includes(i)?' checked':'')+'> <span>'+esc(x[0])+'</span></label>').join('')+'</div>'}
+    return '<div class="field"><label for="'+id+'">'+esc(f.l)+'</label><input id="'+id+'" type="'+(f.t==='date'?'date':'text')+'" value="'+esc(val||'')+'"></div>';
+  }).join('');
+  if(st.f.some(f=>f.d))h+='<button class="btn ghost sm" id="fill" style="margin-bottom:10px">عبّئ الحقول من ملف القضية</button>';
+  h+='<div class="row" style="margin-top:12px">'+(step>0?'<button class="btn ghost" id="pv2">السابق</button>':'')+'<button class="btn" id="nx3">'+(step===F.steps.length-1?'تقديم وتقييم':'التالي')+'</button></div>';
+  app.innerHTML=h;
+  const grab=()=>{st.f.forEach(f=>{const e=$('#sf_'+f.k);if(f.t==='multi'){v[f.k]=[...app.querySelectorAll('[data-m="'+f.k+'"]')].filter(x=>x.checked).map(x=>+x.dataset.i)}else if(e){v[f.k]=f.t==='chk'?e.checked:e.value}})};
+  const fl=$('#fill');if(fl)fl.onclick=()=>{grab();st.f.forEach(f=>{if(f.d&&scn.data[f.k]!==undefined)v[f.k]=scn.data[f.k]});drawSim()};
+  $('#nx3').onclick=()=>{grab();if(step===F.steps.length-1)return finishSim();SS.step++;drawSim();window.scrollTo(0,0)};
+  const pv=$('#pv2');if(pv)pv.onclick=()=>{grab();SS.step--;drawSim()};
+}
+function finishSim(){
+  const {k,F,scn,v}=SS;const R=[];const ok=(c,msg,ref)=>R.push({ok:!!c,msg,ref});
+  const nz=x=>x&&String(x).trim().length>1,eq=(a,b)=>norm(String(a||'')).replace(/\s+/g,' ').trim()===norm(String(b||'')).replace(/\s+/g,' ').trim();
+  const chosen=(key,list)=>(v[key]||[]).map(i=>list[i]);
+  let after='';
+  if(k==='dawa'){
+    ok(v.court===scn.court,'اختيار المحكمة: المطلوب «'+scn.court+'» لهذا النزاع.',['م44',  'murafaat',44,32]);
+    ok(['pName','pId','pJob','pRes','pWork'].every(x=>nz(v[x])),'بيانات المدعي: الاسم والهوية والمهنة ومكان الإقامة ومكان العمل.',['م41','murafaat',41,31]);
+    ok(nz(v.pNat),'العنوان الوطني للمدعي مطلوب (اللائحة 3/41).',['م41','murafaat',41,31]);
+    ok(nz(v.pChosen),'مكان إقامة مختار في بلد المحكمة.',['م41','murafaat',41,31]);
+    ok(['dName','dRes','dWork'].every(x=>nz(v[x])),'بيانات المدعى عليه: الاسم ومكان الإقامة ومكان العمل.',['م41','murafaat',41,31]);
+    ok(nz(v.subject)&&nz(v.grounds),'موضوع الدعوى وأسانيدها مكتوبان.',['م41','murafaat',41,31]);
+    const cl=chosen('claims',scn.claims),wrongCl=cl.filter(c=>!c[1]).length,missCl=scn.claims.filter(c=>c[1]).length-cl.filter(c=>c[1]).length;
+    ok(wrongCl===0,'لا يُجمع في الصحيفة بين طلبات لا رابط بينها'+(wrongCl?' (أدرجتَ طلباً غير مرتبط).':'.'),['م41(2)','murafaat',41,31]);
+    ok(missCl===0,'تضمنت الصحيفة كل الطلبات المرتبطة بالنزاع.',['م41','murafaat',41,31]);
+    const dc=chosen('docs',scn.docs),badD=dc.filter(c=>!c[1]).length,missD=scn.docs.filter(c=>c[1]).length-dc.filter(c=>c[1]).length;
+    ok(missD===0,'أرفقتَ المستندات المؤيدة لدعواك.');
+    ok(badD===0,'لم تُرفق مستندات لا علاقة لها بالدعوى.');
+    const wantN=scn.noNotice?'لا ينطبق على هذه الدعوى':(scn.noticeDays>=15?'نعم':'لا');
+    ok(v.notice===wantN,scn.noNotice?'الإخطار المسبق خاص بالدعاوى التجارية التي تحددها اللائحة، ولا ينطبق هنا.':'الإخطار المسبق: مضى '+scn.noticeDays+' يوماً، والمطلوب 15 يوماً على الأقل (في الدعاوى التي تحددها اللائحة).',['م19','tijariya',19,21]);
+    ok(v.sign&&v.sdate,'توقيع الصحيفة وتاريخ تقديمها.',['م41','murafaat',41,31]);
+    const T=parseD(v.sdate)||D0(),gen=scn.court==='المحكمة العامة',min=gen?8:4;
+    after='<div class="card" style="margin-top:12px"><b>ما بعد التقديم (وفق المواد)</b><ul class="pts" style="margin-top:6px"><li>تُقيَّد الدعوى في يوم تقديم الصحيفة، ويُثبت الكاتب تاريخ الجلسة (م42).</li><li>تُسلَّم الصحيفة للمحضر أو المدعي في اليوم التالي على الأكثر للتبليغ (م42)، ويتم تسليمها للمدعى عليه خلال 15 يوماً على الأكثر (م43).</li><li>موعد الحضور: '+min+' أيام على الأقل من تبليغ الصحيفة ('+(gen?'المحكمة العامة':'العمالية والتجارية والأحوال الشخصية')+') (م44).</li>'+(scn.court==='المحكمة التجارية'?'<li>في الدعوى التجارية تُحدد الجلسة بما لا يتجاوز 20 يوماً من القيد، أي قبل '+fdS(addDays(T,20))+' (اللائحة 2/42).</li>':'')+'</ul></div>';
+  }else{
+    const dt=DATEOPT(scn),end=dt.end,today=parseD(scn.today),inT=today<=addDays(end,0);
+    ok(v.last===fdS(end),'آخر يوم للاعتراض: '+fdS(end)+' ('+(scn.N<=10?scn.N+' أيام':scn.N+' يوماً')+(scn.out?' + 60 يوماً':'')+' من التاريخ المذكور، ولا يُحسب يوم الإعلان).',['م187','murafaat',k==='istinaf'?187:194,k==='istinaf'?98:100]);
+    ok(v.inTime===(inT?'نعم':'لا'),'القرار بشأن الميعاد: اليوم '+scn.today+' '+(inT?'ضمن':'بعد')+' الميعاد.',['م22','murafaat',22,17]);
+    if(k==='istinaf'){
+      ok(v.where==='إدارة المحكمة التي أصدرت الحكم','تُودع المذكرة لدى إدارة المحكمة التي أصدرت الحكم.',['م188','murafaat',188,98]);
+      ok(nz(v.jCourt)&&eq(v.jNo,scn.data.jNo)&&eq(v.jDate,scn.data.jDate),'بيان الحكم المعترض عليه ورقمه وتاريخه مطابقة لملف القضية.',['م188','murafaat',188,98]);
+      ok(nz(v.grounds)&&nz(v.reqs),'الأسباب التي بُني عليها الاعتراض وطلبات المعترض.',['م188','murafaat',188,98]);
+      ok(v.sign,'توقيع المعترض على المذكرة وتاريخ إيداعها.',['م188','murafaat',188,98]);
+      after='<div class="card" style="margin-top:12px"><b>ما بعد الإيداع</b><ul class="pts" style="margin-top:6px"><li>تقيّد الإدارة المذكرة في يوم إيداعها وتحيلها فوراً إلى الدائرة التي أصدرت الحكم (م188).</li><li>للدائرة أن تعيد النظر في الحكم من غير مرافعة، فتؤكده فترفعه إلى محكمة الاستئناف، أو تعدله فيُبلَّغ الحكم المعدل (م189).</li><li>إن رأت محكمة الاستئناف النظر مرافعة حددت جلسة، وسقط الحق إن لم يحضر المستأنف بعد إبلاغه ومضى ستون يوماً ولم يطلب السير (م190).</li></ul></div>';
+    }else{
+      ok(v.where==='إدارة محكمة الاستئناف التي أصدرت الحكم أو أيدته','تُودع المذكرة لدى إدارة محكمة الاستئناف التي أصدرت الحكم أو أيدته، لا لدى المحكمة العليا مباشرة.',['م195','murafaat',195,100]);
+      ok(nz(v.parties)&&nz(v.addr)&&eq(v.jNo,scn.data.jNo)&&eq(v.jDate,scn.data.jDate),'أسماء الخصوم وعناوينهم وبيان الحكم ورقمه وتاريخه.',['م195','murafaat',195,100]);
+      const g=chosen('gr',scn.grounds),badG=g.filter(x=>!x[1]).length,missG=scn.grounds.filter(x=>x[1]).length-g.filter(x=>x[1]).length;
+      ok(badG===0,'لا يجوز في طلب النقض إبداء أسباب لم يسبق إبداؤها في الاستئناف وكان ممكناً إبداؤها فيه.',['لائحة النقض 41','murafaat',41,151]);
+      ok(missG===0&&g.length>0,'تمسكتَ بالأسباب التي سبق إبداؤها في الاستئناف.');
+      ok(nz(v.detail)&&String(v.detail).trim().length>=20,'بيان موضع كل سبب من الحكم ووجه المخالفة وأثرها فيه.',['لائحة النقض 42','murafaat',42,151]);
+      ok(!v.asRef,'الاكتفاء بالإحالة إلى مذكرة الاستئناف يجعل المذكرة خالية من الأسباب.',['لائحة النقض 42','murafaat',42,151]);
+      ok(v.prior==='سبق إبداؤها في الاستئناف','بيان ما يبين سبق إبداء الأسباب في الاستئناف.',['لائحة النقض 42','murafaat',42,151]);
+      const wantStay=scn.stay?'أطلب وقف التنفيذ':'لا أطلب';
+      ok(v.stay===wantStay,scn.stay?'الاعتراض لا يوقف التنفيذ، ولطلب الوقف المؤقت لا بد من تقديمه في المذكرة مع خشية ضرر جسيم يتعذر تداركه.':'لا يترتب على الاعتراض وقف التنفيذ، ولا ضرر جسيماً هنا يبرر طلب الوقف.',['م196','murafaat',196,100]);
+      if(scn.stay)ok(nz(v.stayWhy),'ذكرتَ سبب طلب وقف التنفيذ.',['م196','murafaat',196,100]);
+      ok(v.sign,'توقيع المعترض على المذكرة.',['م195','murafaat',195,100]);
+      after='<div class="card" style="margin-top:12px"><b>ما بعد الإيداع</b><ul class="pts" style="margin-top:6px"><li>تقيّد إدارة محكمة الاستئناف المذكرة في يوم إيداعها وترفعها مع الأوراق إلى المحكمة العليا خلال 3 أيام من انتهاء مدة الاعتراض (م195).</li><li>للمعترض ضده تقديم مذكرة رد خلال 10 أيام من تبلغه (اللائحة 43).</li><li>تنظر المحكمة العليا الشروط الشكلية أولاً (م197)، ثم تفصل استناداً إلى ما في الملف دون وقائع القضية (م198).</li><li>لا يجوز التمسك بسبب لم يرد في المذكرة إلا ما تعلق بالنظام العام (م199).</li></ul></div>';
+    }
+    if(!inT)after='<div class="badbox" style="margin-top:12px">اعتراضك اليوم بعد الميعاد، فيسقط الحق في طلبه بحسب المادة المذكورة. في التدريب: تحقق من الميعاد قبل أي إجراء.</div>'+after;
+  }
+  const good=R.filter(x=>x.ok).length,pc=Math.round(good/R.length*100);
+  app.innerHTML='<div class="portal"><b>منصة التقاضي التدريبية</b><span>تقييم التدريب</span></div><h2>تقييمك: '+good+' من '+R.length+' ('+pc+'%)</h2><div class="prog"><i style="width:'+pc+'%"></i></div>'+
+  R.map(x=>'<div class="'+(x.ok?'okbox':'badbox')+'" style="margin-bottom:8px">'+(x.ok?'✓ ':'✗ ')+ltr(esc(x.msg))+(x.ref?' <a class="chip ref" href="#n-'+x.ref[1]+'-'+x.ref[2]+(x.ref[3]?'-'+x.ref[3]:'')+'" style="margin:0 6px">'+esc(x.ref[0])+'</a>':'')+'</div>').join('')+after+
+  '<div class="row" style="margin-top:14px"><a class="btn" href="#ss-'+k+'-'+scn.id+'">أعد المحاولة</a><a class="btn ghost" href="#sf-'+k+'">سيناريو آخر</a></div>';
+  window.scrollTo(0,0);
+}
+
+/* ---------------- router ---------------- */
+function route(){
+  const h=(location.hash||'#home').slice(1);const p=h.split('-');
+  window.scrollTo(0,0);app.onclick=null;clearInterval(HT);clearTimeout(HT2);
+  try{
+    switch(p[0]){
+      case 'home':return viewHome();
+      case 'systems':return viewSystems();
+      case 'search':return viewSearch();
+      case 'tools':return viewTools();
+      case 'cmp':return viewCompare();
+      case 'train':return viewTrain();
+      case 'tc':return viewCase(p[1]);
+      case 'sim':return viewSim();
+      case 'sf':return viewSimPick(p[1]);
+      case 'ss':return viewSimRun(p[1],p[2]);
+      case 'paths':return viewPaths();
+      case 'sources':return viewSources();
+      case 'p':return viewPath(p[1]);
+      case 'notes':return viewNotes();
+      case 'map':return viewMap();
+      case 's':return viewSystem(p[1]);
+      case 'a':return viewList(p[1]);
+      case 'r':return viewRead(p[1],parseInt(p[2])||0);
+      case 'n':return viewNum(p[1],parseInt(p[2]),p[3]?parseInt(p[3]):null);
+      case 't':{const m={train:viewTrain,sim:viewSim,paths:viewPaths,notes:viewNotes,cmp:viewCompare,eosb:toolEosb,notice:toolNotice,probation:toolProbation,leave:toolLeave,deadline:toolDeadline,rules:toolRules,quiz:toolQuiz,finder:toolFinder};return (m[p[1]]||viewTools)()}
+      default:return viewHome();
+    }
+  }catch(e){app.innerHTML='<div class="badbox">حدث خطأ غير متوقع. ارجع للرئيسية وأعد المحاولة.</div>';console.error(e)}
+}
+$('#ft').innerHTML='© '+new Date().getFullYear()+(OWNER?' '+esc(OWNER):'')+' · جميع الحقوق محفوظة.<br>تصميم الموقع وأدواته وبنك القضايا والمحتوى التوضيحي والتدريبي محفوظ لصاحبه، ونصوص الأنظمة لأصحابها.<br><b>المصادر:</b> إصدارات الجمعية العلمية القضائية السعودية (قضاء) · <a href="#sources">التفاصيل</a>';
+window.addEventListener('hashchange',route);
+route();
+})();
+</script>
+
+</body>
+</html>
