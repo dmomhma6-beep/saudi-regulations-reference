@@ -107,6 +107,19 @@ mark{background:var(--mark);color:inherit;border-radius:3px;padding:0 1px}
 .row{display:flex;gap:10px}
 .row>*{flex:1;min-width:0}
 .row.w{flex-wrap:wrap}.row.w>*{flex:1 1 30%}
+.bub{max-width:90%;padding:10px 13px;border-radius:14px;margin:8px 0;font-size:15px;line-height:1.85;scroll-margin-bottom:140px;animation:bubin .28s ease-out}
+.bub b{display:block;font-size:11.5px;opacity:.8;margin-bottom:2px}
+.bub.j{background:#27384A;color:#fff;border-top-right-radius:4px}
+.bub.c{background:var(--accent-soft);color:var(--ink);border-top-right-radius:4px}
+.bub.o{background:var(--bad-bg);color:var(--bad-ink);border-top-right-radius:4px}
+.bub.me{background:var(--accent);color:var(--on-accent);margin-right:auto;border-top-left-radius:4px}
+.bub.me b{opacity:.9}
+.bub .chip{background:rgba(255,255,255,.9)}
+.sessbar{display:flex;flex-direction:column;gap:2px;align-items:center;text-align:center;border:1px dashed var(--line);border-radius:12px;padding:8px 10px;margin:14px 0;background:var(--surface);scroll-margin-bottom:140px}
+.sessbar b{color:var(--accent)}.sessbar span{font-size:12.5px;color:var(--muted)}
+.fbk{margin:6px 0;font-size:14px;scroll-margin-bottom:140px}
+.askbox{border:2px solid var(--accent);margin-top:12px;scroll-margin-bottom:140px}
+@keyframes bubin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .portal{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#27384A;color:#fff;border-radius:12px;padding:10px 14px;font-size:14px}
 .portal span{font-size:12px;opacity:.8}
 a.xr{color:var(--accent);border-bottom:1.5px dotted var(--accent)}
@@ -392,6 +405,7 @@ function viewHome(){
   '<a class="tile" href="#t-finder"><b>ماذا أفعل؟</b><span>اختر موقفك واعرف النظام والمواد</span></a>'+
   '<a class="tile" href="#t-rules"><b>بطاقات القواعد الكلية</b><span>41 قاعدة مع تحدي الحفظ</span></a>'+
   '<a class="tile" href="#train"><b>التدريب</b><span>قضايا ومحاكاة التقاضي</span></a>'+
+  '<a class="tile" href="#court"><b>قاعة الجلسات</b><span>ترافع وجلسات كأنها حقيقية</span></a>'+
   '<a class="tile" href="#sim"><b>محاكاة التقاضي</b><span>دعوى، استئناف، نقض</span></a>'+
   '</div>'+
   CATS.map(c=>'<h2>'+c.t+'</h2>'+SYS.filter(s=>s.cat===c.id).map(sysCard).join('')).join('')+
@@ -627,6 +641,7 @@ function viewTools(){
   setTab('tools');setTitle('الأدوات',false,false);
   const T=[
    ['train','التدريب','أكثر من 130 قضية ومحاكاة التقاضي'],
+   ['court','قاعة الجلسات','ترافع وجلسات كأنها حقيقية'],
    ['sim','محاكاة التقاضي','رفع دعوى، استئناف، نقض'],
    ['paths','مسارات خطوة بخطوة','دعوى، اعتراض، تنفيذ، إنهاء عمل'],
    ['notes','ملاحظاتي','ما كتبته تحت المواد'],
@@ -1445,6 +1460,266 @@ function finishSim(){
   window.scrollTo(0,0);
 }
 
+/* ================= قاعة الجلسات: ترافع وجلسات تدريبية ================= */
+const SAY=(w,x,ref)=>({t:'say',w,x,ref});
+const SESS=(n,off,time,label)=>({t:'sess',n,off,time,label});
+const OPT=(x,ok,fb,ref,fl,re)=>({x,ok,fb,ref,fl:fl||{},re:re||[]});
+const ASK=(id,q,o)=>({t:'ask',id,q,o});
+const COND=fn=>({t:'cond',fn});
+const VERD=fn=>({t:'verd',fn});
+const R_=(l,s,n,p)=>[l,s,n,p];
+const nextWork=d=>{const w=d.getUTCDay();return w===5?addDays(d,2):w===6?addDays(d,1):d};
+const courtDay=off=>nextWork(addDays(D0(),off));
+const COURT=[
+{id:'ct1',t:'دعوى تجارية على فواتير توريد',court:'المحكمة التجارية',me:'وكيل مؤسسة الرواد (المدعية)',opp:'وكيل شركة الوادي (المدعى عليها)',no:'4812345',
+ d:'جلستان: إثبات الصفة والطلبات والأدلة، ثم الرد واليمين المتممة وختام المرافعة. المبلغ 180,000 ريال.',
+ beats:[
+  SESS(1,10,'9:00 صباحاً','الجلسة الأولى'),
+  SAY('c','ينادى على القضية رقم 4812345: مؤسسة الرواد للتجهيزات (مدعية) ضد شركة الوادي للتقنية (مدعى عليها)، دعوى مطالبة مالية تجارية. هل الأطراف حاضرون؟'),
+  SAY('o','حاضر عن المدعى عليها.'),
+  SAY('j','يُحضر وكيل المدعية ما يثبت صفته.'),
+  ASK('a1','القاضي يطلب إثبات صفتك. ماذا تفعل؟',[
+   OPT('أقدّم وكالة سارية من المؤسسة لإثبات صفتي قبل أي كلام',1,'ابدأ دائماً بإثبات صفتك قبل عرض الطلبات. هذا من أصول الحضور وليس نصاً في المادة.'),
+   OPT('أبدأ بعرض الوقائع وأقدّم الوكالة لاحقاً',0,'تأخير إثبات الصفة يضعف موقفك في الجلسة. قدّمها أولاً.'),
+   OPT('أطلب من المحكمة التحقق من صفتي دون تقديم مستند',0,'المحكمة تطلب المستند، لا تُغني عنه الطلبات الشفهية.')
+  ]),
+  SAY('j','تفضلوا بعرض الطلبات.'),
+  ASK('a2','ما الطلبات التي تعرضها؟',[
+   OPT('إلزام المدعى عليها بسداد 180,000 ريال قيمة فواتير التوريد المرفقة، والتعويض عن ضرر تأخر السداد',1,'طلب محدد بمبلغه وسببه، وكله مرتبط بنزاع واحد (م41).',R_('م41','murafaat',41,31)),
+   OPT('أطلب سداد 180,000 ريال، وأيضاً إلزام شخص آخر بتسليم سيارة بعقد مستقل',0,'لا يُجمع في صحيفة الدعوى بين طلبات لا رابط بينها (م41 فقرة 2).',R_('م41(2)','murafaat',41,31)),
+   OPT('أطالب بحقي المالي كاملاً',0,'الطلب يجب أن يحدد ما يطلبه المدعي وأسانيده، لا عبارة عامة (م41).',R_('م41','murafaat',41,31))
+  ]),
+  SAY('o','ننكر استلام الشحنة الثانية، ونطلب مهلة للرد كتابة.'),
+  SAY('j','المرافعة في المحاكم التجارية كتابية في الأصل. سأمهل المدعى عليها للرد.',R_('م25','tijariya',25,28)),
+  SAY('j','ما أدلة المدعية على ثبوت الدين؟'),
+  ASK('a3','ما الذي تقدّمه لإثبات دين قدره 180,000 ريال؟',[
+   OPT('عقد التوريد، والفواتير، ومحاضر الاستلام، وخطاب المطالبة الكتابي',1,'مستندات كتابية كاملة، وهي المطلوبة لتصرف تزيد قيمته على 100 ألف ريال (م66).',R_('م66','ithbat',66,54),{docs:true}),
+   OPT('الفواتير وحدها',.5,'الفواتير قد لا تثبت الاستلام، فأرفق ما يثبته.',R_('م66','ithbat',66,54),{docs:'weak'}),
+   OPT('اتصالات شفهية مع مدير المدعى عليها وشهادة موظف',0,'التصرف الذي تزيد قيمته على 100 ألف ريال يجب إثباته بالكتابة ولا تُقبل فيه الشهادة ما لم يوجد اتفاق أو نص بغير ذلك (م66).',R_('م66','ithbat',66,54),{docs:false})
+  ]),
+  SAY('j','ترفع الجلسة إلى {d2} للنظر في رد المدعى عليها.'),
+  SESS(2,24,'10:30 صباحاً','الجلسة الثانية'),
+  SAY('c','ينادى على القضية رقم 4812345.'),
+  SAY('o','قدمنا مذكرة تنكر استلام الشحنة الثانية (80,000 ريال)، ونطلب رفض الدعوى فيها.'),
+  SAY('j','ما رد المدعية؟'),
+  ASK('a4','كيف ترد على إنكار استلام الشحنة الثانية؟',[
+   OPT('أقدّم محضر استلام الشحنة الثانية الموقع من موظف المدعى عليها، وأتمسك بكامل المبلغ',1,'الرد بدليل كتابي مباشر على الواقعة المنكَرة.',R_('م66','ithbat',66,54),{rec:true}),
+   OPT('أكتفي بالفواتير وأطلب المبلغ كاملاً',.5,'الفواتير لا تغني عن إثبات التسلّم عند الإنكار.',null,{rec:'weak'}),
+   OPT('أتنازل عن قيمة الشحنة الثانية لإنهاء الخلاف',0,'تنازل لا داعي له وأنت تملك دليلاً. استشر موكلك قبل أي تنازل.',null,{rec:false})
+  ]),
+  COND(S=>S.flags.rec===true?[SAY('j','المحكمة اطلعت على محضر الاستلام.')]:[
+   SAY('j','الدليل في الشحنة الثانية ناقص. هل لدى المدعية ما تضيفه؟'),
+   ASK('a5','المحكمة ترى بينة الشحنة الثانية ناقصة. ما الذي تطلبه؟',[
+    OPT('أطلب توجيه اليمين المتممة إليّ لإتمام البينة',1,'اليمين المتممة يؤديها المدعي لإتمام البينة (م92).',R_('م92','ithbat',92,72),{oath:true}),
+    OPT('أطلب رد اليمين المتممة على المدعى عليها',0,'اليمين المتممة لا يجوز ردها على المدعى عليه (م92).',R_('م92','ithbat',92,72)),
+    OPT('أطلب الحكم دون أي إضافة',0,'ضيّعت فرصة إتمام البينة. اليمين المتممة وسيلة نظامية لذلك.',R_('م92','ithbat',92,72))
+   ])]),
+  SAY('j','وللمحكمة أن تأمر بحضور الخصم لاستجوابه إن رأت لزوماً.',R_('م21','ithbat',21,27)),
+  ASK('a6','لو تخلّف ممثل المدعى عليها عن الاستجواب بلا عذر، ما الأثر؟',[
+   OPT('تستخلص المحكمة ما تراه، ويجوز لها قبول الشهادة والقرائن فيما لا يجوز فيه ذلك',1,'هذا ما تنص عليه المادة 21.',R_('م21','ithbat',21,27)),
+   OPT('تُلغى الدعوى فوراً',0,'ليس هذا أثر التخلف في المادة 21.',R_('م21','ithbat',21,27)),
+   OPT('يُحبس الخصم',0,'لا ينص النظام هنا على الحبس. الأثر استخلاص المحكمة لما تراه.',R_('م21','ithbat',21,27))
+  ]),
+  SAY('j','هل لدى الأطراف ما يضيفونه قبل ختام المرافعة؟'),
+  ASK('a7','ماذا تقول في ختام المرافعة؟',[
+   OPT('أطلب سماع ملخص أقوالي مشافهة في الختام، وأتمسك بالطلبات',1,'للأطراف أن يطلبوا سماع ملخص لأقوالهم ودفوعهم مشافهة في ختام مرافعتهم (م25).',R_('م25','tijariya',25,28)),
+   OPT('أطلب إعادة المرافعة شفهياً من البداية',0,'المرافعة كتابية في الأصل، والمسموح ملخص مشافهة في الختام (م25).',R_('م25','tijariya',25,28)),
+   OPT('ليس لدي شيء',0,'فوّتَّ فرصة تلخيص موقفك مشافهة.',R_('م25','tijariya',25,28))
+  ]),
+  VERD(S=>{
+   const f=S.flags,full=f.docs===true&&(f.rec===true||f.oath===true);
+   if(f.docs===false)return{win:'lose',say:[SAY('j','لم يثبت الدين بالكتابة وهو يزيد على 100 ألف ريال. حكمت المحكمة برفض الدعوى.',R_('م66','ithbat',66,54))]};
+   if(full)return{win:'full',say:[SAY('j','حكمت المحكمة بإلزام المدعى عليها بأداء 180,000 ريال للمدعية، وتُرفع الجلسة.')]};
+   return{win:'partial',say:[SAY('j','ثبتت الشحنة الأولى (100,000 ريال) ولم تثبت الثانية. حكمت المحكمة بإلزام المدعى عليها بأداء 100,000 ريال.')]};
+  })
+ ],
+ after:(S,d)=>'<li>مهلة الاستئناف في المحاكم التجارية: 30 يوماً من التاريخ المحدد لتسليم صورة نسخة الحكم، و10 أيام في أحكام الاختصاص والدعاوى المستعجلة (م79). مثال: إن حُدد تسليم الصورة يوم '+fdS(nextWork(addDays(d,7)))+' فآخر يوم '+fdS(addDays(nextWork(addDays(d,7)),30))+'.</li>',
+ afRef:[R_('م79','tijariya',79,68),R_('م22','murafaat',22,17)]},
+
+{id:'ct2',t:'دعوى عمالية بأجور ومكافأة',court:'المحكمة العمالية',me:'وكيل العامل ماجد (المدعي)',opp:'ممثل شركة المسار (المدعى عليها)',no:'4799001',
+ d:'عامل خدم 4 سنوات بأجر 7,500 وانقطع أجره 3 أشهر. الخلاف: إنهاء أم استقالة. المكافأة والأجور.',
+ beats:[
+  SESS(1,8,'9:00 صباحاً','الجلسة الأولى'),
+  SAY('c','ينادى على القضية رقم 4799001: ماجد (مدعٍ) ضد شركة المسار للخدمات (مدعى عليها). دعوى عمالية. هل الأطراف حاضرون؟'),
+  SAY('o','حاضر عن الشركة.'),
+  SAY('j','موعد الحضور في الدعاوى العمالية أربعة أيام على الأقل من تبليغ الصحيفة، وقد استُكمل. تفضل بعرض الطلبات.',R_('م44','murafaat',44,32)),
+  ASK('b1','ما طلبات العامل؟',[
+   OPT('الأجور المتأخرة 22,500 ريال (3 أشهر × 7,500) ومكافأة نهاية الخدمة',1,'طلبات مرتبطة بعلاقة العمل نفسها ومحددة المبالغ (م41).',R_('م41','murafaat',41,31)),
+   OPT('الأجور المتأخرة، وكذلك دين شخصي على مدير الشركة في معاملة عقارية',0,'لا يجمع بين طلبات لا رابط بينها (م41 فقرة 2).',R_('م41(2)','murafaat',41,31)),
+   OPT('أطلب مستحقات العامل دون تحديد',0,'يجب بيان ما يطلبه المدعي وأسانيده (م41).',R_('م41','murafaat',41,31))
+  ]),
+  SAY('o','العامل استقال بنفسه ولم نفصله، وسددنا أجوره.'),
+  SAY('j','ما الدليل على أن العلاقة انتهت بقرار الشركة؟'),
+  ASK('b2','ما الذي تقدمه لإثبات الإنهاء؟',[
+   OPT('خطاب إنهاء الخدمة الصادر من الشركة',1,'دليل كتابي مباشر على أن الشركة هي من أنهت العلاقة.',null,{term:true}),
+   OPT('شهادة زميل سمع القرار شفهياً',.5,'يمكن الاستئناس بها، لكنها أضعف من الكتابة. أحضر مستنداً إن وُجد.',null,{term:'weak'}),
+   OPT('أكتفي بقولي إني لم أستقل',0,'الإنكار وحده لا يكفي أمام دفع بالاستقالة.',null,{term:false})
+  ]),
+  SAY('j','وماذا عن الأجور؟'),
+  ASK('b3','كيف تثبت انقطاع الأجر؟',[
+   OPT('كشف الحساب البنكي يبين انقطاع التحويل 3 أشهر، وعقد العمل بالأجر 7,500',1,'مستندان يثبتان الأجر والانقطاع.'),
+   OPT('أعتمد على كلامي وكلام زملائي',0,'قدّم مستندات من حسابك البنكي والعقد.')
+  ]),
+  SAY('j','وكم مكافأة نهاية الخدمة على فرض أن الشركة أنهت العلاقة بعد 4 سنوات؟'),
+  ASK('b4','احسب المكافأة بأجر 7,500 ريال لمدة 4 سنوات',[
+   OPT('15,000 ريال (نصف شهر عن كل سنة)',1,'نصف شهر عن كل سنة من الخمس الأولى: 4 × 0.5 × 7,500 = 15,000 (م84).',R_('م84','amal',84,null)),
+   OPT('30,000 ريال (شهر عن كل سنة)',0,'الشهر الكامل عن السنوات بعد الخامسة، أما الخمس الأولى فنصف شهر (م84).',R_('م84','amal',84,null)),
+   OPT('5,000 ريال (ثلث المكافأة)',0,'الثلث في حالة الاستقالة (م85)، وأنت تدّعي أن الشركة هي من أنهت العلاقة.',R_('م85','amal',85,null))
+  ]),
+  SAY('j','ترفع الجلسة إلى {d2} لرد الشركة.'),
+  SESS(2,20,'11:00 صباحاً','الجلسة الثانية'),
+  SAY('c','ينادى على القضية رقم 4799001.'),
+  SAY('o','نتمسك بأن العامل استقال، ونطلب رفض مكافأة نهاية الخدمة.'),
+  ASK('b5','لو ثبتت الاستقالة، فما أثرها على المكافأة؟',[
+   OPT('تُخفَّض: ثلث المكافأة لمن أمضى سنتين فأكثر حتى خمس سنوات',1,'م85: ثلث المكافأة بعد خدمة لا تقل عن سنتين ولا تزيد على خمس.',R_('م85','amal',85,null)),
+   OPT('يسقط حقه كاملاً في المكافأة',0,'الاستقالة لا تُسقط المكافأة كلها لمن أمضى سنتين فأكثر (م85).',R_('م85','amal',85,null)),
+   OPT('لا أثر لها، والمكافأة كاملة',0,'للاستقالة أحكام خاصة في م85، وتختلف عن إنهاء صاحب العمل.',R_('م85','amal',85,null))
+  ]),
+  SAY('j','وعلى الشركة تصفية حقوق العامل عند انتهاء العلاقة.'),
+  ASK('b6','ما مهلة تصفية الحقوق إذا أنهت الشركة العلاقة؟',[
+   OPT('أسبوع على الأكثر من انتهاء العلاقة',1,'م88: أسبوع على الأكثر، وأسبوعان إذا كان العامل هو من أنهى العقد.',R_('م88','amal',88,null)),
+   OPT('أسبوعان',.5,'الأسبوعان إذا أنهى العامل العقد بنفسه (م88).',R_('م88','amal',88,null)),
+   OPT('30 يوماً',0,'م88 تحدد أسبوعاً أو أسبوعين.',R_('م88','amal',88,null))
+  ]),
+  VERD(S=>{
+   const t=S.flags.term;
+   if(t===true)return{win:'full',say:[SAY('j','ثبت إنهاء الشركة للعلاقة. حكمت المحكمة بإلزام الشركة بأداء 22,500 ريال أجوراً متأخرة و15,000 ريال مكافأة نهاية خدمة، المجموع 37,500 ريال.')]};
+   if(t==='weak')return{win:'partial',say:[SAY('j','لم يثبت الإنهاء بدليل كاف، وثبتت الأجور. حكمت المحكمة بإلزام الشركة بأداء 22,500 ريال أجوراً، وبثلث المكافأة 5,000 ريال، المجموع 27,500 ريال.')]};
+   return{win:'lose',say:[SAY('j','ثبتت الأجور المتأخرة ولم يثبت إنهاء الشركة للعلاقة. حكمت المحكمة بإلزام الشركة بأداء 22,500 ريال أجوراً، ورفض مكافأة نهاية الخدمة.')]};
+  })
+ ],
+ after:(S,d)=>'<li>تصدر المحكمة صك الحكم خلال مدة لا تتجاوز 20 يوماً من النطق، أي قبل '+fdS(addDays(d,20))+' (م166).</li><li>الاعتراض بطلب الاستئناف 30 يوماً (10 للمستعجل) من تسلّم صورة الصك، ولا يُحسب يوم الإعلان (م187 وم22). راجع ما يخص المنازعات العمالية.</li>',
+ afRef:[R_('م166','murafaat',166,89),R_('م187','murafaat',187,98)]},
+
+{id:'ct3',t:'دين بين فردين وغياب المدعى عليه',court:'المحكمة العامة',me:'المدعي فهد',opp:'(المدعى عليه غائب)',no:'4756322',
+ d:'جلستان يغيب فيهما المدعى عليه، ويتدرب فيها على م57 والحكم الغيابي. المبلغ 95,000 ريال.',
+ beats:[
+  SESS(1,9,'9:30 صباحاً','الجلسة الأولى'),
+  SAY('c','ينادى على القضية رقم 4756322: فهد (مدعٍ) ضد خالد (مدعى عليه). مطالبة بدين 95,000 ريال. المدعي حاضر.'),
+  SAY('c','المدعى عليه لم يحضر. وفي ملف القضية أن ورقة التبليغ سُلّمت لقريب مقيم معه، لا لشخص المدعى عليه ولا لوكيله.'),
+  SAY('j','تفضل يا مدعي. ما طلبك في ظل غياب المدعى عليه؟'),
+  ASK('c1','ما الذي تطلبه من المحكمة؟',[
+   OPT('أطلب تأجيل النظر إلى جلسة لاحقة يُبلَّغ بها المدعى عليه',1,'إذا غاب عن الجلسة الأولى ولم يكن تبلغ لشخصه أو وكيله تؤجَّل الدعوى إلى جلسة لاحقة ويُبلَّغ بها (م57).',R_('م57','murafaat',57,39)),
+   OPT('أطلب الحكم غيابياً في هذه الجلسة',0,'لم يتبلغ المدعى عليه لشخصه أو وكيله، فيؤجَّل النظر أولاً (م57).',R_('م57','murafaat',57,39)),
+   OPT('أطلب شطب الدعوى',0,'الشطب يُضيّع وقتك وحقك، والنظام يرسم طريقاً للتأجيل والتبليغ (م57).',R_('م57','murafaat',57,39))
+  ]),
+  SAY('j','ترفع الجلسة إلى {d2}، ويُبلَّغ بها المدعى عليه.'),
+  SESS(2,23,'9:30 صباحاً','الجلسة الثانية'),
+  SAY('c','ينادى على القضية رقم 4756322. المدعي حاضر. المدعى عليه لم يحضر ولم يقدم عذراً، ولم يتبلغ لشخصه أو وكيله.'),
+  SAY('j','تفضل. ما طلبك؟'),
+  ASK('c2','ما الطلب بعد غياب المدعى عليه مرة ثانية بلا عذر؟',[
+   OPT('أطلب الحكم في الدعوى استناداً إلى مستنداتي، ويُعد الحكم في حق المدعى عليه غيابياً',1,'إن غاب عن الجلسة اللاحقة دون عذر تقبله المحكمة ولم يتبلغ لشخصه أو وكيله تحكم المحكمة ويعد حكمها غيابياً (م57).',R_('م57','murafaat',57,39)),
+   OPT('أطلب تأجيلاً ثالثاً حتى يحضر',0,'الجلسة اللاحقة هي الفرصة الثانية، وبعدها تحكم المحكمة (م57).',R_('م57','murafaat',57,39)),
+   OPT('أنسحب من الدعوى',0,'لا داعي، فالنظام يتيح الحكم في هذه الحالة (م57).',R_('م57','murafaat',57,39))
+  ]),
+  SAY('j','ما المستندات التي تقدمها؟'),
+  ASK('c3','ما الذي تقدمه رغم غياب خصمك؟',[
+   OPT('إقرار الدين الكتابي، وكشف التحويل البنكي، ورسائل المطالبة',1,'قدّم ما يثبت الدين مهما كان موقف الخصم.',null,{ev:true}),
+   OPT('أعتمد على غياب المدعى عليه وحده',0,'الحكم يُبنى على ما يُقدَّم من أدلة، فلا تعتمد على الغياب.',null,{ev:false})
+  ]),
+  VERD(S=>S.flags.ev===true?{win:'full',say:[SAY('j','حكمت المحكمة بإلزام المدعى عليه بأداء 95,000 ريال للمدعي، وهو حكم غيابي في حق المدعى عليه.')]}:{win:'lose',say:[SAY('j','لم يُقدَّم ما يثبت الدين. حكمت المحكمة برفض الدعوى حالياً.')]})
+ ],
+ after:(S,d)=>'<li>الحكم غيابي في حق المدعى عليه: يبدأ موعد اعتراضه من تاريخ تبليغه الحكم إلى الشخص المحكوم عليه (م179)، وهو 30 يوماً (م187).</li><li>تصدر المحكمة صك الحكم خلال 20 يوماً من النطق، أي قبل '+fdS(addDays(d,20))+' (م166).</li>',
+ afRef:[R_('م57','murafaat',57,39),R_('م179','murafaat',179,95)]},
+
+{id:'ct4',t:'جلسة نظر الاستئناف',court:'محكمة الاستئناف',me:'وكيل المستأنف',opp:'وكيل المستأنف ضده',no:'4821100',
+ d:'جلسة واحدة أمام محكمة الاستئناف: الحضور، حدود ما يُقدَّم من دفوع وبينات، والطلب الختامي.',
+ beats:[
+  SESS(1,12,'10:00 صباحاً','جلسة الاستئناف'),
+  SAY('c','ينادى على القضية رقم 4821100، طلب استئناف الحكم الصادر في دعوى مدنية. المستأنف ضده حاضر.'),
+  SAY('j','رأت المحكمة النظر في الطلب مرافعة، وحددت هذه الجلسة بعد إبلاغ الأطراف.',R_('م190','murafaat',190,98)),
+  ASK('d1','هل تحضر الجلسة أم تكتفي بمذكرة الاعتراض؟',[
+   OPT('أحضر الجلسة وأتمسك بأسباب مذكرتي',1,'حضور المستأنف مهم. فإن لم يحضر بعد إبلاغه ومضى ستون يوماً ولم يطلب السير سقط حقه (م190).',R_('م190','murafaat',190,98)),
+   OPT('لا أحضر وأكتفي بالمذكرة',0,'إن لم يحضر المستأنف بعد إبلاغه، ومضى ستون يوماً ولم يطلب السير، حكمت المحكمة بسقوط حقه (م190).',R_('م190','murafaat',190,98),{absent:true})
+  ]),
+  COND(S=>S.flags.absent?[SAY('c','لم يحضر وكيل المستأنف رغم إبلاغه.'),VERD(S=>({win:'lose',say:[SAY('j','مضت ستون يوماً ولم يطلب المستأنف السير في الدعوى بعد إبلاغه، فحكمت المحكمة بسقوط حقه في الاستئناف.',R_('م190','murafaat',190,98))]}))]:[]),
+  SAY('j','تنظر المحكمة في الطلب استناداً إلى ما في الملف وما يقدمه الخصوم من دفوع أو بينات جديدة لتأييد أسباب اعتراضهم الواردة في المذكرة.',R_('م190','murafaat',190,98)),
+  ASK('d2','ما الذي تضيفه في الجلسة؟',[
+   OPT('أقدّم بينة جديدة تؤيد الأسباب الواردة في مذكرتي',1,'الدفوع والبينات الجديدة المقبولة هي ما يؤيد أسباب الاعتراض المقدمة في المذكرة (م190 فقرة 2).',R_('م190','murafaat',190,98),{ap:true}),
+   OPT('أضيف أسباباً جديدة لم تَرِد في المذكرة',0,'المادة تحصر ما يُقدَّم بما يؤيد أسباب الاعتراض في المذكرة.',R_('م190','murafaat',190,98),{ap:false}),
+   OPT('أكرر ما في مذكرتي دون إضافة',.5,'يجوز، لكن البينة المؤيدة قد ترجّح موقفك.',null,{ap:'weak'})
+  ]),
+  SAY('o','نتمسك بالحكم المستأنف ونطلب تأييده.'),
+  SAY('j','للمحكمة بعد سماع أقوال الخصوم أن تؤيد الحكم أو تنقضه كلياً أو جزئياً وتحكم فيما نقض.',R_('م190','murafaat',190,98)),
+  ASK('d3','ما طلبك الختامي؟',[
+   OPT('نقض الحكم كلياً أو جزئياً بحسب أسباب اعتراضي، والحكم فيما نُقض',1,'هذا ما تملكه المحكمة نظاماً (م190 فقرة 2).',R_('م190','murafaat',190,98)),
+   OPT('إعادة القضية إلى محكمة أخرى بلا بيان',0,'اطلب ما تملك محكمة الاستئناف الحكم به: التأييد أو النقض كلياً أو جزئياً.',R_('م190','murafaat',190,98))
+  ]),
+  VERD(S=>S.flags.ap===true?{win:'full',say:[SAY('j','حكمت المحكمة بنقض الحكم المستأنف جزئياً فيما ثبت خطؤه، وتأييده فيما عداه.')]}:{win:'lose',say:[SAY('j','حكمت المحكمة بتأييد الحكم المستأنف.')]})
+ ],
+ after:(S,d)=>'<li>الاعتراض بطلب النقض 30 يوماً (15 يوماً في المسائل المستعجلة) من تسلّم صورة الحكم، ولا يُحسب يوم الإعلان (م194 وم22). مثال: إن تسلمت الحكم يوم '+fdS(nextWork(addDays(d,5)))+' فآخر يوم '+fdS(addDays(nextWork(addDays(d,5)),30))+'.</li><li>تودع مذكرة النقض لدى إدارة محكمة الاستئناف التي أصدرت الحكم أو أيدته (م195).</li>',
+ afRef:[R_('م194','murafaat',194,100),R_('م195','murafaat',195,100)]}
+];
+let CS=null,CTOK=0;
+const REDUCE=()=>{try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}};
+const sleep=ms=>new Promise(r=>setTimeout(r,REDUCE()?0:ms));
+function viewCourt(){
+  setTab('tools');setTitle('قاعة الجلسات',true,false);
+  app.innerHTML='<h2 style="margin-top:0">قاعة الجلسات</h2><div class="note">محاكاة تعليمية لجلسات الترافع، وليست منصة رسمية. أنت تؤدي دور المحامي أو الخصم، والقاضي والكاتب والخصم الآخر يمثّلهم المحاكي. الأسماء والأرقام وهمية.</div>'+
+  COURT.map(c=>'<a class="sys" href="#cr-'+c.id+'" style="--cc:var(--accent)"><i></i><div><b>'+esc(c.t)+'</b><span>'+esc(c.court)+' · '+esc(c.d)+'</span></div></a>').join('');
+}
+function courtWho(S,w){return {j:'القاضي',c:'كاتب الجلسة',o:S.sc.opp,me:'أنت ('+S.sc.me+')',s:''}[w]}
+function courtT(S,x){return x.replace(/\{d(\d)\}/g,(m,n)=>S.dates[n]?fdS(S.dates[n]):m)}
+function courtBub(S,w,x,ref){
+  const who=courtWho(S,w);
+  return '<div class="bub '+w+'">'+(who?'<b>'+esc(who)+'</b>':'')+'<p style="margin:0">'+ltr(esc(x))+'</p>'+(ref?'<a class="chip ref" style="margin:6px 0 0" href="#n-'+ref[1]+'-'+ref[2]+(ref[3]?'-'+ref[3]:'')+'">'+esc(ref[0])+'</a>':'')+'</div>';
+}
+function courtLog(html){const l=$('#cl');if(!l)return;l.insertAdjacentHTML('beforeend',html);const e=l.lastElementChild;if(e&&e.scrollIntoView)e.scrollIntoView({block:'end',behavior:REDUCE()?'auto':'smooth'})}
+function viewCourtRun(id){
+  const sc=COURT.find(x=>x.id===id);if(!sc)return viewCourt();
+  setTab('tools');setTitle(sc.t,true,false);
+  CS={sc,beats:sc.beats.slice(),i:0,score:0,max:0,flags:{},log:[],review:[],dates:{}};
+  CS.beats.forEach(b=>{if(b.t==='sess')CS.dates[b.n]=courtDay(b.off)});
+  app.innerHTML='<div class="court"><div class="portal"><b>'+esc(sc.court)+'</b><span>قضية رقم '+sc.no+' (تجريبية)</span></div><div class="small muted" style="margin:8px 0">دورك: '+esc(sc.me)+'</div><div id="cl"></div><div id="cc"></div></div><div style="height:90px"></div>';
+  courtPlay();
+}
+async function courtPlay(){
+  const S=CS,tok=++CTOK;const cc=$('#cc');if(cc)cc.innerHTML='';
+  while(S.i<S.beats.length){
+    if(tok!==CTOK||CS!==S||!$('#cl'))return;
+    const b=S.beats[S.i++];
+    if(b.t==='cond'){S.beats.splice(S.i,0,...b.fn(S));continue}
+    if(b.t==='sess'){const d=S.dates[b.n];courtLog('<div class="sessbar"><b>'+esc(b.label)+'</b><span>'+esc(fdS(d))+' · '+esc(fmtH(d))+' · '+esc(b.time)+'</span></div>');S.log.push(['—',b.label+' — '+fdS(d)+' — '+b.time]);await sleep(500);continue}
+    if(b.t==='say'){const x=courtT(S,b.x);courtLog(courtBub(S,b.w,x,b.ref));S.log.push([courtWho(S,b.w),x]);await sleep(Math.min(1500,380+x.length*9));continue}
+    if(b.t==='ask'){courtAsk(S,b);return}
+    if(b.t==='verd'){courtVerdict(S,b);return}
+  }
+}
+function courtAsk(S,b){
+  const cc=$('#cc');if(!cc)return;S.max++;
+  cc.innerHTML='<div class="card askbox"><b>'+esc(b.q)+'</b><div style="margin-top:10px">'+b.o.map((o,i)=>'<button class="opt" data-i="'+i+'">'+esc(o.x)+'</button>').join('')+'</div></div>';
+  cc.scrollIntoView&&cc.scrollIntoView({block:'end',behavior:REDUCE()?'auto':'smooth'});
+  cc.onclick=e=>{
+    const bt=e.target.closest('.opt');if(!bt)return;const o=b.o[+bt.dataset.i];cc.onclick=null;
+    Object.assign(S.flags,o.fl);S.score+=o.ok;
+    cc.innerHTML='';
+    courtLog(courtBub(S,'me',o.x));S.log.push([courtWho(S,'me'),o.x]);
+    const cls=o.ok===1?'okbox':o.ok?'note':'badbox',tag=o.ok===1?'صحيح. ':o.ok?'مقبول جزئياً. ':'غير موفق. ';
+    courtLog('<div class="'+cls+' fbk">'+tag+esc(o.fb)+(o.ref?' <a class="chip ref" style="margin:0 6px" href="#n-'+o.ref[1]+'-'+o.ref[2]+(o.ref[3]?'-'+o.ref[3]:'')+'">'+esc(o.ref[0])+'</a>':'')+'</div>');
+    S.review.push({q:b.q,x:o.x,ok:o.ok,fb:o.fb,ref:o.ref});
+    S.beats.splice(S.i,0,...o.re);
+    cc.innerHTML='<button class="btn" id="goon" style="width:100%">متابعة الجلسة</button>';
+    cc.scrollIntoView&&cc.scrollIntoView({block:'end',behavior:REDUCE()?'auto':'smooth'});
+    $('#goon').onclick=()=>courtPlay();
+  };
+}
+async function courtVerdict(S,b){
+  const tok=CTOK;const v=b.fn(S);S.verdict=v;
+  courtLog('<div class="sessbar"><b>النطق بالحكم</b><span>'+esc(fdS(S.dates[Math.max(...Object.keys(S.dates).map(Number))]))+'</span></div>');
+  for(const m of v.say){if(tok!==CTOK||CS!==S||!$('#cl'))return;const x=courtT(S,m.x);courtLog(courtBub(S,m.w,x,m.ref));S.log.push([courtWho(S,m.w),x]);await sleep(Math.min(1500,380+x.length*9))}
+  const last=S.dates[Math.max(...Object.keys(S.dates).map(Number))],pc=S.max?Math.round(S.score/S.max*100):0;
+  const lv=pc>=85?'أداء ممتاز':pc>=65?'أداء جيد':pc>=40?'يحتاج مراجعة':'يحتاج إعادة التدريب';
+  const out=v.win==='full'?'كسبت الدعوى':v.win==='partial'?'كسبت جزئياً':'خسرت الدعوى';
+  const cc=$('#cc');if(!cc)return;
+  cc.innerHTML='<div class="card" style="margin-top:12px"><h3 style="margin-top:0">انتهت الجلسات</h3><div class="kv"><span>النتيجة</span><b>'+out+'</b></div><div class="kv"><span>أداؤك في الأسئلة</span><b>'+fmtN(S.score,1)+' من '+S.max+' ('+pc+'%)</b></div><div class="kv"><span>التقدير</span><b>'+lv+'</b></div></div>'+
+  '<div class="card" style="margin-top:10px"><b>بعد الحكم</b><ul class="pts" style="margin-top:6px">'+S.sc.after(S,last)+'</ul><div>'+S.sc.afRef.map(r=>'<a class="chip ref" href="#n-'+r[1]+'-'+r[2]+(r[3]?'-'+r[3]:'')+'">'+esc(r[0])+'</a>').join('')+'</div></div>'+
+  '<div class="card" style="margin-top:10px"><b>مراجعة قراراتك</b>'+S.review.map(r=>'<div class="'+(r.ok===1?'okbox':r.ok?'note':'badbox')+'" style="margin-top:8px"><b class="small">'+esc(r.q)+'</b><div class="small" style="margin-top:4px">اخترت: '+esc(r.x)+'</div><div class="small" style="margin-top:4px">'+esc(r.fb)+'</div></div>').join('')+'</div>'+
+  '<div class="row w" style="margin-top:12px"><button class="btn ghost" id="cpm">نسخ محضر الجلسات</button><a class="btn" href="#cr-'+S.sc.id+'">أعد التدريب</a><a class="btn ghost" href="#court">جلسة أخرى</a></div>';
+  cc.scrollIntoView&&cc.scrollIntoView({block:'start',behavior:REDUCE()?'auto':'smooth'});
+  $('#cpm').onclick=()=>{const t='محضر جلسات تدريبي: '+S.sc.t+' (قضية رقم '+S.sc.no+' تجريبية)\n\n'+S.log.map(l=>l[0]==='—'?'\n== '+l[1]+' ==':l[0]+': '+l[1]).join('\n');
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>toast('تم نسخ المحضر'),()=>toast('تعذّر النسخ'));else toast('تعذّر النسخ')};
+}
+
 /* ---------------- router ---------------- */
 function route(){
   const h=(location.hash||'#home').slice(1);const p=h.split('-');
@@ -1459,6 +1734,8 @@ function route(){
       case 'train':return viewTrain();
       case 'tc':return viewCase(p[1]);
       case 'sim':return viewSim();
+      case 'court':return viewCourt();
+      case 'cr':return viewCourtRun(p[1]);
       case 'sf':return viewSimPick(p[1]);
       case 'ss':return viewSimRun(p[1],p[2]);
       case 'paths':return viewPaths();
@@ -1470,7 +1747,7 @@ function route(){
       case 'a':return viewList(p[1]);
       case 'r':return viewRead(p[1],parseInt(p[2])||0);
       case 'n':return viewNum(p[1],parseInt(p[2]),p[3]?parseInt(p[3]):null);
-      case 't':{const m={train:viewTrain,sim:viewSim,paths:viewPaths,notes:viewNotes,cmp:viewCompare,eosb:toolEosb,notice:toolNotice,probation:toolProbation,leave:toolLeave,deadline:toolDeadline,rules:toolRules,quiz:toolQuiz,finder:toolFinder};return (m[p[1]]||viewTools)()}
+      case 't':{const m={court:viewCourt,train:viewTrain,sim:viewSim,paths:viewPaths,notes:viewNotes,cmp:viewCompare,eosb:toolEosb,notice:toolNotice,probation:toolProbation,leave:toolLeave,deadline:toolDeadline,rules:toolRules,quiz:toolQuiz,finder:toolFinder};return (m[p[1]]||viewTools)()}
       default:return viewHome();
     }
   }catch(e){app.innerHTML='<div class="badbox">حدث خطأ غير متوقع. ارجع للرئيسية وأعد المحاولة.</div>';console.error(e)}
@@ -1480,6 +1757,5 @@ window.addEventListener('hashchange',route);
 route();
 })();
 </script>
-
 </body>
 </html>
