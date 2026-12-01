@@ -436,6 +436,7 @@ function bgCols(){
   return h;
 }
 const OWNER='محمد غازي الحربي';
+const PHONE='0591180138';
 let HT=null,HT2=null,RINGPOOL=[];
 function ringCard(x){return '<small>'+esc(x.s.s)+' · '+esc(x.r[0][0])+'</small>'+esc(x.t.length>64?x.t.slice(0,62)+'…':x.t)}
 function ring3d(){
@@ -1915,7 +1916,8 @@ function route(){
     }
   }catch(e){app.innerHTML='<div class="badbox">حدث خطأ غير متوقع. ارجع للرئيسية وأعد المحاولة.</div>';console.error(e)}
 }
-$('#ft').innerHTML='© '+new Date().getFullYear()+(OWNER?' '+esc(OWNER):'')+' · جميع الحقوق محفوظة.<br>تصميم الموقع وأدواته وبنك القضايا والمحتوى التوضيحي والتدريبي محفوظ لصاحبه، ونصوص الأنظمة لأصحابها.<br><b>المصادر:</b> إصدارات الجمعية العلمية القضائية السعودية (قضاء) · <a href="#sources">التفاصيل</a>';
+$('#ft').innerHTML='© '+new Date().getFullYear()+(OWNER?' '+esc(OWNER):'')+' · جميع الحقوق محفوظة.<br>للتواصل: <span dir="ltr" style="unicode-bidi:isolate;user-select:all;font-weight:600">'+PHONE+'</span> <button class="chip" id="cph" type="button" style="margin:0 6px">نسخ الرقم</button><br>تصميم الموقع وأدواته وبنك القضايا والمحتوى التوضيحي والتدريبي محفوظ لصاحبه، ونصوص الأنظمة لأصحابها.<br><b>المصادر:</b> إصدارات الجمعية العلمية القضائية السعودية (قضاء) · <a href="#sources">التفاصيل</a>';
+{const cph=$('#cph');if(cph)cph.onclick=()=>{const ok=()=>toast('تم نسخ الرقم');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(PHONE).then(ok,()=>toast('حدّد الرقم وانسخه'))}else toast('حدّد الرقم وانسخه')}}
 window.addEventListener('hashchange',route);
 route();
 })();
