@@ -1,6 +1,6 @@
 /* Service worker: works offline after the first visit.
    Bump VERSION whenever index.html or the data files change so phones pick up the new copy. */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CORE = [
   './',
   'index.html',

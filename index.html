@@ -1922,6 +1922,18 @@ window.addEventListener('hashchange',route);
 route();
 })();
 </script>
+<script data-goatcounter="https://morjaa-alanzima.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var ft = document.getElementById('ft');
+  if (ft) ft.insertAdjacentHTML('beforeend', '<br>يستخدم الموقع عدّاد زوار مجهول الهوية بلا كوكيز (GoatCounter).');
+  window.addEventListener('hashchange', function () {
+    if (window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: '/' + location.hash.slice(1), title: document.title });
+    }
+  });
+})();
+</script>
 <script>
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   window.addEventListener('load', function () {
