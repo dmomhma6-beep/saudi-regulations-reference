@@ -1,9 +1,10 @@
 /* Service worker: works offline after the first visit.
    Bump VERSION whenever index.html or the data files change so phones pick up the new copy. */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CORE = [
   './',
   'index.html',
+  'intro.js',
   'manifest.webmanifest',
   'icon-192.png',
   'icon-512.png',
